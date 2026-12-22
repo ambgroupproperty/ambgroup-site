@@ -1,0 +1,5 @@
+/config.js
+  Cache-Control: no-cache
+/admin/*
+  X-Robots-Tag: noindex
+  Cache-Control: no-cache

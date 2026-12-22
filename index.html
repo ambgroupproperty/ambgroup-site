@@ -1,0 +1,1696 @@
+<!doctype html>
+<html lang="sq">
+<head>
+<meta charset="utf-8">
+<base href="/">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0E3A3B">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/logo.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AMB Group Property – Aty ku gjeni zgjidhje!">
+<meta property="og:description" content="Banesa, lokale dhe toka në shitje e me qira në Prishtinë, Fushë Kosovë dhe rrethinë.">
+<meta property="og:image" content="https://ambgroup.eu/img/p1-1.jpg">
+<meta property="og:url" content="https://ambgroup.eu/">
+<link rel="canonical" href="https://ambgroup.eu/">
+<title>AMB Group Property</title>
+<meta name="description" content="AMB Group Property – banesa, lokale dhe toka në shitje e me qira në Prishtinë, Fushë Kosovë dhe rrethinë.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: an architect's plan sheet. Area (m²) and floor are the hero numbers; every listing card carries an elevator-style floor indicator. */
+:root{
+  --paper:#EEF1EE; --surface:#FFFFFF; --ink:#111816; --muted:#5B6863; --line:#D3DAD6;
+  --petrol:#0E3A3B; --petrol-2:#164E4E; --brass:#C8943A; --brass-ink:#7A5517; --on-petrol:#EAF2EF;
+  --ok:#1F8A5B; --sold:#B23A3A; --wa:#1DAA61;
+  --f-display:"Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --f-body:"Manrope", "Segoe UI", system-ui, sans-serif;
+  --f-mono:"JetBrains Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+  --coral:#E2603F; --sun:#E9A21F; --sky:#2E86C1; --mint:#1A9A80; --plum:#8A4FA8;
+  --coral-soft:#FBE4DB; --sun-soft:#FCF0D4; --sky-soft:#DDECF8; --mint-soft:#D6F1EA; --plum-soft:#EFE3F5;
+  --r:14px; --shadow:0 1px 2px rgba(14,58,59,.06),0 8px 28px rgba(14,58,59,.08);
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#0B1312; --surface:#121D1C; --ink:#E7EEEB; --muted:#93A39E; --line:#22302E;
+  --petrol:#0F2D2D; --petrol-2:#1B4646; --brass:#E0AE55; --brass-ink:#E0AE55; --on-petrol:#E7EEEB;
+  --coral:#F07A5C; --sun:#F5C35E; --sky:#62ACE2; --mint:#3CC3A5; --plum:#B987D1;
+  --coral-soft:#3A231C; --sun-soft:#3A3018; --sky-soft:#152C3E; --mint-soft:#123631; --plum-soft:#2E2238;
+  --ok:#3DBB84; --sold:#E06A6A; --wa:#25C46F; --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 30px rgba(0,0,0,.35); color-scheme:dark }}
+:root[data-theme="dark"]{
+  --paper:#0B1312; --surface:#121D1C; --ink:#E7EEEB; --muted:#93A39E; --line:#22302E;
+  --petrol:#0F2D2D; --petrol-2:#1B4646; --brass:#E0AE55; --brass-ink:#E0AE55; --on-petrol:#E7EEEB;
+  --coral:#F07A5C; --sun:#F5C35E; --sky:#62ACE2; --mint:#3CC3A5; --plum:#B987D1;
+  --coral-soft:#3A231C; --sun-soft:#3A3018; --sky-soft:#152C3E; --mint-soft:#123631; --plum-soft:#2E2238;
+  --ok:#3DBB84; --sold:#E06A6A; --wa:#25C46F; --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 30px rgba(0,0,0,.35); color-scheme:dark }
+
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--petrol)}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--brass);outline-offset:2px}
+h1,h2,h3{font-family:var(--f-display);line-height:1.05;text-wrap:balance;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.mono{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+.eyebrow{font-family:var(--f-mono);font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--brass-ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;border:0;border-radius:999px;padding:.8rem 1.25rem;font-weight:700;cursor:pointer;text-decoration:none;transition:transform .15s ease, background .15s}
+.btn:active{transform:scale(.97)}
+.btn-brass{background:var(--brass);color:#1A1205}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-ghost{background:transparent;border:1.5px solid currentColor}
+.btn svg{width:18px;height:18px;flex:none}
+
+/* Header */
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--petrol);color:var(--on-petrol)}
+.top .wrap{display:flex;align-items:center;gap:1rem;height:64px}
+.logo{display:flex;align-items:center;gap:.6rem;text-decoration:none;margin-right:auto}
+.logo-mark{width:38px;height:38px;border-radius:9px;background:var(--brass);display:grid;place-items:center;color:#1A1205;font-family:var(--f-display);font-weight:800;font-size:.95rem;letter-spacing:-.02em}
+.logo b{font-family:var(--f-display);font-weight:800;font-size:1.08rem;letter-spacing:-.01em;display:block;line-height:1}
+.logo small{font-family:var(--f-mono);font-size:.62rem;letter-spacing:.2em;opacity:.75}
+nav.links{display:flex;gap:1.3rem;font-weight:600;font-size:.93rem}
+nav.links a{text-decoration:none;opacity:.85}
+nav.links a:hover{opacity:1;color:var(--brass)}
+.lang{display:flex;border:1px solid rgba(255,255,255,.25);border-radius:999px;overflow:hidden;font-family:var(--f-mono);font-size:.78rem}
+.lang button{background:none;border:0;padding:.35rem .7rem;cursor:pointer;color:var(--on-petrol)}
+.lang button[aria-pressed="true"]{background:var(--brass);color:#1A1205;font-weight:600}
+.fav-btn-top{position:relative;background:none;border:0;color:var(--on-petrol);cursor:pointer;padding:.4rem;display:flex}
+.fav-btn-top svg{width:22px;height:22px}
+.fav-count{position:absolute;top:-2px;right:-4px;background:var(--brass);color:#1A1205;font-size:.66rem;font-weight:700;border-radius:999px;min-width:17px;height:17px;display:grid;place-items:center;padding:0 4px}
+@media (max-width:860px){nav.links{display:none}}
+
+/* Hero */
+.hero{background:var(--petrol);color:var(--on-petrol);position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:3rem;padding-block:3.5rem 4.5rem;align-items:center}
+.hero h1{font-size:clamp(2.4rem,5.4vw,4.6rem);font-weight:800;letter-spacing:-.035em}
+.hero h1 em{font-style:normal;color:var(--brass)}
+.hero p.lead{font-size:1.12rem;max-width:34rem;opacity:.86;margin:1.2rem 0 1.8rem}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:.7rem}
+.hero .btn-ghost{color:var(--on-petrol)}
+.grid-bg{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:40px 40px;pointer-events:none}
+.mosaic{position:relative;display:grid;grid-template-columns:repeat(6,1fr);grid-template-rows:repeat(6,58px);gap:10px;min-width:0}
+.mosaic figure{margin:0;border-radius:12px;overflow:hidden;position:relative;background:var(--petrol-2);cursor:pointer}
+.mosaic img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}
+.mosaic figure:hover img{transform:scale(1.06)}
+.mosaic figcaption{position:absolute;left:8px;bottom:8px;background:rgba(10,20,20,.72);backdrop-filter:blur(6px);color:#fff;font-family:var(--f-mono);font-size:.7rem;padding:.25rem .5rem;border-radius:6px}
+.m1{grid-column:1/5;grid-row:1/5}.m2{grid-column:5/7;grid-row:1/3}.m3{grid-column:5/7;grid-row:3/5}.m4{grid-column:1/3;grid-row:5/7}.m5{grid-column:3/7;grid-row:5/7}
+.stamp{position:absolute;right:-10px;top:-18px;width:112px;height:112px;border-radius:50%;background:var(--brass);color:#1A1205;display:grid;place-items:center;text-align:center;font-family:var(--f-display);font-weight:800;line-height:1;transform:rotate(-10deg);box-shadow:0 10px 30px rgba(0,0,0,.25);z-index:2;animation:spin 18s linear infinite}
+.stamp span{font-size:1.7rem;display:block}.stamp small{font-family:var(--f-mono);font-size:.58rem;letter-spacing:.1em;font-weight:600}
+@keyframes spin{0%{transform:rotate(-10deg)}50%{transform:rotate(6deg)}100%{transform:rotate(-10deg)}}
+@media (max-width:900px){.hero .wrap{grid-template-columns:1fr;gap:2rem;padding-block:2.4rem 3.2rem}.mosaic{grid-template-rows:repeat(6,44px)}.stamp{width:88px;height:88px;right:4px;top:-12px}.stamp span{font-size:1.3rem}}
+
+/* Search dock */
+.dock{margin-top:-2.2rem;position:relative;z-index:5}
+.dock form{background:var(--surface);border-radius:18px;box-shadow:var(--shadow);padding:.7rem;display:grid;grid-template-columns:auto 1fr 1fr .9fr 1.25fr 1.25fr auto;gap:.5rem;align-items:stretch;border:1px solid var(--line)}
+.dock form.nobeds{grid-template-columns:auto 1fr 1fr 1.25fr 1.25fr auto}
+#s-unit{border:0;background:var(--paper);border-radius:6px;font:inherit;font-size:.66rem;letter-spacing:.06em;text-transform:none;padding:0 .2rem;cursor:pointer;color:var(--ink)}
+@media (max-width:1100px){.dock form,.dock form.nobeds{grid-template-columns:1fr 1fr 1fr}.dock .seg{grid-column:1/-1}.dock .btn{grid-column:1/-1}}
+.prange{display:flex;align-items:center;gap:.3rem}.prange span{color:var(--muted)}
+.prange input{width:100%;min-width:0;border:0;background:none;font-weight:600;padding:.1rem 0;font:inherit;font-weight:600;color:inherit}
+.prange input:focus{outline:2px solid var(--brass);outline-offset:3px;border-radius:4px}
+.prange input::-webkit-outer-spin-button,.prange input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}.prange input{-moz-appearance:textfield}
+@media (max-width:900px){.dock form,.dock form.nobeds{grid-template-columns:1fr 1fr}.fprice,.farea{grid-column:1/-1}}
+.feats{display:flex;flex-wrap:wrap;gap:.4rem}.feats span{background:var(--mint-soft);color:var(--ink);border-radius:8px;padding:.3rem .6rem;font-size:.85rem;font-weight:600}
+.seg{display:flex;background:var(--paper);border-radius:12px;padding:4px}
+.seg button{border:0;background:none;padding:.55rem .9rem;border-radius:9px;font-weight:700;cursor:pointer;color:var(--muted)}
+.seg button[aria-pressed="true"]{background:var(--petrol);color:var(--on-petrol)}
+.field{display:flex;flex-direction:column;justify-content:center;padding:.2rem .8rem;border-left:1px solid var(--line);min-width:0}
+.field label{font-family:var(--f-mono);font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.field select{border:0;background:none;padding:.1rem 0;font-weight:600;cursor:pointer;outline-offset:4px;min-width:0}
+.dock .btn{border-radius:12px}
+@media (max-width:900px){.dock form{grid-template-columns:1fr 1fr}.seg{grid-column:1/-1}.field{border-left:0;background:var(--paper);border-radius:10px;padding:.5rem .8rem}.dock .btn{grid-column:1/-1}}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding-block:2.4rem 1rem}
+.stat b{font-family:var(--f-display);font-size:clamp(1.8rem,3.6vw,2.6rem);font-weight:800;letter-spacing:-.03em;display:block;line-height:1}
+.stat span{color:var(--muted);font-size:.9rem}
+@media (max-width:700px){.stats{grid-template-columns:1fr 1fr}}
+
+/* Section headers */
+section.block{padding-block:3.5rem}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:1rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.sec-head h2{font-size:clamp(1.9rem,3.8vw,3rem);font-weight:800;letter-spacing:-.03em;margin-top:.3rem}
+
+/* Filters */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem}
+.chip{border:1.5px solid var(--line);background:var(--surface);border-radius:999px;padding:.45rem .9rem;font-weight:600;font-size:.9rem;cursor:pointer;color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.filters .spacer{flex:1}
+.filters select{border:1.5px solid var(--line);background:var(--surface);border-radius:999px;padding:.45rem .9rem;font-weight:600;font-size:.9rem}
+.result-note{color:var(--muted);font-size:.9rem;margin:-.6rem 0 1rem}
+
+/* Cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.4rem}
+.card{background:var(--surface);border-radius:var(--r);overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .25s ease, box-shadow .25s ease;cursor:pointer;position:relative;min-width:0}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.card .ph{position:relative;aspect-ratio:4/3;background:var(--petrol-2);overflow:hidden;max-width:100%}
+.card .ph img{width:100%;height:100%;object-fit:cover;display:block;transition:opacity .35s ease, transform .6s ease}
+.card:hover .ph img{transform:scale(1.04)}
+.badges{position:absolute;left:10px;top:10px;display:flex;gap:6px;flex-wrap:wrap}
+.badge{font-family:var(--f-mono);font-size:.68rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:.28rem .55rem;border-radius:6px;background:rgba(255,255,255,.94);color:#0E3A3B}
+.badge.rent{background:var(--brass);color:#1A1205}
+.badge.sold{background:var(--sold);color:#fff}
+.badge.new{background:#0E3A3B;color:#fff}
+.heart{position:absolute;right:10px;top:10px;width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.94);display:grid;place-items:center;cursor:pointer;color:#0E3A3B;transition:transform .2s}
+.heart svg{width:19px;height:19px}
+.heart[aria-pressed="true"]{color:#D23B4E}
+.heart[aria-pressed="true"] svg path{fill:currentColor}
+.heart:active{transform:scale(.85)}
+.dots{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);display:flex;gap:4px}
+.dots i{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.55)}
+.dots i.on{background:#fff}
+.photo-count{position:absolute;right:10px;bottom:10px;font-family:var(--f-mono);font-size:.7rem;background:rgba(10,20,20,.7);color:#fff;padding:.2rem .45rem;border-radius:5px}
+.card .body{padding:1rem 1.1rem 1.1rem;display:grid;grid-template-columns:1fr auto;gap:.2rem 1rem;flex:1}
+.card h3{font-size:1.12rem;font-weight:700;letter-spacing:-.01em;grid-column:1/2}
+.card .loc{color:var(--muted);font-size:.88rem;grid-column:1/2;display:flex;gap:.3rem;align-items:center}
+.card .loc svg{width:14px;height:14px;flex:none}
+.floor{grid-column:2/3;grid-row:1/3;align-self:start;display:flex;flex-direction:column;align-items:center;border:1.5px solid var(--line);border-radius:8px;padding:.25rem .45rem;min-width:46px}
+.floor small{font-family:var(--f-mono);font-size:.55rem;letter-spacing:.12em;color:var(--muted)}
+.floor b{font-family:var(--f-mono);font-size:1.15rem;line-height:1.1;color:var(--brass-ink)}
+.floor b::before{content:"▲ ";font-size:.55rem;vertical-align:middle;opacity:.7}
+.specs{grid-column:1/-1;display:flex;gap:1rem;flex-wrap:wrap;margin-top:.7rem;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.88rem}
+.specs span{display:flex;align-items:center;gap:.35rem;color:var(--muted)}
+.specs b{color:var(--ink);font-family:var(--f-mono);font-weight:600}
+.specs svg{width:16px;height:16px}
+.price-row{grid-column:1/-1;display:flex;align-items:baseline;justify-content:space-between;gap:.5rem;margin-top:.7rem}
+.price{font-family:var(--f-display);font-weight:800;font-size:1.35rem;letter-spacing:-.02em}
+.price.ask{font-size:1rem;color:var(--petrol-2)}
+:root[data-theme="dark"] .price.ask{color:var(--brass)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .price.ask{color:var(--brass)}}
+.ppm{font-family:var(--f-mono);font-size:.75rem;color:var(--muted)}
+.card.is-sold .ph img{filter:grayscale(.65)}
+.empty{grid-column:1/-1;text-align:center;padding:3rem 1rem;color:var(--muted);border:1.5px dashed var(--line);border-radius:var(--r)}
+
+/* Compare bar */
+.compare-toggle{grid-column:1/-1;margin-top:.6rem;font-size:.82rem;color:var(--muted);display:flex;align-items:center;gap:.4rem;cursor:pointer;width:max-content}
+.compare-toggle input{accent-color:var(--petrol-2)}
+.cbar{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:45;background:var(--ink);color:var(--paper);border-radius:999px;padding:.5rem .5rem .5rem 1.1rem;display:flex;align-items:center;gap:.8rem;box-shadow:0 10px 30px rgba(0,0,0,.3);max-width:calc(100% - 32px)}
+.cbar .btn{padding:.55rem 1rem}
+
+/* Detail dialog */
+dialog{border:0;padding:0;background:transparent;max-width:min(1100px,100vw - 24px);width:100%;max-height:calc(100dvh - 24px);color:var(--ink)}
+dialog::backdrop{background:rgba(6,14,14,.72);backdrop-filter:blur(4px)}
+.sheet{background:var(--surface);border-radius:18px;overflow:hidden;display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:minmax(0,1fr);height:min(780px,calc(100dvh - 24px));overscroll-behavior:contain}
+html.lock,html.lock body{overflow:hidden}
+.gal-track img{cursor:zoom-in}
+.gal-zoom{position:absolute;right:12px;top:12px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;cursor:pointer;display:grid;place-items:center;font-size:1.05rem}
+#lb{max-width:100vw;max-height:100dvh;width:100vw;height:100dvh;margin:0;background:#050909}
+#lb::backdrop{background:#050909}
+.lb-track{display:flex;width:100%;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior:contain}
+.lb-track::-webkit-scrollbar{display:none}
+.lb-track img{flex:0 0 100%;width:100%;height:100%;object-fit:contain;scroll-snap-align:center;min-width:0}
+.lb-btn{position:absolute;border:0;border-radius:50%;width:48px;height:48px;background:rgba(255,255,255,.14);color:#fff;font-size:1.6rem;cursor:pointer;display:grid;place-items:center;z-index:2}
+.lb-btn:hover{background:rgba(255,255,255,.28)}
+.lb-x{top:calc(12px + env(safe-area-inset-top,0px));right:12px}
+.lb-p{left:12px;top:50%;transform:translateY(-50%)}.lb-n{right:12px;top:50%;transform:translateY(-50%)}
+.lb-c{position:absolute;left:50%;transform:translateX(-50%);bottom:calc(16px + env(safe-area-inset-bottom,0px));color:#fff;font-family:var(--f-mono);font-size:.85rem;background:rgba(0,0,0,.5);padding:.3rem .7rem;border-radius:8px}
+@media (max-width:860px){.lb-p,.lb-n{display:none}}
+.gal{position:relative;background:#0A1212;min-width:0}
+.gal-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;height:100%;min-height:320px;scrollbar-width:none}
+.gal-track::-webkit-scrollbar{display:none}
+.gal-track img{flex:0 0 100%;width:100%;height:100%;object-fit:contain;scroll-snap-align:center;max-height:calc(100dvh - 24px);min-width:0}
+.gal-nav{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:#0E3A3B;cursor:pointer;display:grid;place-items:center;font-size:1.2rem;font-weight:700}
+.gal-nav.prev{left:12px}.gal-nav.next{right:12px}
+.gal-count{position:absolute;left:12px;bottom:12px;font-family:var(--f-mono);font-size:.75rem;background:rgba(0,0,0,.6);color:#fff;padding:.25rem .55rem;border-radius:6px}
+.thumbs{display:flex;gap:6px;overflow-x:auto;padding:8px;background:#0A1212;scrollbar-width:thin}
+.thumbs button{flex:0 0 64px;height:48px;border:2px solid transparent;border-radius:6px;overflow:hidden;padding:0;cursor:pointer;background:none;opacity:.6}
+.thumbs button.on{border-color:var(--brass);opacity:1}
+.thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+.gal-col{display:flex;flex-direction:column;min-width:0;min-height:0}
+.gal-col .gal{flex:1;min-height:0}
+.info{padding:1.6rem;overflow-y:auto;display:flex;flex-direction:column;gap:1.1rem;min-width:0;min-height:0;overscroll-behavior:contain}
+.info-top{display:flex;justify-content:space-between;align-items:start;gap:1rem}
+.close{border:0;background:var(--paper);width:38px;height:38px;border-radius:50%;cursor:pointer;font-size:1.3rem;flex:none;color:var(--ink)}
+.info h2{font-size:1.65rem;font-weight:800;letter-spacing:-.02em}
+.plan{display:grid;grid-template-columns:repeat(4,1fr);border:1.5px solid var(--ink);border-radius:10px;overflow:hidden}
+.plan div{padding:.6rem .5rem;border-right:1.5px solid var(--ink);text-align:center}
+.plan div:last-child{border-right:0}
+.plan b{display:block;font-family:var(--f-mono);font-size:1.05rem}
+.plan small{font-size:.68rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;font-family:var(--f-mono)}
+.rooms{display:flex;flex-wrap:wrap;gap:.4rem}
+.rooms span{background:var(--paper);border-radius:8px;padding:.3rem .6rem;font-size:.85rem;font-weight:600}
+.desc{color:var(--muted);font-size:.95rem}
+.cta-stack{display:grid;gap:.6rem}
+.cta-stack .row{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+.phone-line{display:flex;align-items:center;justify-content:space-between;gap:.5rem;background:var(--paper);border-radius:12px;padding:.6rem .8rem}
+.phone-line b{font-family:var(--f-mono);font-size:1.05rem}
+.copy{border:1.5px solid var(--line);background:var(--surface);border-radius:8px;padding:.35rem .7rem;font-weight:600;cursor:pointer;font-size:.82rem}
+.visit{border:1.5px solid var(--line);border-radius:14px;padding:1rem;display:grid;gap:.6rem}
+.visit h4{margin:0;font-family:var(--f-display);font-size:1.05rem}
+.visit .two{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+.inp{width:100%;border:1.5px solid var(--line);background:var(--paper);border-radius:10px;padding:.65rem .75rem;min-width:0}
+.inp:focus{border-color:var(--brass);outline:none}
+.slots{display:flex;gap:.4rem;flex-wrap:wrap}
+.slots button{border:1.5px solid var(--line);background:var(--surface);border-radius:8px;padding:.4rem .6rem;font-family:var(--f-mono);font-size:.8rem;cursor:pointer}
+.slots button[aria-pressed="true"]{background:var(--petrol-2);color:#fff;border-color:var(--petrol-2)}
+.calc{background:var(--paper);border-radius:14px;padding:1rem;display:grid;gap:.6rem}
+.calc h4{margin:0;font-family:var(--f-display);font-size:1.05rem}
+.calc label{display:flex;justify-content:space-between;font-size:.85rem;color:var(--muted)}
+.calc label b{color:var(--ink);font-family:var(--f-mono)}
+.calc input[type=range]{width:100%;accent-color:var(--brass)}
+.calc .out{display:flex;align-items:baseline;justify-content:space-between;border-top:1px dashed var(--line);padding-top:.6rem}
+.calc .out b{font-family:var(--f-display);font-size:1.5rem;font-weight:800}
+.fine{font-size:.75rem;color:var(--muted)}
+@media (max-width:860px){.sheet{grid-template-columns:1fr;grid-template-rows:none;height:auto;max-height:calc(100dvh - 24px);overflow-y:auto}.gal-track{min-height:0;aspect-ratio:4/3;height:auto}.gal-track img{max-height:none}.info{overflow:visible}.plan{grid-template-columns:repeat(2,1fr)}.plan div:nth-child(2){border-right:0}.plan div:nth-child(-n+2){border-bottom:1.5px solid var(--ink)}}
+
+/* Compare dialog */
+.cmp{background:var(--surface);border-radius:18px;padding:1.4rem;max-height:calc(100dvh - 24px);overflow:auto}
+.cmp-table{overflow-x:auto}
+.cmp table{border-collapse:collapse;width:100%;min-width:560px}
+.cmp th,.cmp td{text-align:left;padding:.6rem .7rem;border-bottom:1px solid var(--line);vertical-align:top;font-size:.92rem}
+.cmp td img{width:100%;max-width:220px;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block}
+.cmp th{font-family:var(--f-mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);width:130px}
+.cmp .best{color:var(--ok);font-weight:700}
+
+/* Areas */
+.areas{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.area{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:3/4;cursor:pointer;border:0;padding:0;text-align:left;color:#fff;background:var(--petrol-2);max-width:100%}
+.area img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.area:hover img{transform:scale(1.06)}
+.area::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(5,15,15,.85))}
+.area div{position:absolute;left:1rem;right:1rem;bottom:1rem;z-index:1}
+.area h3{font-size:1.5rem;font-weight:800}
+.area span{font-family:var(--f-mono);font-size:.78rem;opacity:.85}
+@media (max-width:860px){.areas{grid-template-columns:1fr 1fr}}
+
+/* Sell band */
+.sell{background:var(--petrol);color:var(--on-petrol);border-radius:24px;padding:2.6rem;display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;position:relative;overflow:hidden}
+.sell h2{font-size:clamp(1.9rem,3.6vw,2.8rem);font-weight:800;letter-spacing:-.03em}
+.sell ul{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.sell li{display:flex;gap:.7rem;align-items:start}
+.sell li i{flex:none;width:24px;height:24px;border-radius:50%;background:var(--brass);color:#1A1205;display:grid;place-items:center;font-style:normal;font-weight:800;font-size:.8rem}
+.sell form{background:var(--surface);color:var(--ink);border-radius:18px;padding:1.3rem;display:grid;gap:.6rem;position:relative;z-index:1;min-width:0}
+.sell form .two{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+@media (max-width:860px){.sell{grid-template-columns:1fr;padding:1.6rem}}
+
+/* Process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:s}
+.step{border-top:2px solid var(--ink);padding-top:1rem}
+.step b{font-family:var(--f-mono);color:var(--brass-ink);font-size:.8rem}
+.step h3{font-size:1.15rem;margin:.4rem 0 .3rem}
+.step p{color:var(--muted);font-size:.92rem;margin:0}
+@media (max-width:860px){.steps{grid-template-columns:1fr 1fr}}
+
+/* Footer */
+footer{background:var(--ink);color:var(--paper);margin-top:4rem}
+footer .wrap{padding-block:3rem 6rem;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer a{opacity:.85}
+footer h4{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;opacity:.6;margin:0 0 .8rem}
+footer p{margin:.3rem 0}
+@media (max-width:760px){footer .wrap{grid-template-columns:1fr}}
+
+/* Floating WhatsApp */
+.fab{position:fixed;right:calc(18px + env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:44;width:60px;height:60px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.25);text-decoration:none}
+.fab svg{width:30px;height:30px}
+.fab::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--wa);animation:ping 2.4s ease-out infinite}
+@keyframes ping{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.6);opacity:0}}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(140px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--paper);padding:.7rem 1.1rem;border-radius:10px;z-index:80;font-weight:600;font-size:.9rem;max-width:calc(100% - 32px)}
+
+/* Card entrance + estimate */
+.card{animation:rise .55s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i,0)*45ms)}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.est{grid-column:1/-1;justify-self:start;margin-top:.4rem;font-family:var(--f-mono);font-size:.72rem;color:var(--ok);background:color-mix(in srgb,var(--ok) 12%,transparent);padding:.22rem .55rem;border-radius:6px}
+.btn-ink{background:var(--ink);color:var(--paper)}
+.btn-sm{padding:.6rem 1.05rem;font-size:.9rem}
+.recent{display:flex;gap:.55rem;overflow-x:auto;padding-bottom:.4rem;margin-bottom:1.2rem;scrollbar-width:thin}
+.recent-lbl{font-family:var(--f-mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);align-self:center;flex:none;margin-right:.2rem}
+.recent-item{flex:0 0 auto;display:flex;align-items:center;gap:.5rem;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:.25rem .85rem .25rem .25rem;cursor:pointer;font-size:.84rem;font-weight:600;max-width:250px}
+.recent-item img{width:32px;height:32px;border-radius:50%;object-fit:cover;flex:none}
+.recent-item span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.admin-btn{background:var(--brass);color:#1A1205;border:0;border-radius:999px;padding:.38rem .8rem;font-weight:700;font-size:.8rem;cursor:pointer;white-space:nowrap}
+
+/* Finder band */
+.mm-wrap{padding-top:1.2rem}
+.mm{background:linear-gradient(115deg,var(--petrol-2),var(--petrol));color:var(--on-petrol);border-radius:22px;padding:1.8rem 2rem;display:flex;justify-content:space-between;align-items:center;gap:1.4rem;flex-wrap:wrap;position:relative;overflow:hidden}
+.mm h2{font-size:clamp(1.5rem,3vw,2.2rem);font-weight:800;letter-spacing:-.025em;margin:.35rem 0}
+.mm p{opacity:.85;margin:0;max-width:48ch}
+.mm-acts{display:flex;gap:.6rem;flex-wrap:wrap;position:relative}
+.mm .btn-ghost{color:var(--on-petrol)}
+.mm-art{position:absolute;right:28%;bottom:-6px;width:220px;color:var(--brass);opacity:.18;pointer-events:none}
+@media (max-width:700px){.mm{padding:1.4rem}.mm-art{right:-30px}}
+
+/* Finder dialog */
+dialog#quizDlg{max-width:min(660px,100vw - 24px)}
+.quiz{background:var(--surface);border-radius:18px;padding:1.5rem;display:grid;gap:1rem;max-height:calc(100dvh - 24px);overflow:auto}
+.qbar{height:5px;background:var(--line);border-radius:5px;overflow:hidden}
+.qbar i{display:block;height:100%;background:var(--brass);transition:width .35s ease}
+.quiz h2{font-size:1.6rem;font-weight:800;letter-spacing:-.02em}
+.qopts{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+.qopt{border:1.5px solid var(--line);background:var(--paper);border-radius:14px;padding:1rem;text-align:left;cursor:pointer;font-weight:700;display:grid;gap:.25rem;transition:border-color .15s,transform .15s}
+.qopt:hover{border-color:var(--brass);transform:translateY(-2px)}
+.qopt em{font-style:normal;font-size:1.5rem;line-height:1}
+.qopt small{font-weight:500;color:var(--muted);font-size:.82rem}
+.qfoot{display:flex;justify-content:space-between;align-items:center;gap:.5rem;flex-wrap:wrap}
+.match{display:grid;grid-template-columns:104px 1fr auto;gap:.9rem;align-items:center;border:1px solid var(--line);border-radius:14px;padding:.5rem;cursor:pointer;text-align:left;background:var(--surface);width:100%}
+.match img{width:104px;height:78px;object-fit:cover;border-radius:10px}
+.match b{display:block}
+.match small{color:var(--muted)}
+.ring{--p:0;width:58px;height:58px;border-radius:50%;background:conic-gradient(var(--ok) calc(var(--p)*1%),var(--line) 0);display:grid;place-items:center}
+.ring span{width:46px;height:46px;border-radius:50%;background:var(--surface);display:grid;place-items:center;font-family:var(--f-mono);font-weight:600;font-size:.85rem}
+@media (max-width:520px){.qopts{grid-template-columns:1fr}.match{grid-template-columns:80px 1fr auto}.match img{width:80px;height:62px}}
+
+/* Story mode */
+.story{position:fixed;inset:0;z-index:90;background:#050909;color:#fff;display:flex;align-items:center;justify-content:center;gap:1.2rem}
+.story-frame{position:relative;height:100dvh;width:min(100vw,calc(100dvh * 9 / 16));background:#0A1212;overflow:hidden;touch-action:none;user-select:none}
+@media (min-width:700px){.story-frame{height:min(100dvh - 40px,860px);width:calc(min(100dvh - 40px,860px) * 9 / 16);border-radius:18px}}
+.story-frame>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:kb 5.5s ease-out both}
+@keyframes kb{from{transform:scale(1.1)}to{transform:scale(1)}}
+.story-bars{position:absolute;top:calc(10px + env(safe-area-inset-top,0px));left:10px;right:10px;display:flex;gap:4px;z-index:3}
+.story-bars i{flex:1;height:3px;background:rgba(255,255,255,.35);border-radius:3px;overflow:hidden}
+.story-bars b{display:block;height:100%;width:0;background:#fff}
+.story-top{position:absolute;top:calc(22px + env(safe-area-inset-top,0px));left:12px;right:12px;display:flex;align-items:center;gap:.6rem;z-index:4;text-shadow:0 1px 4px rgba(0,0,0,.5)}
+.story-top .logo-mark{width:34px;height:34px;font-size:.72rem;flex:none}
+.story-x{margin-left:auto;background:rgba(0,0,0,.45);border:0;color:#fff;width:38px;height:38px;border-radius:50%;font-size:1.4rem;cursor:pointer}
+.story-tap{position:absolute;top:70px;bottom:190px;width:38%;z-index:2;background:none;border:0;cursor:pointer}
+.story-tap.l{left:0}.story-tap.r{right:0}
+.story-info{position:absolute;left:0;right:0;bottom:0;padding:6rem 1rem calc(1rem + env(safe-area-inset-bottom,0px));background:linear-gradient(transparent,rgba(0,0,0,.88) 45%);z-index:3;display:grid;gap:.55rem}
+.story-info h3{font-size:1.45rem;font-weight:800}
+.story-info .price{color:#fff}
+.story-info .ppm{color:rgba(255,255,255,.7)}
+.story-acts{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+.story-hint{font-size:.72rem;opacity:.6;text-align:center}
+.story-nav{width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:#fff;font-size:1.3rem;cursor:pointer}
+.story-nav:hover{background:rgba(255,255,255,.22)}
+@media (max-width:699px){.story-nav{display:none}}
+
+/* Agency panel */
+dialog#adminDlg{max-width:min(860px,100vw - 24px)}
+.adm{background:var(--surface);border-radius:18px;padding:1.4rem;max-height:calc(100dvh - 24px);overflow:auto;display:grid;gap:1rem}
+.adm-row{display:grid;grid-template-columns:72px 1fr auto;gap:.8rem;align-items:center;padding:.5rem;border:1px solid var(--line);border-radius:12px}
+.adm-row img{width:72px;height:54px;object-fit:cover;border-radius:8px}
+.adm-row .acts{display:flex;gap:.3rem;flex-wrap:wrap;justify-content:flex-end}
+.adm-row.off{opacity:.55}
+.adm-row .fine{display:block}
+@media (max-width:620px){.adm-row{grid-template-columns:60px 1fr}.adm-row img{width:60px;height:46px}.adm-row .acts{grid-column:1/-1;justify-content:flex-start}}
+.adm-form{display:grid;gap:.8rem}
+.adm-form .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.6rem}
+.adm-form label{display:grid;gap:.25rem;font-size:.7rem;font-family:var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.adm-form .inp{text-transform:none;letter-spacing:0;font-family:var(--f-body);font-size:.95rem;color:var(--ink)}
+textarea.inp{resize:vertical}
+.checks{display:flex;flex-wrap:wrap;gap:.4rem}
+.adm-form .checks label{display:flex;align-items:center;gap:.35rem;background:var(--paper);border-radius:8px;padding:.35rem .65rem;text-transform:none;letter-spacing:0;font-family:var(--f-body);font-size:.86rem;color:var(--ink);cursor:pointer}
+.ph-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:.5rem}
+.ph-item{position:relative;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--paper)}
+.ph-item img{width:100%;height:100%;object-fit:cover;display:block}
+.ph-item .pa{position:absolute;left:4px;right:4px;bottom:4px;display:flex;justify-content:space-between}
+.ph-item .pa button{background:rgba(0,0,0,.66);color:#fff;border:0;border-radius:6px;width:28px;height:26px;cursor:pointer}
+.ph-item .cov{position:absolute;left:4px;top:4px;font-size:.6rem;font-family:var(--f-mono);background:var(--brass);color:#1A1205;padding:.1rem .35rem;border-radius:4px;font-weight:600}
+.ph-add{border:1.5px dashed var(--line);border-radius:10px;display:grid;place-items:center;aspect-ratio:4/3;cursor:pointer;color:var(--muted);font-weight:700;text-align:center;font-size:.85rem;padding:.4rem}
+.ai-btn{border:1.5px solid var(--brass);background:transparent;color:var(--brass-ink);border-radius:8px;padding:.35rem .65rem;font-weight:700;font-size:.82rem;cursor:pointer}
+.ai-btn:disabled{opacity:.5;cursor:wait}
+.adm-save{display:flex;gap:.6rem;flex-wrap:wrap;position:sticky;bottom:-1.4rem;background:var(--surface);padding:.8rem 0;border-top:1px solid var(--line)}
+
+/* Colour pass: real photos behind the bands, a coloured skyline, tinted sections */
+.hero .wrap{position:relative;z-index:2;padding-bottom:6.5rem}
+.hero-bg{position:absolute;inset:0;z-index:0;background:#0E3A3B}
+.hero-bg img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;opacity:0;transition:opacity 1.8s ease}
+.hero-bg img.on{opacity:1;animation:kb2 10s ease-out both}
+@keyframes kb2{from{transform:scale(1.14)}to{transform:scale(1.02)}}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(8,36,37,.95) 0%,rgba(8,36,37,.84) 38%,rgba(8,36,37,.5) 70%,rgba(8,36,37,.3)),linear-gradient(0deg,rgba(8,36,37,.85),transparent 40%)}
+.grid-bg{z-index:1}
+.skyline{position:absolute;left:0;right:0;bottom:0;height:96px;z-index:1;pointer-events:none;overflow:hidden}
+.skyline svg{width:100%;height:100%;display:block}
+footer{position:relative;margin-top:7rem}
+.skyline.top{bottom:100%;height:80px}
+@media (max-width:900px){.hero .wrap{padding-bottom:5.5rem}.skyline{height:72px}}
+.hero h1 em{background:linear-gradient(90deg,var(--sun),#F07A5C);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+.stats .stat{padding:1.1rem 1.2rem;border-radius:18px;background:var(--t-soft);position:relative;overflow:hidden}
+.stats .stat b{color:var(--t)}
+.stats .stat::after{content:"";position:absolute;right:-18px;bottom:-18px;width:70px;height:70px;border-radius:50%;background:var(--t);opacity:.14}
+.stats .stat:nth-child(1){--t:var(--sky);--t-soft:var(--sky-soft)}
+.stats .stat:nth-child(2){--t:var(--coral);--t-soft:var(--coral-soft)}
+.stats .stat:nth-child(3){--t:var(--mint);--t-soft:var(--mint-soft)}
+.stats .stat:nth-child(4){--t:var(--plum);--t-soft:var(--plum-soft)}
+
+.mm{background:linear-gradient(110deg,rgba(10,44,45,.94) 0%,rgba(10,44,45,.78) 48%,rgba(226,96,63,.62) 100%),url(https://images.pexels.com/photos/1428348/pexels-photo-1428348.jpeg?auto=compress&cs=tinysrgb&w=1400) center/cover,url(img/p9-1.jpg) center 60%/cover}
+.mm-art{opacity:.32;color:var(--sun)}
+.sell{background:linear-gradient(120deg,rgba(10,44,45,.95) 0%,rgba(10,44,45,.84) 48%,rgba(46,134,193,.55) 100%),url(https://images.pexels.com/photos/1396122/pexels-photo-1396122.jpeg?auto=compress&cs=tinysrgb&w=1400) center/cover,url(img/p10-1.jpg) center/cover}
+
+#prona{background:radial-gradient(640px 320px at 0% 0%,var(--sun-soft),transparent 70%),radial-gradient(560px 320px at 100% 8%,var(--sky-soft),transparent 70%),radial-gradient(520px 300px at 30% 100%,var(--mint-soft),transparent 70%)}
+.card .ph{background:linear-gradient(135deg,var(--sky-soft),var(--sun-soft))}
+.card:hover{box-shadow:0 14px 40px color-mix(in srgb,var(--sky) 22%,transparent)}
+.badge.rent{background:var(--coral);color:#fff}
+.est{color:var(--mint);background:var(--mint-soft)}
+
+.plans-sec{background:linear-gradient(var(--sky-soft),var(--sky-soft)) padding-box;position:relative}
+.plans-sec::before{content:"";position:absolute;inset:0;background-image:linear-gradient(color-mix(in srgb,var(--sky) 14%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,var(--sky) 14%,transparent) 1px,transparent 1px);background-size:28px 28px;pointer-events:none}
+.plans{display:grid;grid-template-columns:.8fr 1.4fr;gap:2.4rem;align-items:center;position:relative}
+.plans-copy h2{font-size:clamp(1.9rem,3.6vw,2.8rem);font-weight:800;letter-spacing:-.03em;margin:.3rem 0 .8rem}
+.plans-copy p{color:var(--muted);margin:0;max-width:40ch}
+.plans-copy .eyebrow{color:var(--sky)}
+.plans-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;min-width:0}
+.plan-card{background:#fff;border-radius:16px;padding:.6rem;border:0;cursor:pointer;text-align:left;box-shadow:0 10px 30px color-mix(in srgb,var(--sky) 25%,transparent);transition:transform .25s;min-width:0;color:#111816}
+.plan-card:nth-child(2){transform:rotate(1.2deg)}
+.plan-card:nth-child(1){transform:rotate(-1.2deg)}
+.plan-card:hover{transform:rotate(0) translateY(-4px)}
+.plan-card img{width:100%;aspect-ratio:4/3;object-fit:contain;background:#fff;border-radius:10px;display:block}
+.plan-card span{display:flex;justify-content:space-between;gap:.5rem;padding:.55rem .3rem .2rem;font-weight:700;font-size:.9rem}
+.plan-card small{font-family:var(--f-mono);color:#2E86C1;font-weight:600}
+@media (max-width:860px){.plans{grid-template-columns:1fr}}
+@media (max-width:480px){.plans-grid{grid-template-columns:1fr}}
+
+.area:nth-child(4n+1)::after{background:linear-gradient(180deg,transparent 35%,rgba(46,134,193,.9))}
+.area:nth-child(4n+2)::after{background:linear-gradient(180deg,transparent 35%,rgba(226,96,63,.9))}
+.area:nth-child(4n+3)::after{background:linear-gradient(180deg,transparent 35%,rgba(26,154,128,.9))}
+.area:nth-child(4n+4)::after{background:linear-gradient(180deg,transparent 35%,rgba(138,79,168,.9))}
+
+.steps .step{border:1px solid var(--line);border-radius:18px;padding:1.2rem;background:var(--surface)}
+.step .ic{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;margin-bottom:.9rem;background:var(--t-soft);color:var(--t)}
+.step .ic svg{width:26px;height:26px}
+.step b{color:var(--t)}
+.step:nth-child(1){--t:var(--sky);--t-soft:var(--sky-soft)}
+.step:nth-child(2){--t:var(--coral);--t-soft:var(--coral-soft)}
+.step:nth-child(3){--t:var(--mint);--t-soft:var(--mint-soft)}
+.step:nth-child(4){--t:var(--sun);--t-soft:var(--sun-soft)}
+
+/* Photo pass: the listings sit on a blurred real interior under a vivid colour wash; each card is lit by its own cover photo */
+.card{color:var(--ink);--t:var(--sky);--t-soft:var(--sky-soft);border:0;box-shadow:0 18px 40px rgba(0,0,0,.28)}
+.card:nth-child(5n+2){--t:var(--coral);--t-soft:var(--coral-soft)}
+.card:nth-child(5n+3){--t:var(--mint);--t-soft:var(--mint-soft)}
+.card:nth-child(5n+4){--t:var(--plum);--t-soft:var(--plum-soft)}
+.card:nth-child(5n+5){--t:var(--sun);--t-soft:var(--sun-soft)}
+.card:hover{transform:translateY(-6px) rotate(-.3deg);box-shadow:0 26px 50px rgba(0,0,0,.35)}
+.card .ph::after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;background:linear-gradient(90deg,var(--t),var(--sun))}
+.card .body{position:relative;isolation:isolate;overflow:hidden;background:var(--surface)}
+.card .body::before{content:"";position:absolute;inset:-30px;background:var(--ph) center/cover;filter:blur(24px) saturate(1.8);opacity:.9;z-index:-2}
+.card .body::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(170deg,color-mix(in srgb,var(--surface) 80%,transparent) 0%,color-mix(in srgb,var(--t-soft) 82%,transparent) 55%,color-mix(in srgb,var(--t) 30%,var(--t-soft)) 100%)}
+.card .floor{border-color:color-mix(in srgb,var(--t) 60%,transparent);background:var(--surface)}
+.card .floor b{color:color-mix(in srgb,var(--t) 80%,var(--ink))}
+.card .specs{border-top-color:color-mix(in srgb,var(--t) 45%,transparent)}
+.card .specs svg{color:var(--t)}
+.card .price.ask{color:color-mix(in srgb,var(--t) 65%,var(--ink))}
+.card .compare-toggle input{accent-color:var(--t)}
+#prona{position:relative;isolation:isolate;overflow:hidden;background:#0E3A3B;color:#fff}
+#prona::before{content:"";position:absolute;inset:-40px;z-index:-2;background:url(img/p1-1.jpg) center/cover;filter:blur(10px) saturate(1.5)}
+#prona::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(155deg,rgba(14,58,59,.9) 0%,rgba(46,134,193,.72) 35%,rgba(138,79,168,.72) 65%,rgba(226,96,63,.8) 100%)}
+#prona .sec-head h2,#prona .result-note,#prona .recent-lbl{color:#fff}
+#prona .eyebrow{color:#F5C35E}
+#prona .btn-ink{background:#fff;color:#0E3A3B}
+#prona .chip{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.35);color:#fff;backdrop-filter:blur(6px)}
+#prona .chip[aria-pressed="true"]{background:#fff;color:#0E3A3B;border-color:#fff}
+#prona .filters select{background:rgba(255,255,255,.95);color:#0E3A3B;border-color:transparent}
+#prona .empty{color:#fff;border-color:rgba(255,255,255,.5)}
+
+/* Moving film of real photos with a tagline */
+.film{position:relative;isolation:isolate;overflow:hidden;padding-block:2.4rem;background:#0B1F20}
+.film-row{display:flex;gap:12px;width:max-content;animation:slide 60s linear infinite}
+.film-row+.film-row{margin-top:12px;animation-direction:reverse;animation-duration:70s}
+@keyframes slide{to{transform:translateX(-50%)}}
+.film figure{margin:0;position:relative;width:250px;height:170px;border-radius:14px;overflow:hidden;flex:none}
+.film figure img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(1.25)}
+.film figure::after{content:"";position:absolute;inset:0;mix-blend-mode:soft-light;opacity:.85}
+.film figure:nth-child(5n+1)::after{background:#2E86C1}.film figure:nth-child(5n+2)::after{background:#E2603F}.film figure:nth-child(5n+3)::after{background:#1A9A80}.film figure:nth-child(5n+4)::after{background:#8A4FA8}.film figure:nth-child(5n+5)::after{background:#E9A21F}
+.film-quote{position:absolute;inset:0;display:grid;place-items:center;z-index:2;pointer-events:none;background:radial-gradient(ellipse at center,rgba(8,30,31,.78) 0%,rgba(8,30,31,.35) 55%,transparent 80%)}
+.film-quote div{text-align:center;color:#fff;padding-inline:max(16px,env(safe-area-inset-left,0px))}
+.film-quote h2{font-size:clamp(1.9rem,5vw,3.8rem);font-weight:800;letter-spacing:-.035em;text-shadow:0 4px 30px rgba(0,0,0,.5)}
+.film-quote h2 em{font-style:normal;background:linear-gradient(90deg,#F5C35E,#F07A5C,#B987D1);-webkit-background-clip:text;background-clip:text;color:transparent}
+.film-quote p{margin:.6rem 0 0;font-family:var(--f-mono);letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;opacity:.85}
+@media (max-width:600px){.film figure{width:170px;height:120px}}
+
+/* City band: a wide photo with a colour wash (illustrative Pexels shot, falls back to a real interior) */
+.cityband{position:relative;min-height:340px;display:grid;align-items:end;color:#fff;background:linear-gradient(100deg,rgba(14,58,59,.88),rgba(46,134,193,.45) 55%,rgba(226,96,63,.55)),url(https://images.pexels.com/photos/466685/pexels-photo-466685.jpeg?auto=compress&cs=tinysrgb&w=2000) center/cover,url(img/p9-1.jpg) center/cover;background-attachment:scroll,fixed,scroll}
+@media (hover:none){.cityband{background-attachment:scroll}}
+.cityband .wrap{padding-block:3rem;display:flex;justify-content:space-between;align-items:end;gap:1.5rem;flex-wrap:wrap}
+.cityband h2{font-size:clamp(1.8rem,4vw,3rem);font-weight:800;letter-spacing:-.03em;max-width:18ch}
+.cityband .eyebrow{color:#F5C35E}
+
+/* New logo */
+.logo-mark{background:none!important;border-radius:0;object-fit:contain;display:block;padding:0}
+header .logo-mark{width:44px;height:44px}
+/* Sell-your-property */
+.btn-sell{background:#fff;color:#0E3A3B;box-shadow:0 0 0 3px rgba(233,162,31,.55)}
+.btn-sell:hover{box-shadow:0 0 0 5px rgba(233,162,31,.7)}
+nav.links a[data-sell]{background:var(--brass);color:#1A1205;opacity:1;padding:.35rem .8rem;border-radius:999px}
+dialog#sellDlg{max-width:min(760px,100vw - 24px)}
+.sellbox{background:var(--surface);border-radius:18px;padding:1.4rem;max-height:calc(100dvh - 24px);overflow:auto;display:grid;gap:1rem}
+.sellbox h2{font-size:1.6rem;font-weight:800;letter-spacing:-.02em}
+#sellForm{display:grid;gap:1rem}
+#sellForm fieldset{border:1.5px solid var(--line);border-radius:14px;padding:1rem;margin:0;display:grid;gap:.8rem;min-width:0}
+#sellForm legend{font-family:var(--f-display);font-weight:700;padding:0 .4rem}
+.sg{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:.7rem}
+#sellForm label{display:grid;gap:.25rem;font-size:.82rem;font-weight:600;color:var(--muted);min-width:0}
+#sellForm label.wide{grid-column:1/-1}
+#sellForm .inp{color:var(--ink);font-weight:500}
+#sellForm .checks label,#sellForm .consent{display:flex;align-items:center;gap:.45rem;color:var(--ink)}
+#sellForm .checks label{background:var(--paper);border-radius:8px;padding:.4rem .7rem}
+#sellForm .consent{font-size:.88rem;font-weight:500}
+#sellForm .ph-add{display:grid}
+.sell-actions{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+#sellForm .inp.bad{border-color:var(--sold)}
+.sell-done{text-align:center;display:grid;gap:.6rem;justify-items:center;padding:1.5rem 0}
+.okmark{width:64px;height:64px;border-radius:50%;background:var(--ok);color:#fff;display:grid;place-items:center;font-size:2rem;font-weight:800}
+
+/* Assistant */
+.fab{bottom:calc(150px + env(safe-area-inset-bottom,0px));width:54px;height:54px}
+.botfab{position:fixed;right:calc(18px + env(safe-area-inset-right,0px));bottom:calc(78px + env(safe-area-inset-bottom,0px));z-index:46;height:58px;padding:0 1.1rem 0 .9rem;border-radius:999px;border:0;background:linear-gradient(120deg,#0E3A3B,#2E86C1);color:#fff;display:flex;align-items:center;gap:.45rem;font-weight:800;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.botfab svg{width:24px;height:24px}
+.botpanel{position:fixed;right:calc(12px + env(safe-area-inset-right,0px));bottom:calc(146px + env(safe-area-inset-bottom,0px));z-index:60;width:min(390px,calc(100vw - 24px));height:min(600px,calc(100dvh - 180px));background:var(--surface);color:var(--ink);border-radius:20px;box-shadow:0 24px 60px rgba(0,0,0,.35);display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--line)}
+.bothead{display:flex;align-items:center;gap:.7rem;padding:.8rem .9rem;background:linear-gradient(120deg,#0E3A3B,#164E4E);color:#fff}
+.bothead img{width:36px;height:36px}
+.bothead div{display:grid;flex:1;min-width:0}.bothead small{opacity:.75;font-size:.74rem}
+.bothead .close{background:rgba(255,255,255,.15);color:#fff}
+.botlog{flex:1;overflow-y:auto;padding:.9rem;display:flex;flex-direction:column;gap:.6rem;background:linear-gradient(180deg,var(--sky-soft),var(--surface) 40%)}
+.bm{max-width:88%;padding:.6rem .8rem;border-radius:14px;font-size:.92rem;white-space:pre-line;display:grid;gap:.55rem}
+.bm.bot{background:var(--surface);border:1px solid var(--line);align-self:flex-start;border-bottom-left-radius:4px}
+.bm.me{background:var(--petrol-2);color:#fff;align-self:flex-end;border-bottom-right-radius:4px}
+.bot-wa{padding:.55rem .9rem;font-size:.86rem;white-space:normal;text-align:left}
+.bres{display:grid;gap:.45rem}
+.bcard{display:grid;grid-template-columns:62px 1fr;gap:.55rem;align-items:center;text-align:left;border:1px solid var(--line);background:var(--paper);border-radius:10px;padding:.35rem;cursor:pointer;color:var(--ink)}
+.bcard img{width:62px;height:48px;object-fit:cover;border-radius:7px}
+.bcard b{display:block;font-size:.84rem}.bcard small{color:var(--muted);font-size:.76rem}
+.botchips{display:flex;gap:.4rem;overflow-x:auto;padding:.5rem .7rem;border-top:1px solid var(--line);scrollbar-width:none}
+.bchip{flex:none;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;padding:.35rem .75rem;font-size:.8rem;font-weight:600;cursor:pointer}
+.botform{display:flex;gap:.45rem;padding:.6rem .7rem calc(.6rem + env(safe-area-inset-bottom,0px))}
+.botform .inp{flex:1}.botform .btn{padding:.6rem .95rem;border-radius:12px}
+@media (max-width:620px){.cbar{bottom:calc(72px + env(safe-area-inset-bottom,0px));left:calc(12px + env(safe-area-inset-left,0px));right:calc(86px + env(safe-area-inset-right,0px));transform:none;max-width:none;font-size:.88rem;line-height:1.2}}
+@media (max-width:520px){.botfab span{display:none}.botfab{width:58px;padding:0;justify-content:center}.botpanel{right:8px;left:8px;width:auto;bottom:calc(144px + env(safe-area-inset-bottom,0px))}}
+body{margin:0}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="AMB Group Property">
+      <img class="logo-mark" src="img/logo.png" alt="AMB">
+      <span><b>AMB Group</b><small>PROPERTY · KOSOVË</small></span>
+    </a>
+    <nav class="links">
+      <a href="#prona" data-i18n="nav.listings">Pronat</a>
+      <a href="#zonat" data-i18n="nav.areas">Zonat</a>
+      <a href="#shit" data-sell data-x="sell.btn">Ke pronë për shitje?</a>
+      <a href="#kontakt" data-i18n="nav.contact">Kontakti</a>
+    </nav>
+    <button class="admin-btn" id="adminBtn" hidden>⚙ Paneli</button>
+    <button class="fav-btn-top" id="favTop" aria-label="Favorites" title="Të preferuarat">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7.5-4.6-9.5-9.3C1.1 8.3 3.3 4.5 7 4.5c2.1 0 3.6 1.2 5 3 1.4-1.8 2.9-3 5-3 3.7 0 5.9 3.8 4.5 7.2C19.5 16.4 12 21 12 21z"/></svg>
+      <span class="fav-count" id="favCount" hidden>0</span>
+    </button>
+    <div class="lang" role="group" aria-label="Language">
+      <button id="lang-sq" aria-pressed="true">SQ</button>
+      <button id="lang-en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-bg" id="heroBg" aria-hidden="true"></div>
+    <div class="grid-bg"></div>
+    <div class="skyline" data-sky="hero" aria-hidden="true"></div>
+    <div class="wrap">
+      <div>
+        <div class="eyebrow" style="color:var(--brass)" data-i18n="hero.eyebrow">Prishtinë · Fushë Kosovë · Rrethinë</div>
+        <h1 data-i18n-html="hero.title">Banesa që i shihni,<br>çmime që i <em>besoni</em>.</h1>
+        <p class="lead" data-i18n="hero.lead">Blini, shisni ose merrni me qira banesa, lokale dhe troje në lokacionet më të mira. Kontrata te noteri, fletë poseduese dhe shërbim profesional deri në çelës.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-brass" href="#prona" data-i18n="hero.cta1">Shiko pronat</a>
+          <button class="btn btn-sell" type="button" data-sell><span aria-hidden="true">＋</span> <span data-x="sell.btn">Ke pronë për shitje?</span></button>
+          <a class="btn btn-wa wa-link" href="#" target="_blank" rel="noopener" data-wa="general"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg><span data-i18n="cta.wa">Shkruani në WhatsApp</span></a>
+        </div>
+      </div>
+      <div class="mosaic" id="mosaic"></div>
+    </div>
+  </section>
+
+  <div class="wrap dock">
+    <form id="searchForm" aria-label="Kërko">
+      <div class="seg" role="group">
+        <button type="button" data-deal="all" aria-pressed="true" data-i18n="f.all">Të gjitha</button>
+        <button type="button" data-deal="sale" aria-pressed="false" data-i18n="f.sale">Shitje</button>
+        <button type="button" data-deal="rent" aria-pressed="false" data-i18n="f.rent">Qira</button>
+      </div>
+      <div class="field"><label for="s-type" data-i18n="f.type">Lloji</label>
+        <select id="s-type"><option value="all" data-i18n="f.anyType">Çdo lloj</option><option value="apt" data-i18n="t.apt">Banesë</option><option value="duplex" data-i18n="t.duplex">Dupleks</option><option value="shop" data-i18n="t.shop">Lokal</option><option value="house" data-i18n="t.house">Shtëpi</option><option value="land" data-i18n="t.land">Tokë / Parcelë</option><option value="garage" data-i18n="t.garage">Garazh</option></select></div>
+      <div class="field"><label for="s-city" data-i18n="f.city">Lokacioni</label>
+        <select id="s-city"><option value="all" data-i18n="f.anyCity">Kudo</option></select></div>
+      <div class="field" id="fBeds"><label for="s-beds" data-i18n="f.beds">Dhoma gjumi</label>
+        <select id="s-beds"><option value="0" data-i18n="f.anyBeds">Çdo numër</option><option value="1">1+</option><option value="2">2+</option><option value="3">3+</option><option value="4">4+</option></select></div>
+      <div class="field farea"><label for="s-amin"><span id="aLbl" data-i18n="f.area">Sipërfaqja</span> <select id="s-unit" aria-label="Njësia" hidden><option value="ar">ari</option><option value="ha">ha</option><option value="m2">m²</option></select><span id="aU">(m²)</span></label>
+        <div class="prange"><input id="s-amin" type="number" inputmode="decimal" min="0" step="any" placeholder="Nga" data-i18n-ph="f.from"><span>–</span><input id="s-amax" type="number" inputmode="decimal" min="0" step="any" placeholder="Deri" data-i18n-ph="f.to"></div></div>
+      <div class="field fprice"><label for="s-pmin" data-i18n="f.price">Çmimi (€)</label>
+        <div class="prange"><input id="s-pmin" type="number" inputmode="numeric" min="0" step="1000" placeholder="Nga" data-i18n-ph="f.from"><span>–</span><input id="s-pmax" type="number" inputmode="numeric" min="0" step="1000" placeholder="Deri" data-i18n-ph="f.to"></div></div>
+      <button class="btn btn-brass" type="submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span data-i18n="f.search">Kërko</span></button>
+    </form>
+  </div>
+
+  <div class="wrap stats">
+    <div class="stat"><b id="statCount">0</b><span data-i18n="st.listings">prona aktive tani</span></div>
+    <div class="stat"><b>9.6K</b><span data-i18n="st.followers">ndjekës në Facebook</span></div>
+    <div class="stat"><b id="statPhotos">0</b><span data-x="st.photos">foto reale nga pronat</span></div>
+    <div class="stat"><b>1 klik</b><span data-i18n="st.docs">për të caktuar vizitë në WhatsApp</span></div>
+  </div>
+
+  <section class="wrap mm-wrap">
+    <div class="mm">
+      <div class="grid-bg"></div>
+      <svg class="mm-art" viewBox="0 0 200 120" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M20 110V50h50v60M70 110V30h60v80M130 110V60h50v50"/><path d="M30 62h10M50 62h10M30 78h10M50 78h10M82 44h12M106 44h12M82 62h12M106 62h12M82 80h12M106 80h12M142 72h10M160 72h10M142 88h10M160 88h10"/><path d="M5 110h190"/></g></svg>
+      <div style="position:relative"><div class="eyebrow" style="color:var(--brass)" data-x="mm.eyebrow">Asistenti i pronave</div><h2 data-x="mm.t">Nuk e dini nga t'ia nisni?</h2><p data-x="mm.d">Përgjigjuni 4 pyetjeve të shpejta dhe ju tregojmë pronat që ju përshtaten më shumë.</p></div>
+      <div class="mm-acts"><button class="btn btn-brass" id="mmGo"><span data-x="mm.btn">Gjeni pronën tuaj</span> →</button><button class="btn btn-ghost" id="storyGo2">▶ <span data-x="story.btn">Shiko si Story</span></button></div>
+    </div>
+  </section>
+
+  <section class="block" id="prona">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><div class="eyebrow" data-i18n="l.eyebrow">Ofertat</div><h2 data-i18n="l.title">Pronat në dispozicion</h2></div>
+        <button class="btn btn-ink btn-sm" id="storyGo">▶ <span data-x="story.btn">Shiko si Story</span></button>
+      </div>
+      <div class="recent" id="recent" hidden></div>
+      <div class="filters" id="chips">
+        <button class="chip" data-chip="all" aria-pressed="true" data-i18n="c.all">Të gjitha</button>
+        <button class="chip" data-chip="furnished" aria-pressed="false" data-i18n="c.furnished">E mobiluar</button>
+        <button class="chip" data-chip="notary" aria-pressed="false" data-i18n="c.notary">Me fletë poseduese / noter</button>
+        <button class="chip" data-chip="priced" aria-pressed="false" data-i18n="c.priced">Me çmim të publikuar</button>
+        <button class="chip" data-chip="fav" aria-pressed="false" data-i18n="c.fav">♥ Të preferuarat</button>
+        <button class="chip" data-chip="sold" aria-pressed="false" data-i18n="c.sold">Të shitura</button>
+        <span class="spacer"></span>
+        <label class="sr" for="sort" hidden>Sort</label>
+        <select id="sort">
+          <option value="new" data-i18n="s.new">Më të rejat</option>
+          <option value="priceAsc" data-i18n="s.priceAsc">Çmimi: ulët → lartë</option>
+          <option value="areaDesc" data-i18n="s.areaDesc">Sipërfaqja: më e madhe</option>
+          <option value="areaAsc" data-i18n="s.areaAsc">Sipërfaqja: më e vogël</option>
+        </select>
+      </div>
+      <p class="result-note" id="resultNote"></p>
+      <div class="cards" id="cards"></div>
+    </div>
+  </section>
+
+  <section class="film" aria-label="Foto nga pronat">
+    <div class="film-row" id="filmA"></div>
+    <div class="film-row" id="filmB"></div>
+    <div class="film-quote"><div><h2><span data-x="film.t1">Pronën tuaj, në</span> <em data-x="film.t2">duar të sigurta</em>.</h2><p data-x="film.s">Aty ku gjeni zgjidhje · AMB Group Property</p></div></div>
+  </section>
+
+  <section class="block plans-sec">
+    <div class="wrap plans">
+      <div class="plans-copy">
+        <div class="eyebrow" data-x="pl.eyebrow">Planimetri</div>
+        <h2 data-x="pl.t">Shihni planin para se ta vizitoni</h2>
+        <p data-x="pl.d">Çdo m² i shënuar: sallon, dhoma, banjo, ballkon. Kështu e dini saktë çfarë po blini.</p>
+      </div>
+      <div class="plans-grid" id="plansGrid"></div>
+    </div>
+  </section>
+
+  <section class="block" id="zonat" style="padding-top:1rem">
+    <div class="wrap">
+      <div class="sec-head"><div><div class="eyebrow" data-i18n="a.eyebrow">Ku punojmë</div><h2 data-i18n="a.title">Zonat tona</h2></div></div>
+      <div class="areas" id="areas"></div>
+    </div>
+  </section>
+
+  <section class="cityband">
+    <div class="wrap">
+      <div><div class="eyebrow" data-x="cb.e">Prishtinë · Fushë Kosovë · Rrethinë</div><h2 data-x="cb.t">Qyteti po rritet. Zgjidhni vendin tuaj në të.</h2></div>
+      <a class="btn btn-brass" href="#prona" data-x="cb.b">Shiko pronat</a>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="sec-head"><div><div class="eyebrow" data-i18n="p.eyebrow">Si funksionon</div><h2 data-i18n="p.title">Nga vizita te çelësi</h2></div></div>
+      <div class="steps">
+        <div class="step"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span><b>01</b><h3 data-i18n="p.1t">Zgjidhni pronën</h3><p data-i18n="p.1d">Filtroni sipas zonës, dhomave dhe buxhetit. Ruani me ♥ ato që ju pëlqejnë.</p></div>
+        <div class="step"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="m9 15 2 2 4-4"/></svg></span><b>02</b><h3 data-i18n="p.2t">Caktoni vizitën</h3><p data-i18n="p.2d">Zgjidhni ditën dhe orën, na shkruani në WhatsApp me një klik.</p></div>
+        <div class="step"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg></span><b>03</b><h3 data-i18n="p.3t">Verifikojmë dokumentet</h3><p data-i18n="p.3d">Fletë poseduese, kontratë te noteri dhe gjendje juridike e pastër.</p></div>
+        <div class="step"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M17 6l3 3M15 8l2 2"/></svg></span><b>04</b><h3 data-i18n="p.4t">Merrni çelësat</h3><p data-i18n="p.4d">Ju shoqërojmë deri në nënshkrim dhe bartjen e pronës.</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer id="kontakt">
+  <div class="skyline top" data-sky="foot" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <a class="logo" href="#top"><img class="logo-mark" src="img/logo.png" alt="AMB"><span><b>AMB Group Property</b><small>PROPERTY · KOSOVË</small></span></a>
+      <p style="opacity:.75;margin-top:1rem;max-width:34ch" data-i18n="ft.tag">Aty ku gjeni zgjidhje! Pronën tuaj, në duar të sigurta.</p>
+    </div>
+    <div>
+      <h4 data-i18n="ft.contact">Kontakti</h4>
+      <p class="mono">+383 49 316 689</p>
+      <p data-i18n="ft.apps">WhatsApp · Viber · Telefon</p>
+      <p class="mono" style="font-size:.9rem">ambgroup.ks@gmail.com</p>
+    </div>
+    <div>
+      <h4 data-i18n="ft.follow">Na ndiqni</h4>
+      <p><a href="https://www.facebook.com/ambgroupproperty" target="_blank" rel="noopener">Facebook · AMB Group Property</a></p>
+      <p style="opacity:.6;font-size:.85rem;margin-top:1.2rem">© 2026 AMB Group Property</p>
+      <p style="opacity:.45;font-size:.75rem">Disa foto sfondi janë ilustruese, nga Pexels.</p>
+    </div>
+  </div>
+</footer>
+
+<a class="fab wa-link" href="#" target="_blank" rel="noopener" data-wa="general" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></a>
+
+<button class="botfab" id="botFab" type="button" aria-expanded="false" aria-controls="botPanel" aria-label="Asistenti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h.01M12 10h.01M16 10h.01" stroke-width="3" stroke-linecap="round"/></svg><span>Pyet</span></button>
+<section class="botpanel" id="botPanel" hidden aria-label="Asistenti">
+  <header class="bothead"><img src="img/logo.png" alt=""><div><b id="botTitle">Asistenti AMB</b><small id="botSub"></small></div><button class="close" type="button" id="botClose" aria-label="Mbyll">×</button></header>
+  <div class="botlog" id="botLog" aria-live="polite"></div>
+  <div class="botchips" id="botChips"></div>
+  <form class="botform" id="botForm"><input class="inp" id="botIn" autocomplete="off" maxlength="400" placeholder="Shkruani pyetjen…"><button class="btn btn-brass" type="submit" aria-label="Dërgo">➤</button></form>
+</section>
+<div class="cbar" id="cbar" hidden><span id="cbarText"></span><button class="btn btn-brass" id="cbarGo" data-i18n="cmp.go">Krahaso</button><button class="copy" id="cbarClear" style="background:transparent;color:inherit;border-color:rgba(255,255,255,.3)">✕</button></div>
+
+<dialog id="detail" aria-label="Detajet"><div class="sheet" id="sheet"></div></dialog>
+<dialog id="lb" aria-label="Fotot"><div class="lb-track" id="lbTrack"></div><button class="lb-btn lb-x" id="lbX" aria-label="Mbyll">×</button><button class="lb-btn lb-p" data-lb="-1" aria-label="Previous">‹</button><button class="lb-btn lb-n" data-lb="1" aria-label="Next">›</button><span class="lb-c" id="lbC"></span></dialog>
+<dialog id="cmpDlg" aria-label="Krahasimi"><div class="cmp" id="cmpBody"></div></dialog>
+<dialog id="sellDlg" aria-label="Regjistro pronën">
+ <div class="sellbox">
+  <div class="info-top"><div><div class="eyebrow" data-x="sell.e">Për pronarët</div><h2 data-x="sell.t">Regjistroni pronën tuaj</h2></div><button class="close" type="button" data-sellx aria-label="Mbyll">×</button></div>
+  <p class="desc" data-x="sell.d">Plotësoni të dhënat dhe ngarkoni fotot. Ekipi ynë e shqyrton pronën dhe e publikon pasi ta aprovojë. Në shpallje del numri i AMB Group, ndërsa kontakti juaj mbetet vetëm te ne.</p>
+  <form id="sellForm" name="prona-e-re" method="POST" data-netlify="true" netlify-honeypot="bot-field" enctype="multipart/form-data" novalidate>
+   <input type="hidden" name="form-name" value="prona-e-re">
+   <p hidden><label>Mos e plotësoni <input name="bot-field" id="sf-bot"></label></p>
+   <fieldset><legend data-x="sell.l1">Të dhënat tuaja (nuk publikohen)</legend>
+    <div class="sg">
+     <label><span data-x="sf.name">Emri dhe mbiemri *</span><input class="inp" id="sf-name" name="emri" required autocomplete="name"></label>
+     <label><span data-x="sf.phone">Telefoni / WhatsApp *</span><input class="inp" id="sf-phone" name="telefoni" type="tel" required autocomplete="tel" placeholder="+383 4x xxx xxx"></label>
+     <label><span>Email</span><input class="inp" id="sf-email" name="email" type="email" autocomplete="email"></label>
+    </div>
+   </fieldset>
+   <fieldset><legend data-x="sell.l2">Prona</legend>
+    <div class="sg">
+     <label><span data-x="sf.deal">Shpallja</span><select class="inp" id="sf-deal" name="shpallja"><option>Shitje</option><option>Qira</option></select></label>
+     <label><span data-x="sf.type">Lloji</span><select class="inp" id="sf-type" name="lloji"><option>Banesë</option><option>Shtëpi</option><option>Dupleks</option><option>Lokal</option><option>Tokë / Parcelë</option></select></label>
+     <label><span data-x="sf.city">Qyteti</span><select class="inp" id="sf-city" name="qyteti"><option>Prishtinë</option><option>Fushë Kosovë</option><option>Rrethinë</option></select></label>
+     <label class="wide"><span data-x="sf.addr">Lagjja / adresa *</span><input class="inp" id="sf-addr" name="adresa" required placeholder="p.sh. Bresje, Rr. Tahir Zemaj"></label>
+     <label><span data-x="sf.m2">Sipërfaqja (m²)</span><input class="inp" id="sf-m2" name="siperfaqja" type="number" min="0" step="0.01" inputmode="decimal"></label>
+     <label><span data-x="sf.floor">Kati</span><input class="inp" id="sf-floor" name="kati" type="number" min="-2" max="60"></label>
+     <label><span data-x="sf.beds">Dhoma gjumi</span><input class="inp" id="sf-beds" name="dhoma" type="number" min="0" max="12"></label>
+     <label><span data-x="sf.baths">Banjo</span><input class="inp" id="sf-baths" name="banjo" type="number" min="0" max="8"></label>
+     <label><span data-x="sf.price">Çmimi i kërkuar (€)</span><input class="inp" id="sf-price" name="cmimi" type="number" min="0" step="100" inputmode="numeric"></label>
+     <label><span data-x="sf.docs">Dokumentet</span><select class="inp" id="sf-docs" name="dokumentet"><option>Fletë poseduese</option><option>Kontratë te noteri</option><option>Në procedurë</option><option>Tjetër</option></select></label>
+    </div>
+    <div class="checks"><label><input type="checkbox" id="sf-furn" name="e_mobiluar" value="Po"> <span data-x="sf.furn">E mobiluar</span></label><label><input type="checkbox" id="sf-lift" name="ashensor" value="Po"> <span data-x="sf.lift">Ashensor</span></label><label><input type="checkbox" id="sf-park" name="parking" value="Po"> Parking</label></div>
+    <label class="wide"><span data-x="sf.desc">Përshkrimi</span><textarea class="inp" id="sf-desc" name="pershkrimi" rows="4" maxlength="1500" placeholder="Organizimi, orientimi, ngrohja, ballkoni, afërsia me shkolla e dyqane..."></textarea></label>
+   </fieldset>
+   <fieldset><legend data-x="sell.l3">Fotot (deri në 8)</legend>
+    <div class="ph-grid" id="sfGrid"></div>
+    <label class="ph-add" id="sfAdd"><input type="file" id="sf-pick" accept="image/*" multiple hidden><span><b>＋</b> <span data-x="sf.add">Shtoni foto</span><br><small class="fine" data-x="sf.addh">Zvogëlohen automatikisht</small></span></label>
+    <div hidden><input type="file" name="foto1"><input type="file" name="foto2"><input type="file" name="foto3"><input type="file" name="foto4"><input type="file" name="foto5"><input type="file" name="foto6"><input type="file" name="foto7"><input type="file" name="foto8"></div>
+   </fieldset>
+   <label class="consent"><input type="checkbox" id="sf-ok" name="pelqimi" value="Po" required> <span data-x="sf.ok">Pajtohem që AMB Group të më kontaktojë dhe ta publikojë pronën pas aprovimit.</span></label>
+   <div class="sell-actions"><button class="btn btn-brass" type="submit" id="sfSend" data-x="sf.send">Dërgo për aprovim</button><span class="fine" id="sfStatus" role="status"></span></div>
+  </form>
+  <div class="sell-done" id="sellDone" hidden>
+   <div class="okmark">✓</div><h3 data-x="sd.t">Faleminderit! Prona u dërgua.</h3><p class="desc" data-x="sd.d">E shqyrtojmë dhe ju kontaktojmë në telefon. Prona publikohet pasi ta aprovojmë.</p>
+   <button class="btn btn-ghost" type="button" data-sellx data-x="sd.c">Mbyll</button>
+  </div>
+ </div>
+</dialog>
+<dialog id="quizDlg" aria-label="Asistenti"><div class="quiz" id="quizBody"></div></dialog>
+<dialog id="adminDlg" aria-label="Paneli"><div class="adm" id="admBody"></div></dialog>
+<div class="story" id="story" hidden>
+  <button class="story-nav up" data-st="pl" aria-label="Previous property">↑</button>
+  <div class="story-frame" id="storyFrame"></div>
+  <button class="story-nav down" data-st="nl" aria-label="Next property">↓</button>
+</div>
+<div class="toast" id="toast" hidden></div>
+
+<script src="photos.js"></script>
+<script src="config.js"></script>
+<script>
+const PHONE = "38349316689";
+const PHOTOS = window.__PHOTOS || {}; // filled below
+/* Listings taken from the AMB Group Property Facebook page posts (Dec 2026). */
+const BASE = [
+ {id:32,type:"apt",deal:"sale",city:"fk",area:"Bresje",street:"Kompleksi Miri Construction",m2:78.56,floor:7,beds:2,baths:1,price:60000,docs:"flete",rooms:["salon","kitchen","bed2","bath","storage","terrace"],sq:"Banesë me çmim të favorshëm në Kompleksin Miri Construction. Kodi i pronës A101.",en:"Well-priced apartment in the Miri Construction complex. Property code A101."},
+ {id:22,type:"apt",deal:"sale",city:"pr",area:"Prishtina e Re",street:"Lagjja Prishtina e Re",m2:116.42,floor:4,beds:3,baths:2,ppm:1100,ready:"08/2026",docs:"noter",rooms:["salon","kitchen","bed3","bath","wc","terrace"],sq:"Banesë 3+1 në lagjen Prishtina e Re, 1.100 € për m².",en:"3-bedroom apartment in Prishtina e Re, €1,100 per m²."},
+ {id:20,type:"apt",deal:"sale",city:"fk",area:"Tahir Zemaj",street:"Rr. Tahir Zemaj",m2:77.08,floor:4,beds:2,baths:1,price:null,docs:"noter",rooms:["salon","kitchen","bed2","bath","storage","terrace"],sq:"Organizim praktik, ideal për familje. Në të njëjtin objekt ofrohen edhe njësi 78.21 m² dhe 86.99 m².",en:"Practical layout, ideal for a family. Units of 78.21 m² and 86.99 m² are also available in the same building."},
+ {id:18,type:"duplex",deal:"sale",city:"pr",area:"Shefqet Pllana",street:"2 min nga Rr. Muharrem Fejza",m2:167,floor:1,beds:4,baths:3,price:null,docs:null,extra:"terrace34",rooms:["salon","kitchen","bed4","dressing","bath2","wc","terrace34"],sq:"Dupleks ekskluziv në dy kate: sallon, kuzhinë dhe terasë 34 m² poshtë; 4 dhoma gjumi, garderobë dhe 2 banjo lart.",en:"Exclusive two-level duplex: living room, kitchen and a 34 m² terrace downstairs; 4 bedrooms, walk-in wardrobe and 2 bathrooms upstairs."},
+ {id:16,type:"apt",deal:"sale",city:"fk",area:"Islam Pajaziti",street:"afër Xhamisë së Re",m2:52.88,floor:1,beds:1,baths:1,price:null,docs:"flete",rooms:["salon","kitchen","bed1","bath","storage","terrace"],sq:"Organizim shumë praktik, zgjedhje e mirë për banim ose investim.",en:"A very practical layout, good for living in or as an investment."},
+ {id:11,type:"apt",deal:"sale",city:"fk",area:"Bresje",street:"afër Albi Market",m2:60.44,floor:4,beds:1,baths:1,price:null,docs:"noter",rooms:["salon","kitchen","bed1","bath","storage","terrace"],sq:"Banesë 1+1 pranë Albi Market, me qasje të lehtë në shërbime dhe rrugët kryesore.",en:"1-bedroom apartment by Albi Mall with easy access to services and main roads."},
+ {id:10,type:"apt",deal:"sale",city:"pr",area:"Emshir",street:"Emshir, Prishtinë",m2:null,floor:2,beds:1,baths:1,price:null,docs:null,rooms:["salon","kitchen","bed1","bath","balc"],sq:"Banesë super moderne me ngrohje me termokos. Afër shkollave, supermarketeve, spitaleve dhe çerdheve.",en:"Super modern apartment with its own boiler heating. Close to schools, supermarkets, hospitals and kindergartens."},
+ {id:9,type:"apt",deal:"sale",city:"pr",area:"Dardani",street:"Dardania, Prishtinë",m2:58.8,floor:6,beds:1,baths:1,price:null,furnished:true,lift:true,docs:null,rooms:["salon","kitchen","bed1","bath","laundry","balc"],sq:"E renovuar tërësisht dhe e mobiluar komplet, gati për banim. Ballkon me pamje të hapur nga Dardania.",en:"Fully renovated and fully furnished, ready to move in. Balcony with an open view over Dardania."},
+ {id:8,type:"land",deal:"sale",city:"other",area:"Makresh · Novobërdë",street:"në skaj të rrugës",m2:null,floor:null,beds:0,baths:0,price:null,docs:null,rooms:["road","water","power"],sq:"Super ofertë: tokë në skaj të rrugës, ujë dhe rrymë afër parcelës. Për biznes, restorant, vila ose agroturizëm.",en:"Great offer: roadside land with water and power next to the plot. For a business, restaurant, villas or agritourism."},
+ {id:7,type:"apt",deal:"rent",city:"pr",area:"Muharrem Fejza",street:"Rr. Muharrem Fejza",m2:85,floor:1,beds:2,baths:2,price:500,furnished:true,docs:null,rooms:["salon","kitchen","bed2","bath","wc","balcbig"],sq:"Mobilje krejt të reja, e pabanuar asnjëherë. Ngrohje në dysheme, kuzhinë e pajisur plotësisht. Depozitë: 1 qira.",en:"Brand-new furniture, never lived in. Underfloor heating and a fully equipped kitchen. Deposit: one month's rent."},
+ {id:3,type:"apt",deal:"sale",city:"fk",area:"Tahir Zemaj",street:"Rr. Tahir Zemaj",m2:69.99,floor:3,beds:2,baths:1,price:null,docs:"noter",rooms:["salon","kitchen","bed2","bath","storage","terrace"],sq:"Banesë 2+1 me kontratë te noteri.",en:"2-bedroom apartment with a notarised contract."},
+ {id:2,type:"apt",deal:"sale",city:"pr",area:"Shefqet Pllana",street:"Rr. Shefqet Pllana",m2:80.82,floor:6,beds:2,baths:1,price:null,ready:"02/2027",docs:null,rooms:["salon","kitchen","bed2","bath","terrace"],sq:"Banesë 2+1 në ndërtim, përfundon në shkurt 2027.",en:"2-bedroom apartment under construction, completed February 2027."},
+ {id:1,type:"apt",deal:"sale",city:"fk",area:"Fushë Kosovë",street:"Fushë Kosovë",m2:111.6,floor:2,beds:2,baths:2,price:null,furnished:true,docs:"flete",rooms:["salon","kitchen","bed2","bath2","hall","terrace"],sq:"E mobiluar me pajisje thuajse të reja (vlera e pajisjeve elektronike 15.000 €). Blerësi hyn pa asnjë investim.",en:"Furnished with nearly new appliances (electronics worth €15,000). Move in without spending a cent more."}
+];
+/* Live layer: listings the agency adds or edits from the panel are stored in the artifact database
+   (collection "listings", doc id = listing id) and merged over the built-in ones. */
+let ALL = BASE.map(b=>({...b}));
+let L = ALL.slice();
+let DBDOCS = {};
+const esc = s => String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+/* Supabase (live site): set in config.js. Empty config = the built-in listings below. */
+const SB=(()=>{ const c=window.AMB_SUPABASE||{}; const url=String(c.url||"").trim().replace(/\/+$/,""); return /^https:\/\/[a-z0-9-]+\.supabase\.co$/.test(url)&&typeof c.anonKey==="string"&&c.anonKey.length>20?{url,key:c.anonKey.trim()}:null; })();
+let REMOTE=false;
+const okPhoto = s => typeof s==="string" && (/^a:[0-9a-f]{32}$/.test(s) || /^img\/[\w.-]+\.jpg$/.test(s) || (!!SB && s.startsWith(SB.url+"/storage/v1/object/public/photos/") && /^[\w\/.-]+\.(jpe?g|png|webp)$/i.test(s.slice(SB.url.length+33))));
+const photoSrc = s => s.startsWith("a:") ? "/_blob/"+s.slice(2) : s;
+/* Extra details per property type (land size unit, heating, orientation…) */
+const EXO={unit:["m2","ar","ha"],land:["ndertimore","bujqesore","pyll","livadh","industriale","perzier"],cond:["new","asnew","good","reno"],heat:["floor","rad","central","boiler","stove"],orient:["N","S","E","W"]};
+const EXB=["permit","road","utilities","sewage","garage","ac","parking"];
+function cleanExtra(x){ const o={};
+  if(EXO.unit.includes(x.unit)) o.unit=x.unit; if(EXO.land.includes(x.land)) o.land=x.land; if(EXO.cond.includes(x.cond)) o.cond=x.cond;
+  if(Array.isArray(x.heat)) o.heat=x.heat.filter(v=>EXO.heat.includes(v)); if(Array.isArray(x.orient)) o.orient=x.orient.filter(v=>EXO.orient.includes(v));
+  EXB.forEach(k=>{ if(x[k]===true) o[k]=true; }); if(typeof x.garage_m2==="number"&&isFinite(x.garage_m2)&&x.garage_m2>0) o.garage_m2=x.garage_m2;
+  return o; }
+const EXL={
+ land:{ndertimore:["Ndërtimore","Building land"],bujqesore:["Bujqësore","Agricultural"],pyll:["Pyll","Forest"],livadh:["Livadh","Meadow"],industriale:["Industriale","Industrial"],perzier:["E përzier","Mixed use"]},
+ cond:{new:["E re","New"],asnew:["Si e re","As new"],good:["Gjendje e mirë","Good condition"],reno:["Për renovim","Needs renovation"]},
+ heat:{floor:["Ngrohje nën dysheme","Underfloor heating"],rad:["Radiatorë","Radiators"],central:["Ngrohje qendrore","Central heating"],boiler:["Kaldajë / termokos","Boiler"],stove:["Sobë / pellet","Stove / pellets"]},
+ orient:{N:["Veri","North"],S:["Jug","South"],E:["Lindje","East"],W:["Perëndim","West"]},
+ b:{permit:["Me leje ndërtimi","Building permit"],road:["Qasje në rrugë","Road access"],utilities:["Ujë dhe rrymë afër","Water & power nearby"],sewage:["Kanalizim","Sewage"],garage:["Garazh","Garage"],ac:["Kondicioner","Air conditioning"],parking:["Parking","Parking"]}};
+const exL=(g,k)=>{ const v=EXL[g]&&EXL[g][k]; return v? v[lang==="sq"?0:1] : ""; };
+function areaTxt(l){ if(!l.m2) return ""; const u=(l.extra&&l.extra.unit)||(l.type==="land"?"ar":"m2");
+  if(u==="ha") return `${fmt(Math.round(l.m2/100)/100)} ha`; if(u==="ar") return `${fmt(Math.round(l.m2)/100)} ${lang==="sq"?"ari":"ares"}`; return `${fmtM2(l.m2)} m²`; }
+function featList(l){ const x=l.extra||{}, f=[];
+  if(x.land) f.push(exL("land",x.land)); if(x.cond) f.push(exL("cond",x.cond));
+  (x.heat||[]).forEach(h=>f.push(exL("heat",h))); EXB.forEach(k=>{ if(x[k]) f.push(exL("b",k)+(k==="garage"&&x.garage_m2?` ${fmtM2(x.garage_m2)} m²`:"")); });
+  if(x.orient&&x.orient.length) f.push((lang==="sq"?"Orientimi: ":"Facing: ")+x.orient.map(o=>exL("orient",o)).join(", "));
+  return f.filter(Boolean); }
+function cleanDoc(d){
+  const o={};
+  ["area","street","sq","en","ready","title"].forEach(k=>{ if(typeof d[k]==="string") o[k]=esc(d[k].trim().slice(0,1200)); });
+  if(d.extra && typeof d.extra==="object") o.extra=cleanExtra(d.extra);
+  ["m2","floor","beds","baths","price","ppm"].forEach(k=>{ if(typeof d[k]==="number" && isFinite(d[k])) o[k]=d[k]; else if(d[k]===null) o[k]=null; });
+  if(["sale","rent"].includes(d.deal)) o.deal=d.deal;
+  if(["apt","duplex","house","shop","land","garage"].includes(d.type)) o.type=d.type;
+  if(typeof d.city==="string" && CITY[d.city]) o.city=d.city;
+  if("docs" in d && ["flete","noter","rregullt",null].includes(d.docs)) o.docs=d.docs;
+  ["furnished","lift","sold","hidden","featured"].forEach(k=>{ if(typeof d[k]==="boolean") o[k]=d[k]; });
+  if(Array.isArray(d.rooms)) o.rooms=d.rooms.filter(r=>typeof r==="string" && ROOMS[r]);
+  if(Array.isArray(d.photos)) o.photos=d.photos.filter(okPhoto).slice(0,40);
+  if(typeof d.updated==="number") o.updated=d.updated;
+  return o;
+}
+function rebuild(){
+  const byId=new Map((REMOTE?[]:BASE).map(b=>[b.id,{...b}]));
+  for(const [k,d] of Object.entries(DBDOCS)){
+    const id=+k; if(!Number.isSafeInteger(id) || id<=0 || !d) continue;
+    const c=cleanDoc(d);
+    if(byId.has(id)) Object.assign(byId.get(id),c);
+    else if(c.type && c.deal && c.city) byId.set(id,{id,area:"",street:"",rooms:[],sq:"",en:"",beds:0,baths:0,floor:null,m2:null,price:null,docs:null,...c,isNew:true});
+  }
+  ALL=[...byId.values()]; L=ALL.filter(l=>!l.hidden);
+}
+const CITY = {pr:{sq:"Prishtinë",en:"Prishtina"},fk:{sq:"Fushë Kosovë",en:"Fushë Kosovë"},other:{sq:"Rrethinë",en:"Surroundings"}};
+const ROOMS = {salon:["Sallon","Living room"],kitchen:["Kuzhinë","Kitchen"],bed1:["1 dhomë gjumi","1 bedroom"],bed2:["2 dhoma gjumi","2 bedrooms"],bed3:["3 dhoma gjumi","3 bedrooms"],bed4:["4 dhoma gjumi","4 bedrooms"],bath:["Banjo","Bathroom"],bath2:["2 banjo","2 bathrooms"],wc:["Tualet i veçantë","Separate WC"],storage:["Depo / shpajz","Storage room"],terrace:["Terasë","Terrace"],terrace34:["Terasë 34 m²","34 m² terrace"],balc:["Ballkon","Balcony"],balc2:["2 ballkone","2 balconies"],balcbig:["Ballkon i madh","Large balcony"],glassbalc:["Ballkon me xhama","Glazed balcony"],hall:["Korridor me 2 paradhoma","Hallway, 2 entry halls"],dressing:["Garderobë","Walk-in wardrobe"],laundry:["Hapësirë lavanderie","Laundry space"],road130:["130 m qasje në rrugë","130 m road frontage"],road:["Qasje në rrugë","Road access"],water:["Ujë afër","Water nearby"],power:["Rrymë afër","Power nearby"],nature:["Ambient i qetë","Quiet setting"],light:["Dritë natyrale","Natural light"],parking:["Parking afër","Parking nearby"],twoEntr:["Dy hyrje","Two entrances"],glass:["Fasadë me xhama","Glass façade"],heating:["Ngrohje qendrore","Central heating"]};
+const T = {
+ sq:{"nav.listings":"Pronat","nav.areas":"Zonat","nav.sell":"Shitni pronën","nav.contact":"Kontakti","hero.eyebrow":"Prishtinë · Fushë Kosovë · Rrethinë","hero.title":"Banesa që i shihni,<br>çmime që i <em>besoni</em>.","hero.lead":"Blini, shisni ose merrni me qira banesa, lokale dhe troje në lokacionet më të mira. Kontrata te noteri, fletë poseduese dhe shërbim profesional deri në çelës.","hero.cta1":"Shiko pronat","cta.wa":"Shkruani në WhatsApp","f.all":"Të gjitha","f.sale":"Shitje","f.rent":"Qira","f.type":"Lloji","f.anyType":"Çdo lloj","t.apt":"Banesë","t.duplex":"Dupleks","t.shop":"Lokal","t.land":"Tokë / Parcelë","t.house":"Shtëpi","t.garage":"Garazh","f.price":"Çmimi (€)","f.area":"Sipërfaqja","f.from":"Nga","f.to":"Deri","f.city":"Lokacioni","f.anyCity":"Kudo","f.beds":"Dhoma gjumi","f.anyBeds":"Çdo numër","f.search":"Kërko","st.listings":"prona aktive tani","st.followers":"ndjekës në Facebook","st.sold":"të shitura së fundmi","st.docs":"për të caktuar vizitë në WhatsApp","l.eyebrow":"Ofertat","l.title":"Pronat në dispozicion","c.all":"Të gjitha","c.furnished":"E mobiluar","c.notary":"Me fletë poseduese / noter","c.priced":"Me çmim të publikuar","c.fav":"♥ Të preferuarat","c.sold":"Të shitura","s.new":"Më të rejat","s.priceAsc":"Çmimi: ulët → lartë","s.areaDesc":"Sipërfaqja: më e madhe","s.areaAsc":"Sipërfaqja: më e vogël","a.eyebrow":"Ku punojmë","a.title":"Zonat tona","p.eyebrow":"Si funksionon","p.title":"Nga vizita te çelësi","p.1t":"Zgjidhni pronën","p.1d":"Filtroni sipas zonës, dhomave dhe buxhetit. Ruani me ♥ ato që ju pëlqejnë.","p.2t":"Caktoni vizitën","p.2d":"Zgjidhni ditën dhe orën, na shkruani në WhatsApp me një klik.","p.3t":"Verifikojmë dokumentet","p.3d":"Fletë poseduese, kontratë te noteri dhe gjendje juridike e pastër.","p.4t":"Merrni çelësat","p.4d":"Ju shoqërojmë deri në nënshkrim dhe bartjen e pronës.","o.eyebrow":"Për pronarët","o.title":"Keni pronë për shitje ose qira? Ne kemi blerësit.","o.b1":"Marketing profesional në rrjetet sociale para 9.6K ndjekësve","o.b2":"Vlerësim korrekt i pronës suaj","o.b3":"Diskrecion dhe besueshmëri maksimale","o.b4":"Kërkojmë edhe tokë për ndërtim në Prishtinë e Fushë Kosovë","o.formTitle":"Na tregoni për pronën tuaj","ph.name":"Emri","ph.phone":"Telefoni","ph.loc":"Lokacioni dhe sipërfaqja (p.sh. Bresje, 85 m²)","o.send":"Dërgo në WhatsApp","o.fine":"Mesazhi hapet në WhatsApp me të dhënat tuaja, gati për dërgim.","ft.tag":"Aty ku gjeni zgjidhje! Pronën tuaj, në duar të sigurta.","ft.contact":"Kontakti","ft.apps":"WhatsApp · Viber · Telefon","ft.follow":"Na ndiqni","cmp.go":"Krahaso",
+  floor:"KATI",ground:"P",m2:"m²",beds:"dhoma",baths:"banjo",ask:"Çmimi sipas marrëveshjes",perMonth:"/muaj",sold:"E shitur",rent:"Qira",sale:"Shitje",furnished:"E mobiluar",ready:"Gati",photos:"foto",results:n=>`${n} prona`,noRes:"Asnjë pronë nuk përputhet me këtë kërkim. Na shkruani dhe ju gjejmë një të tillë.",compare:"Krahaso",cmpN:n=>n<2?`${n} e zgjedhur · zgjidhni edhe 1–2 prona`:`${n} prona për krahasim`,cmpTitle:"Krahasimi i pronave",area:"Sipërfaqja",price:"Çmimi",ppm:"€ / m²",loc:"Lokacioni",layout:"Organizimi",docs:"Dokumentet",flete:"Fletë poseduese",noter:"Kontratë te noteri",rregullt:"Dokumentacion i rregullt",visit:"Caktoni një vizitë",day:"Dita",time:"Ora",name:"Emri juaj",phone:"Telefoni",sendVisit:"Rezervo vizitën në WhatsApp",call:"Telefononi",copy:"Kopjo",copied:"Numri u kopjua",viber:"Viber",calc:"Kalkulatori i kredisë",down:"Pagesa fillestare",years:"Vite",rate:"Interesi vjetor",monthly:"Kësti mujor",calcFine:"Llogaritje orientuese. Kushtet përfundimtare i cakton banka.",share:"Kopjo linkun",linkCopied:"Linku u kopjua",waGeneral:"Përshëndetje AMB Group, jam i interesuar për një pronë.",waListing:(l,u)=>`Përshëndetje AMB Group, jam i interesuar për: ${u}. A është ende në dispozicion?`,waVisit:(l,u,d,t,n,p)=>`Përshëndetje AMB Group, dëshiroj të vizitoj: ${u}.\nDita: ${d}, ora: ${t}.\nEmri: ${n}, tel: ${p}`,waOwner:(n,p,ty,de,lo)=>`Përshëndetje AMB Group, kam një pronë për ${de.toLowerCase()}: ${ty}. ${lo}\nEmri: ${n}, tel: ${p}`,favAdd:"U ruajt te të preferuarat",favRm:"U hoq nga të preferuarat",cmpMax:"Mund të krahasoni deri në 3 prona",areaN:n=>`${n} prona aktive`,today:"Sot",tomorrow:"Nesër",fillName:"Shkruani emrin dhe telefonin",building:"Në ndërtim",land:"Tokë"},
+ en:{"nav.listings":"Listings","nav.areas":"Areas","nav.sell":"Sell with us","nav.contact":"Contact","hero.eyebrow":"Prishtina · Fushë Kosovë · Surroundings","hero.title":"Homes you can see,<br>prices you can <em>trust</em>.","hero.lead":"Buy, sell or rent apartments, shops and land in the best locations. Notarised contracts, title deeds and professional service all the way to the keys.","hero.cta1":"Browse listings","cta.wa":"Message us on WhatsApp","f.all":"All","f.sale":"Buy","f.rent":"Rent","f.type":"Type","f.anyType":"Any type","t.apt":"Apartment","t.duplex":"Duplex","t.shop":"Commercial","t.land":"Land / Plot","t.house":"House","t.garage":"Garage","f.price":"Price (€)","f.area":"Size","f.from":"From","f.to":"To","f.city":"Location","f.anyCity":"Anywhere","f.beds":"Bedrooms","f.anyBeds":"Any","f.search":"Search","st.listings":"active listings now","st.followers":"Facebook followers","st.sold":"recently sold","st.docs":"to book a viewing on WhatsApp","l.eyebrow":"Listings","l.title":"Available properties","c.all":"All","c.furnished":"Furnished","c.notary":"Title deed / notarised","c.priced":"Price listed","c.fav":"♥ Favorites","c.sold":"Sold","s.new":"Newest","s.priceAsc":"Price: low → high","s.areaDesc":"Size: largest","s.areaAsc":"Size: smallest","a.eyebrow":"Where we work","a.title":"Our areas","p.eyebrow":"How it works","p.title":"From viewing to keys","p.1t":"Pick a property","p.1d":"Filter by area, bedrooms and budget. Save the ones you like with ♥.","p.2t":"Book a viewing","p.2d":"Choose a day and time and message us on WhatsApp in one tap.","p.3t":"We check the papers","p.3d":"Title deed, notarised contract and a clean legal status.","p.4t":"Get the keys","p.4d":"We stay with you until signing and the transfer of ownership.","o.eyebrow":"For owners","o.title":"Selling or renting out a property? We have the buyers.","o.b1":"Professional social media marketing to 9.6K followers","o.b2":"A fair valuation of your property","o.b3":"Full discretion and reliability","o.b4":"We are also looking for building land in Prishtina and Fushë Kosovë","o.formTitle":"Tell us about your property","ph.name":"Name","ph.phone":"Phone","ph.loc":"Location and size (e.g. Bresje, 85 m²)","o.send":"Send on WhatsApp","o.fine":"WhatsApp opens with your details filled in, ready to send.","ft.tag":"Where you find solutions. Your property, in safe hands.","ft.contact":"Contact","ft.apps":"WhatsApp · Viber · Phone","ft.follow":"Follow us","cmp.go":"Compare",
+  floor:"FLOOR",ground:"G",m2:"m²",beds:"bed",baths:"bath",ask:"Price on request",perMonth:"/month",sold:"Sold",rent:"For rent",sale:"For sale",furnished:"Furnished",ready:"Ready",photos:"photos",results:n=>`${n} properties`,noRes:"No property matches this search. Message us and we will find one for you.",compare:"Compare",cmpN:n=>n<2?`${n} selected · pick 1–2 more`:`${n} selected to compare`,cmpTitle:"Compare properties",area:"Size",price:"Price",ppm:"€ / m²",loc:"Location",layout:"Layout",docs:"Documents",flete:"Title deed",noter:"Notarised contract",rregullt:"Clean paperwork",visit:"Book a viewing",day:"Day",time:"Time",name:"Your name",phone:"Phone",sendVisit:"Book viewing on WhatsApp",call:"Call",copy:"Copy",copied:"Number copied",viber:"Viber",calc:"Mortgage calculator",down:"Down payment",years:"Years",rate:"Annual rate",monthly:"Monthly payment",calcFine:"An estimate only. The bank sets the final terms.",share:"Copy link",linkCopied:"Link copied",waGeneral:"Hello AMB Group, I'm interested in a property.",waListing:(l,u)=>`Hello AMB Group, I'm interested in: ${u}. Is it still available?`,waVisit:(l,u,d,t,n,p)=>`Hello AMB Group, I'd like to view: ${u}.\nDay: ${d}, time: ${t}.\nName: ${n}, phone: ${p}`,waOwner:(n,p,ty,de,lo)=>`Hello AMB Group, I have a property to ${de.toLowerCase()==='buy'?'sell':'rent out'}: ${ty}. ${lo}\nName: ${n}, phone: ${p}`,favAdd:"Saved to favorites",favRm:"Removed from favorites",cmpMax:"You can compare up to 3 properties",areaN:n=>`${n} active listings`,today:"Today",tomorrow:"Tomorrow",fillName:"Enter your name and phone",building:"Under construction",land:"Land"}
+};
+let lang = "sq";
+try{ lang = localStorage.getItem("amb.lang") || "sq"; }catch(e){}
+let favs = new Set(); try{ favs = new Set(JSON.parse(localStorage.getItem("amb.favs")||"[]")); }catch(e){}
+const cmpSel = new Set();
+const state = {deal:"all",type:"all",city:"all",beds:0,pmin:0,pmax:0,amin:0,amax:0,chip:"all",sort:"new"};
+const $ = s=>document.querySelector(s);
+const t = k => T[lang][k] ?? T.sq[k] ?? k;
+const fmt = n => n==null?"":new Intl.NumberFormat(lang==="sq"?"de-DE":"en-GB").format(n);
+const fmtM2 = n => n==null?"–":fmt(n);
+/* Blueprint placeholder used until a listing's photos are added */
+const placeholder = l => { const lbl=((l.m2?fmtM2(l.m2)+" m² · ":"")+l.area).replace(/&[a-z#0-9]+;/g,"").replace(/[<>]/g,""); const svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8CC8F0"/><stop offset="1" stop-color="#FCE7C2"/></linearGradient></defs><rect width="800" height="600" fill="url(#g)"/><circle cx="640" cy="120" r="56" fill="#F5C35E"/><rect y="470" width="800" height="130" fill="#7CC4A0"/><g transform="translate(250 210)"><path d="M0 120 150 0l150 120z" fill="#E2603F"/><rect x="30" y="120" width="240" height="160" fill="#FFF7EC"/><rect x="125" y="190" width="50" height="90" fill="#0E3A3B"/><rect x="55" y="150" width="50" height="45" fill="#2E86C1"/><rect x="195" y="150" width="50" height="45" fill="#2E86C1"/></g><text x="400" y="550" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="28" fill="#0E3A3B">${lbl}</text></svg>`; return "data:image/svg+xml;charset=utf-8,"+encodeURIComponent(svg); };
+const realPhotos = l => (l.photos && l.photos.length ? l.photos.map(photoSrc) : (REMOTE?[]:(PHOTOS[l.id]||[])));
+const imgs = l => { const r=realPhotos(l); return r.length ? r : [placeholder(l)]; };
+const monthly = p => { const P=p*.8, r=.059/12, n=240; return Math.round(P*r/(1-Math.pow(1+r,-n))); };
+const X = {
+ sq:{"sell.btn":"Ke pronë për shitje?","sell.e":"Për pronarët","sell.t":"Regjistroni pronën tuaj","sell.d":"Plotësoni të dhënat dhe ngarkoni fotot. Ekipi ynë e shqyrton pronën dhe e publikon pasi ta aprovojë. Në shpallje del numri i AMB Group, ndërsa kontakti juaj mbetet vetëm te ne.","sell.l1":"Të dhënat tuaja (nuk publikohen)","sell.l2":"Prona","sell.l3":"Fotot (deri në 8)","sf.name":"Emri dhe mbiemri *","sf.phone":"Telefoni / WhatsApp *","sf.deal":"Shpallja","sf.type":"Lloji","sf.city":"Qyteti","sf.addr":"Lagjja / adresa *","sf.m2":"Sipërfaqja (m²)","sf.floor":"Kati","sf.beds":"Dhoma gjumi","sf.baths":"Banjo","sf.price":"Çmimi i kërkuar (€)","sf.docs":"Dokumentet","sf.furn":"E mobiluar","sf.lift":"Ashensor","sf.desc":"Përshkrimi","sf.add":"Shtoni foto","sf.addh":"Zvogëlohen automatikisht","sf.ok":"Pajtohem që AMB Group të më kontaktojë dhe ta publikojë pronën pas aprovimit.","sf.send":"Dërgo për aprovim","sd.t":"Faleminderit! Prona u dërgua.","sd.d":"E shqyrtojmë dhe ju kontaktojmë në telefon. Prona publikohet pasi ta aprovojmë.","sd.c":"Mbyll","mm.eyebrow":"Asistenti i pronave","mm.t":"Nuk e dini nga t'ia nisni?","mm.d":"Përgjigjuni 4 pyetjeve të shpejta dhe ju tregojmë pronat që ju përshtaten më shumë, me përqindje përputhjeje.","mm.btn":"Gjeni pronën tuaj","story.btn":"Shiko si Story","story.details":"Detajet","story.hint":"Prekni anash për foto · rrëshqitni lart për pronën tjetër","recent":"Shikuar së fundmi","est":"me kredi","est.t":"Kësti orientues: 20% paradhënie, 20 vjet, 5.9%","st.photos":"foto reale nga pronat","pl.eyebrow":"Planimetri","pl.t":"Shihni planin para se ta vizitoni","pl.d":"Çdo m² i shënuar: sallon, dhoma, banjo, ballkon. Kështu e dini saktë çfarë po blini.","pl.open":"Shiko pronën","film.t1":"Pronën tuaj, në","film.t2":"duar të sigurta","film.s":"Aty ku gjeni zgjidhje · AMB Group Property","cb.e":"Prishtinë · Fushë Kosovë · Rrethinë","cb.t":"Qyteti po rritet. Zgjidhni vendin tuaj në të.","cb.b":"Shiko pronat",
+  "q.of":(a,b)=>`Pyetja ${a} nga ${b}`,"q.res":"Pronat që ju përshtaten","q.none":"Për momentin nuk kemi pronë që përputhet plotësisht. Na shkruani dhe ju njoftojmë sapo të dalë.","q.again":"Fillo nga e para","q.notify":"Më njoftoni për prona të tilla","q.match":"përputhje","q.back":"Kthehu",
+  "q.wa":a=>`Përshëndetje AMB Group, po kërkoj një pronë: ${a}. Ju lutem më njoftoni kur të keni diçka të tillë.`},
+ en:{"sell.btn":"Have a property to sell?","sell.e":"For owners","sell.t":"Register your property","sell.d":"Fill in the details and upload photos. Our team reviews the property and publishes it once approved. The listing shows the AMB Group number; your contact details stay with us.","sell.l1":"Your details (not published)","sell.l2":"Property","sell.l3":"Photos (up to 8)","sf.name":"Full name *","sf.phone":"Phone / WhatsApp *","sf.deal":"Listing","sf.type":"Type","sf.city":"City","sf.addr":"Area / address *","sf.m2":"Size (m²)","sf.floor":"Floor","sf.beds":"Bedrooms","sf.baths":"Bathrooms","sf.price":"Asking price (€)","sf.docs":"Documents","sf.furn":"Furnished","sf.lift":"Elevator","sf.desc":"Description","sf.add":"Add photos","sf.addh":"Resized automatically","sf.ok":"I agree that AMB Group may contact me and publish the property after approval.","sf.send":"Send for approval","sd.t":"Thank you! Your property was sent.","sd.d":"We will review it and call you. The property is published once we approve it.","sd.c":"Close","mm.eyebrow":"Property finder","mm.t":"Not sure where to start?","mm.d":"Answer 4 quick questions and we'll show the properties that fit you best, with a match score.","mm.btn":"Find your property","story.btn":"Watch as Story","story.details":"Details","story.hint":"Tap the sides for photos · swipe up for the next property","recent":"Recently viewed","est":"with a mortgage","est.t":"Estimate: 20% down, 20 years, 5.9%","st.photos":"real photos of our properties","pl.eyebrow":"Floor plans","pl.t":"See the plan before you visit","pl.d":"Every m² marked: living room, bedrooms, bathroom, balcony. You know exactly what you are buying.","pl.open":"View property","film.t1":"Your property, in","film.t2":"safe hands","film.s":"Where you find solutions · AMB Group Property","cb.e":"Prishtina · Fushë Kosovë · Surroundings","cb.t":"The city is growing. Choose your place in it.","cb.b":"Browse listings",
+  "q.of":(a,b)=>`Question ${a} of ${b}`,"q.res":"Properties that fit you","q.none":"Nothing matches fully right now. Message us and we'll let you know as soon as one comes up.","q.again":"Start over","q.notify":"Notify me about similar properties","q.match":"match","q.back":"Back",
+  "q.wa":a=>`Hello AMB Group, I'm looking for a property: ${a}. Please let me know when you have something like this.`}
+};
+const tx = k => X[lang][k] ?? X.sq[k] ?? k;
+const cover = l => imgs(l)[0] || "";
+const totalPrice = l => l.price!=null? l.price : (l.ppm && l.m2 ? Math.round(l.ppm*l.m2) : null);
+const typeName = l => t("t."+l.type);
+const title = l => {
+  if(l.title && lang==="sq") return l.title;
+  if(l.type==="land") return `${t("land")}${l.extra&&l.extra.land?" "+exL("land",l.extra.land).toLowerCase():""} ${areaTxt(l)} · ${l.area}`.replace(/\s+/g," ");
+  if(l.type==="shop"||l.type==="garage") return `${typeName(l)} ${l.m2?fmtM2(l.m2)+" m²":""} · ${l.area}`.replace(/\s+/g," ");
+  const layout = l.beds?`${l.beds}+1`:"";
+  return `${typeName(l)} ${layout} · ${l.area}`;
+};
+const shortTitle = l => `${title(l)}, ${CITY[l.city][lang]}`;
+const ico = {
+ pin:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5a7 7 0 1 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>',
+ area:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M4 9h5V4M15 20v-5h5"/></svg>',
+ bed:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 18V7M3 13h18v5M21 13a3 3 0 0 0-3-3h-7v3"/><circle cx="7" cy="10.5" r="1.6"/></svg>',
+ bath:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16v3a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4zM6 12V6a2 2 0 0 1 4 0"/></svg>',
+ heart:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7.5-4.6-9.5-9.3C1.1 8.3 3.3 4.5 7 4.5c2.1 0 3.6 1.2 5 3 1.4-1.8 2.9-3 5-3 3.7 0 5.9 3.8 4.5 7.2C19.5 16.4 12 21 12 21z"/></svg>',
+ wa:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>'
+};
+const waUrl = msg => `https://wa.me/${PHONE}?text=${encodeURIComponent(msg)}`;
+function toast(msg){ const el=$("#toast"); el.textContent=msg; el.hidden=false; clearTimeout(toast._t); toast._t=setTimeout(()=>el.hidden=true,2200); }
+function saveFavs(){ try{ localStorage.setItem("amb.favs",JSON.stringify([...favs])); }catch(e){} const c=$("#favCount"); c.textContent=favs.size; c.hidden=!favs.size; }
+
+function priceHTML(l){
+  const p=totalPrice(l);
+  if(l.deal==="rent") return `<span class="price">${fmt(l.price)} €<small style="font-size:.8rem;font-weight:600">${t("perMonth")}</small></span>`;
+  if(p) return `<span class="price">${fmt(p)} €</span>`+(l.m2&&l.type!=="land"?`<span class="ppm">${fmt(Math.round(p/l.m2))} €/m²</span>`:"");
+  return `<span class="price ask">${t("ask")}</span>`;
+}
+function floorHTML(l){ if(l.floor==null) return ""; return `<div class="floor" title="${t("floor")}"><small>${t("floor")}</small><b>${l.floor===0?t("ground"):l.floor}</b></div>`; }
+function badges(l){
+  const b=[]; if(l.sold) b.push(`<span class="badge sold">${t("sold")}</span>`);
+  b.push(`<span class="badge ${l.deal==="rent"?"rent":""}">${l.deal==="rent"?t("rent"):t("sale")}</span>`);
+  if(l.furnished) b.push(`<span class="badge">${t("furnished")}</span>`);
+  if(l.ready) b.push(`<span class="badge new">${t("ready")} ${l.ready}</span>`);
+  return b.join("");
+}
+function card(l,i=0){
+  const n=realPhotos(l).length; const tp=totalPrice(l);
+  return `<article class="card ${l.sold?"is-sold":""}" style="--i:${Math.min(i,12)};--ph:url('${cover(l)}')" data-id="${l.id}" tabindex="0" aria-label="${shortTitle(l)}">
+   <div class="ph">${n?`<img loading="lazy" src="${cover(l)}" alt="${shortTitle(l)}">`:""}
+    <div class="badges">${badges(l)}</div>
+    <button class="heart" data-fav="${l.id}" aria-pressed="${favs.has(l.id)}" aria-label="♥">${ico.heart}</button>
+    ${n>1?`<span class="photo-count">${n} ${t("photos")}</span>`:""}
+   </div>
+   <div class="body">
+    <h3>${title(l)}</h3>
+    <div class="loc">${ico.pin}<span>${l.street}, ${CITY[l.city][lang]}</span></div>
+    ${floorHTML(l)}
+    <div class="specs">
+      ${l.m2?(l.type==="land"||(l.extra&&l.extra.unit&&l.extra.unit!=="m2")?`<span>${ico.area}<b>${areaTxt(l)}</b></span>`:`<span>${ico.area}<b>${fmtM2(l.m2)}</b> m²</span>`):""}
+      ${l.beds?`<span>${ico.bed}<b>${l.beds}</b> ${t("beds")}</span>`:""}
+      ${l.baths?`<span>${ico.bath}<b>${l.baths}</b> ${t("baths")}</span>`:""}
+    </div>
+    <div class="price-row">${priceHTML(l)}</div>
+    ${!l.sold?`<label class="compare-toggle"><input type="checkbox" data-cmp="${l.id}" ${cmpSel.has(l.id)?"checked":""}> ${t("compare")}</label>`:""}
+   </div></article>`;
+}
+function filtered(){
+  let r=L.filter(l=>{
+    if(state.chip==="sold") return l.sold;
+    if(l.sold) return false;
+    if(state.deal!=="all" && l.deal!==state.deal) return false;
+    if(state.type!=="all" && l.type!==state.type) return false;
+    if(state.city!=="all" && l.city!==state.city) return false;
+    if(state.beds && l.beds<state.beds) return false;
+    if(state.amin||state.amax){ if(!l.m2) return false; if(state.amin&&l.m2<state.amin) return false; if(state.amax&&l.m2>state.amax) return false; }
+    if(state.pmin||state.pmax){ const pr=totalPrice(l); if(pr==null) return false; if(state.pmin&&pr<state.pmin) return false; if(state.pmax&&pr>state.pmax) return false; }
+    if(state.chip==="furnished" && !l.furnished) return false;
+    if(state.chip==="notary" && !l.docs) return false;
+    if(state.chip==="priced" && !totalPrice(l)) return false;
+    if(state.chip==="fav" && !favs.has(l.id)) return false;
+    return true;
+  });
+  const big=1e12;
+  if(state.sort==="priceAsc") r.sort((a,b)=>(totalPrice(a)??big)-(totalPrice(b)??big));
+  if(state.sort==="areaDesc") r.sort((a,b)=>(b.m2??0)-(a.m2??0));
+  if(state.sort==="areaAsc") r.sort((a,b)=>(a.m2??big)-(b.m2??big));
+  if(state.sort==="new") r.sort((a,b)=>(a.sold-b.sold)||(b.id-a.id));
+  return r;
+}
+function render(){
+  const r=filtered();
+  $("#cards").innerHTML = r.length? r.map(card).join("") : `<div class="empty">${t("noRes")}<br><br><a class="btn btn-wa" target="_blank" rel="noopener" href="${waUrl(t("waGeneral"))}">${ico.wa}${t("cta.wa")}</a></div>`;
+  $("#resultNote").textContent = t("results")(r.length);
+  renderRecent();
+}
+function renderStatic(){
+  document.documentElement.lang=lang;
+  document.querySelectorAll("[data-i18n]").forEach(el=>{ const v=T[lang][el.dataset.i18n]; if(typeof v==="string") el.textContent=v; });
+  document.querySelectorAll("[data-i18n-html]").forEach(el=>{ el.innerHTML=T[lang][el.dataset.i18nHtml]; });
+  document.querySelectorAll("[data-i18n-ph]").forEach(el=>{ el.placeholder=T[lang][el.dataset.i18nPh]; });
+  document.querySelectorAll("[data-x]").forEach(el=>{ el.textContent=tx(el.dataset.x); });
+  $("#lang-sq").setAttribute("aria-pressed",lang==="sq"); $("#lang-en").setAttribute("aria-pressed",lang==="en");
+  document.querySelectorAll('[data-wa="general"]').forEach(a=>a.href=waUrl(t("waGeneral")));
+  const cs=$("#s-city"); const cur=cs.value; cs.innerHTML=`<option value="all">${t("f.anyCity")}</option>`+Object.entries(CITY).map(([k,v])=>`<option value="${k}">${v[lang]}</option>`).join(""); cs.value=cur||"all";
+  const active=L.filter(l=>!l.sold);
+  $("#statCount").textContent=active.length; $("#statPhotos").textContent=active.reduce((n,l)=>n+realPhotos(l).length,0);
+  document.querySelector('[data-chip="sold"]').hidden=!L.some(l=>l.sold);
+  // mosaic: featured listings first, then the defaults
+  const feat=active.filter(l=>l.featured).sort((a,b)=>(b.updated||0)-(a.updated||0));
+  const picks=[...new Set([...feat,...[1,9,22,18,32].map(id=>active.find(l=>l.id===id))])].filter(l=>l&&realPhotos(l).length).slice(0,5);
+  $("#mosaic").innerHTML = `<div class="stamp"><div><span>${active.length}</span><small>${lang==="sq"?"PRONA AKTIVE":"LIVE LISTINGS"}</small></div></div>`+picks.map((l,i)=>`<figure class="m${i+1}" data-id="${l.id}"><img src="${cover(l)}" alt="${shortTitle(l)}"><figcaption>${l.m2?fmtM2(l.m2)+" m² · ":""}${l.area}</figcaption></figure>`).join("");
+  // areas
+  const prefer={pr:9,fk:1};
+  $("#areas").innerHTML=Object.keys(CITY).filter(k=>active.some(x=>x.city===k)).map(k=>{ const ls=active.filter(x=>x.city===k); const l=ls.find(x=>x.id===prefer[k]&&realPhotos(x).length)||ls.find(x=>realPhotos(x).length)||ls[0]; const n=ls.length; return `<button class="area" data-city="${k}">${cover(l)?`<img loading="lazy" src="${cover(l)}" alt="">`:""}<div><h3>${CITY[k][lang]}</h3><span>${t("areaN")(n)}</span></div></button>`; }).join("");
+  render(); updateCbar(); if(typeof renderPlans==="function") renderPlans();
+}
+
+/* Detail */
+let curId=null;
+function openDetail(id, push=true){
+  const l=L.find(x=>x.id===+id); if(!l) return; curId=l.id;
+  const ph=imgs(l); const p=totalPrice(l);
+  const u=shortTitle(l)+(l.m2?`, ${fmtM2(l.m2)} m²`:"");
+  const days=[...Array(6)].map((_,i)=>{const d=new Date();d.setDate(d.getDate()+i);return d;});
+  const dayLabel=(d,i)=> i===0?t("today"):i===1?t("tomorrow"):d.toLocaleDateString(lang==="sq"?"sq-AL":"en-GB",{weekday:"short",day:"numeric",month:"short"});
+  $("#sheet").innerHTML = `
+   <div class="gal-col">
+    <div class="gal">
+      <div class="gal-track" id="galTrack">${ph.map((s,i)=>`<img src="${s}" alt="${u} – ${i+1}" ${i>1?'loading="lazy"':""}>`).join("")}</div>
+      ${ph.length>1?`<button class="gal-nav prev" data-g="-1" aria-label="Previous">‹</button><button class="gal-nav next" data-g="1" aria-label="Next">›</button>`:""}
+      ${ph.length&&realPhotos(l).length?`<button class="gal-zoom" id="galZoom" aria-label="${lang==="sq"?"Hap fotot të plota":"Open full-size photos"}" title="${lang==="sq"?"Hap të plota":"Full size"}">⤢</button>`:""}
+      <span class="gal-count" id="galCount">${ph.length?`1 / ${ph.length}`:""}</span>
+    </div>
+    ${ph.length>1?`<div class="thumbs" id="thumbs">${ph.map((s,i)=>`<button data-t="${i}" class="${i?"":"on"}"><img src="${s}" alt="" loading="lazy"></button>`).join("")}</div>`:""}
+   </div>
+   <div class="info">
+    <div class="info-top"><div><div class="badges" style="position:static;margin-bottom:.6rem">${badges(l)}</div><h2>${title(l)}</h2><div class="loc" style="color:var(--muted);margin-top:.3rem;display:flex;gap:.3rem;align-items:center">${ico.pin.replace('<svg','<svg width="15" height="15"')} ${l.street}, ${CITY[l.city][lang]}</div></div><button class="close" id="closeDetail" aria-label="Close">×</button></div>
+    <div style="display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap">${priceHTML(l)}</div>
+    <div class="plan">
+      ${l.type==="land"?`<div><b>${l.m2?areaTxt(l).split(" ")[0]:"–"}</b><small>${l.m2?areaTxt(l).split(" ").slice(1).join(" "):"m²"}</small></div>
+      <div><b>${l.m2?fmtM2(l.m2):"–"}</b><small>m²</small></div>
+      <div><b>${l.extra&&l.extra.permit?"✓":"–"}</b><small>${lang==="sq"?"Leje":"Permit"}</small></div>
+      <div><b>${l.extra&&l.extra.road?"✓":"–"}</b><small>${lang==="sq"?"Rrugë":"Road"}</small></div>`:`<div><b>${l.m2?fmtM2(l.m2):"–"}</b><small>m²</small></div>
+      <div><b>${l.floor==null?"–":l.floor===0?t("ground"):l.floor}</b><small>${t("floor")}</small></div>
+      <div><b>${l.type==="garage"||l.type==="shop"?"–":(l.beds?l.beds+"+1":"–")}</b><small>${lang==="sq"?"Struktura":"Layout"}</small></div>
+      <div><b>${l.baths||"–"}</b><small>${t("baths")}</small></div>`}
+    </div>
+    <p class="desc" style="margin:0">${l[lang]||l.sq||""}</p>
+    ${featList(l).length?`<div class="feats">${featList(l).map(f=>`<span>${f}</span>`).join("")}</div>`:""}
+    <div class="rooms">${l.rooms.map(r=>`<span>${ROOMS[r][lang==="sq"?0:1]}</span>`).join("")}${l.docs?`<span style="background:var(--petrol-2);color:#fff">✓ ${t(l.docs)}</span>`:""}${l.lift?`<span>${lang==="sq"?"Ashensor":"Elevator"}</span>`:""}</div>
+    ${l.sold?"":`
+    <div class="cta-stack">
+      <button class="btn btn-ghost" type="button" data-askbot="${l.id}">💬 ${lang==="sq"?"Pyet asistentin për këtë pronë":"Ask the assistant about this property"}</button>
+      <a class="btn btn-wa" target="_blank" rel="noopener" href="${waUrl(t("waListing")(l,u))}">${ico.wa}${t("cta.wa")}</a>
+      <div class="row"><a class="btn btn-ghost" href="viber://chat?number=%2B${PHONE}">${t("viber")}</a><a class="btn btn-ghost" href="tel:+${PHONE}">${t("call")}</a></div>
+      <div class="phone-line"><b>+383 49 316 689</b><span style="display:flex;gap:.4rem"><button class="copy" id="copyPhone">${t("copy")}</button><button class="copy" id="copyLink">${t("share")}</button></span></div>
+    </div>
+    <form class="visit" id="visitForm">
+      <h4>${t("visit")}</h4>
+      <div class="slots" id="daySlots">${days.map((d,i)=>`<button type="button" data-day="${dayLabel(d,i)}" aria-pressed="${i===1}">${dayLabel(d,i)}</button>`).join("")}</div>
+      <div class="slots" id="timeSlots">${["10:00","12:00","14:00","16:00","18:00"].map((h,i)=>`<button type="button" data-time="${h}" aria-pressed="${i===2}">${h}</button>`).join("")}</div>
+      <div class="two"><input class="inp" id="v-name" placeholder="${t("name")}" autocomplete="name"><input class="inp" id="v-phone" type="tel" placeholder="${t("phone")}" autocomplete="tel"></div>
+      <button class="btn btn-brass" type="submit">${t("sendVisit")}</button>
+    </form>
+`}
+   </div>`;
+  const dlg=$("#detail"); if(!dlg.open) dlg.showModal();
+  pushRecent(l.id);
+  if(push){ try{ history.replaceState(null,"","#prona-"+l.id); }catch(e){} }
+  wireDetail(l,u,p);
+}
+function wireDetail(l,u,p){
+  $("#closeDetail").onclick=closeDetail;
+  const tr=$("#galTrack"); const n=imgs(l).length;
+  const go=i=>{ i=(i+n)%n; tr.scrollTo({left:i*tr.clientWidth,behavior:"smooth"}); };
+  const cur=()=>Math.round(tr.scrollLeft/tr.clientWidth);
+  document.querySelectorAll("[data-g]").forEach(b=>b.onclick=()=>go(cur()+ +b.dataset.g));
+  document.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>go(+b.dataset.t));
+  tr.addEventListener("scroll",()=>{ const i=cur(); $("#galCount").textContent=`${i+1} / ${n}`; const th=$("#thumbs"); document.querySelectorAll("#thumbs button").forEach((b,j)=>{b.classList.toggle("on",j===i); if(j===i&&th){ const x=b.offsetLeft-th.offsetLeft; if(x<th.scrollLeft||x+b.offsetWidth>th.scrollLeft+th.clientWidth) th.scrollTo({left:x-th.clientWidth/2+b.offsetWidth/2,behavior:"smooth"}); }}); },{passive:true});
+  if(realPhotos(l).length){ tr.onclick=e=>{ if(e.target.tagName==="IMG") openLB(imgs(l),cur()); }; const z=$("#galZoom"); if(z) z.onclick=()=>openLB(imgs(l),cur()); }
+  if(l.sold) return;
+  const copyTxt=(txt,msg)=>{ try{ navigator.clipboard.writeText(txt).then(()=>toast(msg),()=>toast(txt)); }catch(e){ toast(txt); } };
+  $("#copyPhone").onclick=()=>copyTxt("+383 49 316 689",t("copied"));
+  $("#copyLink").onclick=()=>{ const url=location.origin+"/p/"+l.id; if(navigator.share){ navigator.share({title:"AMB Group Property",text:u,url}).catch(()=>{}); } else copyTxt(url,t("linkCopied")); };
+  ["#daySlots","#timeSlots"].forEach(s=>$(s).onclick=e=>{ const b=e.target.closest("button"); if(!b) return; $(s).querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b)); });
+  $("#visitForm").onsubmit=e=>{ e.preventDefault(); const n=$("#v-name").value.trim(), ph=$("#v-phone").value.trim(); if(!n||!ph){ toast(t("fillName")); return; }
+    const d=$('#daySlots [aria-pressed="true"]').dataset.day, tm=$('#timeSlots [aria-pressed="true"]').dataset.time;
+    const a=document.createElement("a"); a.href=waUrl(t("waVisit")(l,u,d,tm,n,ph)); a.target="_blank"; a.rel="noopener"; document.body.appendChild(a); a.click(); a.remove(); };
+}
+/* Full-size photo viewer */
+function openLB(list,start=0){
+  const lb=$("#lb"), tr=$("#lbTrack"), n=list.length;
+  tr.innerHTML=list.map((s,i)=>`<img src="${s}" alt="${i+1} / ${n}" ${Math.abs(i-start)>1?'loading="lazy"':""}>`).join("");
+  lb.querySelectorAll("[data-lb]").forEach(b=>b.hidden=n<2);
+  const upd=()=>{ $("#lbC").textContent=`${Math.round(tr.scrollLeft/tr.clientWidth)+1} / ${n}`; };
+  tr.onscroll=upd; lb.showModal();
+  requestAnimationFrame(()=>{ tr.scrollLeft=start*tr.clientWidth; upd(); });
+}
+const lbGo=d=>{ const tr=$("#lbTrack"), n=tr.children.length, i=(Math.round(tr.scrollLeft/tr.clientWidth)+d+n)%n; tr.scrollTo({left:i*tr.clientWidth,behavior:"smooth"}); };
+$("#lb").querySelectorAll("[data-lb]").forEach(b=>b.onclick=()=>lbGo(+b.dataset.lb));
+$("#lbX").onclick=()=>$("#lb").close();
+$("#lb").addEventListener("keydown",e=>{ if(e.key==="ArrowRight"){ e.preventDefault(); lbGo(1); } if(e.key==="ArrowLeft"){ e.preventDefault(); lbGo(-1); } });
+$("#lbTrack").addEventListener("click",e=>{ if(e.target.id==="lbTrack") $("#lb").close(); });
+$("#lb").addEventListener("close",()=>{ const d=$("#galTrack"), tr=$("#lbTrack"); if(d&&tr.clientWidth) d.scrollLeft=Math.round(tr.scrollLeft/tr.clientWidth)*d.clientWidth; tr.innerHTML=""; });
+/* Lock the page behind any open window so scrolling moves the window, not the background */
+new MutationObserver(()=>document.documentElement.classList.toggle("lock",!!document.querySelector("dialog[open]"))).observe(document.body,{subtree:true,attributes:true,attributeFilter:["open"]});
+function closeDetail(){ const d=$("#detail"); if(d.open) d.close(); }
+$("#detail").addEventListener("close",()=>{ curId=null; renderRecent(); try{ history.replaceState(null,"","#prona"); }catch(e){} });
+$("#detail").addEventListener("click",e=>{ if(e.target===$("#detail")) closeDetail(); });
+document.addEventListener("keydown",e=>{ if(!$("#detail").open) return; if(e.key==="ArrowRight") document.querySelector('[data-g="1"]')?.click(); if(e.key==="ArrowLeft") document.querySelector('[data-g="-1"]')?.click(); });
+
+/* Compare */
+function updateCbar(){ const b=$("#cbar"); b.hidden=!cmpSel.size; document.querySelector('.stat:last-child b').textContent=lang==="sq"?"1 klik":"1 tap"; $("#cbarText").textContent=t("cmpN")(cmpSel.size); $("#cbarGo").disabled=cmpSel.size<2; $("#cbarGo").style.opacity=cmpSel.size<2?.5:1; }
+function openCompare(){
+  const ls=[...cmpSel].map(id=>L.find(l=>l.id===id));
+  const ppm=l=>{const p=totalPrice(l);return p&&l.m2?Math.round(p/l.m2):null;};
+  const best=(f,min)=>{ const v=ls.map(f).filter(x=>x!=null); return v.length? (min?Math.min(...v):Math.max(...v)) : null; };
+  const bArea=best(l=>l.m2,false), bPpm=best(ppm,true);
+  const row=(h,f)=>`<tr><th>${h}</th>${ls.map(f).map(c=>`<td>${c}</td>`).join("")}</tr>`;
+  $("#cmpBody").innerHTML=`<div class="info-top" style="margin-bottom:1rem"><h2 style="font-size:1.6rem">${t("cmpTitle")}</h2><button class="close" id="cmpClose" aria-label="Close">×</button></div>
+  <div class="cmp-table"><table>
+   ${row("",l=>`${cover(l)?`<img src="${cover(l)}" alt="">`:""}<b style="display:block;margin-top:.5rem">${title(l)}</b>`)}
+   ${row(t("loc"),l=>`${l.street}, ${CITY[l.city][lang]}`)}
+   ${row(t("price"),l=>{const p=totalPrice(l);return p?`${fmt(p)} €${l.deal==="rent"?t("perMonth"):""}`:t("ask")})}
+   ${row(t("area"),l=>l.m2?`<span class="${l.m2===bArea?"best":""}">${fmtM2(l.m2)} m²</span>`:"–")}
+   ${row(t("ppm"),l=>{const v=ppm(l);return v&&l.deal==="sale"?`<span class="${v===bPpm?"best":""}">${fmt(v)} €</span>`:"–"})}
+   ${row(t("floor"),l=>l.floor==null?"–":l.floor===0?t("ground"):l.floor)}
+   ${row(t("layout"),l=>l.rooms.map(r=>ROOMS[r][lang==="sq"?0:1]).join(", "))}
+   ${row(t("docs"),l=>l.docs?t(l.docs):"–")}
+   ${row("",l=>`<a class="btn btn-wa" style="padding:.55rem .9rem;font-size:.85rem" target="_blank" rel="noopener" href="${waUrl(t("waListing")(l,shortTitle(l)))}">WhatsApp</a>`)}
+  </table></div>`;
+  $("#cmpDlg").showModal(); $("#cmpClose").onclick=()=>$("#cmpDlg").close();
+}
+$("#cbarGo").onclick=openCompare;
+$("#cbarClear").onclick=()=>{ cmpSel.clear(); render(); updateCbar(); };
+
+/* Events */
+document.addEventListener("click",e=>{
+  const fav=e.target.closest("[data-fav]");
+  if(fav){ e.stopPropagation(); const id=+fav.dataset.fav; if(favs.has(id)){favs.delete(id);toast(t("favRm"));}else{favs.add(id);toast(t("favAdd"));} fav.setAttribute("aria-pressed",favs.has(id)); saveFavs(); if(state.chip==="fav") render(); return; }
+  const cmp=e.target.closest("[data-cmp]");
+  if(cmp){ const id=+cmp.dataset.cmp; if(cmp.checked){ if(cmpSel.size>=3){ cmp.checked=false; toast(t("cmpMax")); return;} cmpSel.add(id);} else cmpSel.delete(id); updateCbar(); return; }
+  const op=e.target.closest("[data-open]"); if(op){ openDetail(op.dataset.open); return; }
+  const c=e.target.closest(".card,[data-id].m1,[data-id].m2,[data-id].m3,[data-id].m4,[data-id].m5");
+  if(c && !e.target.closest("label")){ openDetail(c.dataset.id); return; }
+  const ar=e.target.closest(".area"); if(ar){ state.city=ar.dataset.city; $("#s-city").value=ar.dataset.city; render(); $("#prona").scrollIntoView(); }
+});
+document.addEventListener("keydown",e=>{ if(e.key==="Enter" && e.target.classList?.contains("card")) openDetail(e.target.dataset.id); });
+document.querySelectorAll(".seg button").forEach(b=>b.onclick=()=>{ document.querySelectorAll(".seg button").forEach(x=>x.setAttribute("aria-pressed",x===b)); state.deal=b.dataset.deal; });
+/* Search fields follow the property type: bedrooms only for homes, land size in ari/ha */
+const SUNIT={ar:100,ha:10000,m2:1};
+function searchFields(){ const ty=$("#s-type").value, home=ty==="all"||["apt","duplex","house"].includes(ty), land=ty==="land";
+  $("#fBeds").hidden=!home; $("#searchForm").classList.toggle("nobeds",!home); if(!home) $("#s-beds").value="0";
+  const u=$("#s-unit"); if(land!==!u.hidden){ u.hidden=!land; $("#aU").hidden=land; if(land) u.value="ar"; ["#s-amin","#s-amax"].forEach(x=>$(x).value=""); } }
+const readSearch=()=>{ searchFields(); state.type=$("#s-type").value; state.city=$("#s-city").value; state.beds=+$("#s-beds").value;
+  const mul=$("#s-unit").hidden?1:SUNIT[$("#s-unit").value]; const a=x=>{ const v=parseFloat(String($(x).value).replace(",",".")); return v>0?v*mul:0; }; state.amin=a("#s-amin"); state.amax=a("#s-amax"); if(state.amin&&state.amax&&state.amin>state.amax) [state.amin,state.amax]=[state.amax,state.amin]; const n=x=>{ const v=Math.round(+String($(x).value).replace(/[^\d]/g,"")); return v>0?v:0; }; state.pmin=n("#s-pmin"); state.pmax=n("#s-pmax"); if(state.pmin&&state.pmax&&state.pmin>state.pmax){ [state.pmin,state.pmax]=[state.pmax,state.pmin]; $("#s-pmin").value=state.pmin; $("#s-pmax").value=state.pmax; } };
+$("#searchForm").onsubmit=e=>{ e.preventDefault(); readSearch(); render(); $("#prona").scrollIntoView(); };
+["#s-type","#s-city","#s-beds","#s-pmin","#s-pmax","#s-amin","#s-amax","#s-unit"].forEach(s=>$(s).onchange=()=>{ readSearch(); render(); });
+document.querySelectorAll(".seg button").forEach(b=>b.addEventListener("click",render));
+$("#chips").onclick=e=>{ const b=e.target.closest(".chip"); if(!b) return; document.querySelectorAll(".chip").forEach(x=>x.setAttribute("aria-pressed",x===b)); state.chip=b.dataset.chip; render(); };
+$("#sort").onchange=e=>{ state.sort=e.target.value; render(); };
+$("#favTop").onclick=()=>{ document.querySelector('[data-chip="fav"]').click(); $("#prona").scrollIntoView(); };
+const setLang=l=>{ lang=l; try{localStorage.setItem("amb.lang",l);}catch(e){} renderStatic(); if(curId) openDetail(curId,false); };
+$("#lang-sq").onclick=()=>setLang("sq"); $("#lang-en").onclick=()=>setLang("en");
+
+/* Colour pass: hero slideshow of real interiors, generated skylines, floor-plan showcase */
+/* Two illustrative exterior shots from Pexels (free licence) open the slideshow; if they cannot load, they drop out and only the agency's own photos remain. */
+const HERO_SLIDES=["https://images.pexels.com/photos/106399/pexels-photo-106399.jpeg?auto=compress&cs=tinysrgb&w=1800","img/p1-1.jpg","https://images.pexels.com/photos/1396122/pexels-photo-1396122.jpeg?auto=compress&cs=tinysrgb&w=1800","img/p10-1.jpg","img/p7-1.jpg","https://images.pexels.com/photos/323780/pexels-photo-323780.jpeg?auto=compress&cs=tinysrgb&w=1800","img/p9-1.jpg","img/p1-3.jpg"];
+(()=>{ const bg=$("#heroBg"); bg.innerHTML=HERO_SLIDES.map((src,i)=>`<img src="${src}" alt="" class="${i?"":"on"}">`).join("");
+  let ims=[...bg.children], k=0;
+  ims.forEach(im=>im.addEventListener("error",()=>{ const on=im.classList.contains("on"); im.remove(); ims=[...bg.children]; if(on&&ims.length){ k=0; ims[0].classList.add("on"); } }));
+  ims.forEach(im=>{ if(im.complete && !im.naturalWidth && im.src.startsWith("https://images.pexels")) im.dispatchEvent(new Event("error")); });
+  if(!matchMedia("(prefers-reduced-motion: reduce)").matches) setInterval(()=>{ if(document.hidden) return; ims[k].classList.remove("on"); k=(k+1)%ims.length; ims[k].classList.add("on"); },6000);
+})();
+function drawSkyline(el,seed,h){
+  let s=seed; const rnd=()=>(s=(s*9301+49297)%233280)/233280;
+  const pal=["#E2603F","#E9A21F","#2E86C1","#1A9A80","#8A4FA8","#C8943A","#F07A5C","#62ACE2"];
+  const W=1440, p=[]; let x=-10;
+  while(x<W){ const w=46+rnd()*74, bh=h*.3+rnd()*h*.62, y=h-bh, c=pal[Math.floor(rnd()*pal.length)];
+    if(rnd()<.3) p.push(`<path d="M${x.toFixed(0)} ${y.toFixed(0)}L${(x+w/2).toFixed(0)} ${(y-16).toFixed(0)}L${(x+w).toFixed(0)} ${y.toFixed(0)}Z" fill="${c}"/>`);
+    p.push(`<rect x="${x.toFixed(0)}" y="${y.toFixed(0)}" width="${w.toFixed(0)}" height="${bh.toFixed(0)}" fill="${c}"/>`);
+    for(let wy=y+9; wy<h-12; wy+=13) for(let wx=x+7; wx<x+w-9; wx+=12) if(rnd()<.5) p.push(`<rect x="${wx.toFixed(0)}" y="${wy.toFixed(0)}" width="5" height="7" fill="${rnd()<.35?"#FFE7A8":"#FFFFFF"}" fill-opacity="${rnd()<.35?1:.35}"/>`);
+    x+=w+3; }
+  el.innerHTML=`<svg viewBox="0 0 ${W} ${h}" preserveAspectRatio="xMidYMax slice">${p.join("")}</svg>`;
+}
+document.querySelectorAll("[data-sky]").forEach((el,i)=>drawSkyline(el,i?23:7,i?80:96));
+function renderPlans(){
+  const items=[[2,"img/p2-1.jpg"],[22,"img/p22-4.jpg"]].map(([id,src])=>({l:L.find(x=>x.id===id),src})).filter(x=>x.l);
+  $("#plansGrid").innerHTML=items.map(({l,src})=>`<button class="plan-card" data-open="${l.id}"><img src="${src}" alt="${shortTitle(l)}" loading="lazy"><span>${title(l)}<small>${fmtM2(l.m2)} m²</small></span></button>`).join("");
+  $(".plans-sec").hidden=!items.length;
+}
+
+function renderFilm(){
+  const all=Object.values(PHOTOS).flatMap(a=>a.length>1?a.slice(0,-1):[]).filter(p=>!/p(2-1|22-4|8-1)\.jpg$/.test(p));
+  const half=Math.ceil(all.length/2), fig=a=>a.map(src=>`<figure><img src="${src}" alt="" loading="lazy"></figure>`).join("");
+  const A=all.slice(0,half), B=all.slice(half);
+  $("#filmA").innerHTML=fig(A)+fig(A); $("#filmB").innerHTML=fig(B)+fig(B);
+}
+renderFilm();
+
+/* Property submission: posted to Netlify Forms with resized photos; nothing is published until the agency approves it */
+const sell={photos:[]};
+function sfGrid(){
+  $("#sfGrid").innerHTML=sell.photos.map((p,i)=>`<div class="ph-item"><img src="${p.url}" alt="">${i===0?'<span class="cov">KOPERTINA</span>':""}<div class="pa"><button type="button" data-sp="l" data-i="${i}" aria-label="Majtas">‹</button><button type="button" data-sp="rm" data-i="${i}" aria-label="Hiq">×</button><button type="button" data-sp="r" data-i="${i}" aria-label="Djathtas">›</button></div></div>`).join("");
+  $("#sfAdd").hidden=sell.photos.length>=8;
+}
+async function sfShrink(file){
+  const bmp=await createImageBitmap(file); const k=Math.min(1,1280/Math.max(bmp.width,bmp.height));
+  const c=document.createElement("canvas"); c.width=Math.round(bmp.width*k); c.height=Math.round(bmp.height*k);
+  c.getContext("2d").drawImage(bmp,0,0,c.width,c.height);
+  return await new Promise((res,rej)=>c.toBlob(b=>b?res(b):rej(new Error("encode")),"image/jpeg",.78));
+}
+$("#sf-pick").onchange=async e=>{
+  const files=[...e.target.files].slice(0,8-sell.photos.length); e.target.value="";
+  for(const f of files){ try{ const b=await sfShrink(f); sell.photos.push({blob:b,url:URL.createObjectURL(b)}); sfGrid(); }catch(_){ toast(lang==="sq"?"Një foto nuk u lexua":"A photo could not be read"); } }
+};
+$("#sfGrid").addEventListener("click",e=>{ const b=e.target.closest("[data-sp]"); if(!b) return; const i=+b.dataset.i, a=sell.photos;
+  if(b.dataset.sp==="rm"){ URL.revokeObjectURL(a[i].url); a.splice(i,1); } else { const j=b.dataset.sp==="l"?i-1:i+1; if(j>=0&&j<a.length) [a[i],a[j]]=[a[j],a[i]]; } sfGrid(); });
+function openSell(){ $("#sellForm").hidden=false; $("#sellDone").hidden=true; sfGrid(); if(!$("#sellDlg").open) $("#sellDlg").showModal(); }
+document.querySelectorAll("[data-sell]").forEach(b=>b.addEventListener("click",e=>{ e.preventDefault(); openSell(); }));
+$("#sellDlg").addEventListener("click",e=>{ if(e.target===$("#sellDlg")||e.target.closest("[data-sellx]")) $("#sellDlg").close(); });
+if(location.hash==="#shit") setTimeout(openSell,300);
+const uuid=()=>crypto.randomUUID?crypto.randomUUID():([1e7]+-1e3+-4e3+-8e3+-1e11).replace(/[018]/g,c=>(c^crypto.getRandomValues(new Uint8Array(1))[0]&15>>c/4).toString(16));
+const sbHead=(x={})=>({apikey:SB.key,...(/^eyJ/.test(SB.key)?{Authorization:"Bearer "+SB.key}:{}),...x}); // new "publishable" keys go in apikey only
+async function sbSubmit(f){
+  const id=uuid(), urls=[];
+  for(let i=0;i<sell.photos.length;i++){
+    const path=`submissions/${id}/${i+1}.jpg`;
+    const r=await fetch(`${SB.url}/storage/v1/object/photos/${path}`,{method:"POST",headers:sbHead({"Content-Type":"image/jpeg"}),body:sell.photos[i].blob});
+    if(!r.ok) throw new Error("photo "+r.status);
+    urls.push(`${SB.url}/storage/v1/object/public/photos/${path}`);
+  }
+  const v=n=>{ const el=f.elements[n]; return el? String(el.value||"").trim() : ""; }, ck=n=>!!(f.elements[n]&&f.elements[n].checked), cut=(x,n)=>x.slice(0,n)||null;
+  const row={name:cut(v("emri"),120),phone:cut(v("telefoni"),40),email:cut(v("email"),160),deal:cut(v("shpallja"),40),type:cut(v("lloji"),60),city:cut(v("qyteti"),60),address:cut(v("adresa"),200),m2:cut(v("siperfaqja"),20),floor:cut(v("kati"),20),beds:cut(v("dhoma"),20),baths:cut(v("banjo"),20),price:cut(v("cmimi"),30),docs:cut(v("dokumentet"),80),furnished:ck("e_mobiluar"),lift:ck("ashensor"),parking:ck("parking"),description:cut(v("pershkrimi"),3000),photos:urls};
+  const r=await fetch(`${SB.url}/rest/v1/submissions`,{method:"POST",headers:sbHead({"Content-Type":"application/json",Prefer:"return=minimal"}),body:JSON.stringify(row)});
+  if(!r.ok) throw new Error("submit "+r.status);
+}
+$("#sellForm").onsubmit=async e=>{
+  e.preventDefault(); const f=e.target;
+  let bad=null;
+  ["#sf-name","#sf-phone","#sf-addr"].forEach(s=>{ const el=$(s), v=el.value.trim(); el.classList.toggle("bad",!v); if(!v&&!bad) bad=el; });
+  if(bad){ bad.focus(); toast(lang==="sq"?"Plotësoni fushat me *":"Fill in the fields marked *"); return; }
+  if(!sell.photos.length){ toast(lang==="sq"?"Shtoni të paktën një foto":"Add at least one photo"); return; }
+  if(!$("#sf-ok").checked){ toast(lang==="sq"?"Konfirmoni pëlqimin në fund":"Please tick the consent box"); return; }
+  const fd=new FormData(f); for(let i=1;i<=8;i++) fd.delete("foto"+i);
+  sell.photos.forEach((p,i)=>fd.append("foto"+(i+1),p.blob,`foto${i+1}.jpg`));
+  const btn=$("#sfSend"), st=$("#sfStatus"); btn.disabled=true; st.textContent=lang==="sq"?"Duke dërguar…":"Sending…";
+  try{
+    if(SB){
+      await sbSubmit(f);
+      const note=new FormData(); for(const [k,v] of fd.entries()) if(!/^foto\d$/.test(k)) note.append(k,v);
+      note.append("fotot",sell.photos.length+" foto, shihini te ambgroup.eu/admin");
+      fetch("/",{method:"POST",body:note}).catch(()=>{}); // email notification via Netlify Forms, best effort
+    } else {
+      const r=await fetch("/",{method:"POST",body:fd});
+      if(!r.ok) throw new Error(r.status);
+    }
+    f.reset(); sell.photos.forEach(p=>URL.revokeObjectURL(p.url)); sell.photos=[]; st.textContent="";
+    f.hidden=true; $("#sellDone").hidden=false;
+  }catch(err){
+    const v=s=>$(s).value.trim();
+    const msg=`Përshëndetje AMB Group, kam një pronë për ${v("#sf-deal").toLowerCase()}: ${v("#sf-type")}, ${v("#sf-addr")}, ${v("#sf-city")}${v("#sf-m2")?", "+v("#sf-m2")+" m²":""}${v("#sf-price")?", "+v("#sf-price")+" €":""}.\nEmri: ${v("#sf-name")}, tel: ${v("#sf-phone")}`;
+    st.textContent=(lang==="sq"?"Dërgimi nuk u krye ("+String(err&&err.message||err).slice(0,40)+"). ":"Sending failed ("+String(err&&err.message||err).slice(0,40)+"). ");
+    const a=document.createElement("a"); a.href=waUrl(msg); a.target="_blank"; a.rel="noopener"; a.textContent=lang==="sq"?"Dërgoni të dhënat në WhatsApp":"Send the details on WhatsApp"; st.appendChild(a);
+  }finally{ btn.disabled=false; }
+};
+
+/* Site assistant (rule-based, free): answers from the listings on this page; hands the chat to an agent on WhatsApp when unsure */
+const BOT={
+ sq:{title:"Asistenti AMB",sub:"Përgjigjet menjëherë · agjenti vazhdon kur duhet",ph:"Shkruani pyetjen…",send:"Dërgo",
+  hello:"Përshëndetje! 👋 Jam asistenti i AMB Group. Më tregoni çfarë kërkoni, p.sh. “banesë 2+1 në Fushë Kosovë deri 80.000 €”, ose zgjidhni më poshtë.",
+  chips:["Banesa në Prishtinë","Banesa në Fushë Kosovë","Me qira","Si caktoj vizitë?","Dokumentet","Kam pronë për shitje","Fol me agjentin"],
+  found:n=>n===1?`Gjeta 1 pronë që përputhet:`:`Gjeta ${n} prona që përputhen:`,more:n=>`Shiko të gjitha (${n}) në listë`,
+  none:"Për momentin nuk kemi pronë që përputhet me këtë kërkesë. Agjenti ynë mund t'ju njoftojë sapo të dalë diçka e tillë.",
+  greet:"Përshëndetje! Si mund t'ju ndihmoj? Mund të kërkoni sipas qytetit, dhomave, buxhetit ose sipërfaqes.",
+  thanks:"S'ka përse! Nëse keni pyetje tjetër, jam këtu.",
+  visit:"Vizitën e caktoni shumë thjesht: hapni pronën që ju intereson, zgjidhni ditën dhe orën te “Caktoni një vizitë” dhe dërgojeni në WhatsApp. Ose ia shkruani direkt agjentit.",
+  docs:"Pronat tona kanë dokumentacion të verifikuar: fletë poseduese ose kontratë te noteri. Te çdo pronë shënohet lloji i dokumentit. Ne ju shoqërojmë deri në nënshkrim dhe bartjen e pronës.",
+  credit:"Ne jemi ndërmjetësues. Për kredi merret pronari, kompania ndërtuese ose banka. Agjenti ynë mund t'ju lidhë me ta.",
+  sell:"Shumë mirë! Regjistroni pronën me foto dhe të dhëna. E shqyrtojmë dhe e publikojmë pasi ta aprovojmë.",sellBtn:"Regjistro pronën",
+  contact:"Na gjeni në +383 49 316 689 (WhatsApp, Viber, telefon) ose në ambgroup.ks@gmail.com.",
+  unsure:"Për këtë nuk jam i sigurt dhe nuk dua t'ju jap informacion të gabuar. Agjenti ynë ju përgjigjet personalisht.",
+  human:"Sigurisht. Shtypni butonin më poshtë dhe agjenti e vazhdon bisedën me ju në WhatsApp.",
+  avail:"Nuk mund ta konfirmoj vetë nëse është ende e lirë, sepse ndryshon shpejt. Agjenti jua konfirmon menjëherë.",
+  aboutL:l=>`Për ${l}:`,priceAsk:"Çmimi jepet sipas marrëveshjes. Agjenti jua tregon menjëherë.",
+  handoff:"Vazhdo me agjentin në WhatsApp",open:"Hap",waIntro:"Përshëndetje AMB Group, kam pyetje nga faqja juaj:",waAbout:"Prona:",
+  yes:"Po",no:"Jo",lift:"Ashensor",furn:"E mobiluar",floorW:"Kati",docsW:"Dokumentet",areaW:"Sipërfaqja",ready:"Gati për banim"},
+ en:{title:"AMB Assistant",sub:"Instant answers · an agent takes over when needed",ph:"Type your question…",send:"Send",
+  hello:"Hello! 👋 I'm the AMB Group assistant. Tell me what you're looking for, e.g. “2-bedroom flat in Fushë Kosovë up to €80,000”, or pick below.",
+  chips:["Apartments in Prishtina","Apartments in Fushë Kosovë","For rent","How do I book a viewing?","Documents","I have a property to sell","Talk to an agent"],
+  found:n=>`I found ${n} matching ${n===1?"property":"properties"}:`,more:n=>`See all (${n}) in the list`,
+  none:"We don't have a matching property right now. Our agent can let you know as soon as one comes up.",
+  greet:"Hello! How can I help? You can search by city, bedrooms, budget or size.",
+  thanks:"You're welcome! I'm here if you have another question.",
+  visit:"Booking is easy: open the property you like, pick a day and time under “Book a viewing” and send it on WhatsApp. Or write to the agent directly.",
+  docs:"Our properties come with verified paperwork: a title deed or a notarised contract. Each listing shows its document type, and we stay with you until signing and transfer.",
+  credit:"We are intermediaries. Loans are handled by the owner, the developer or the bank. Our agent can put you in touch.",
+  sell:"Great! Register your property with photos and details. We review it and publish it once approved.",sellBtn:"Register property",
+  contact:"Reach us at +383 49 316 689 (WhatsApp, Viber, phone) or ambgroup.ks@gmail.com.",
+  unsure:"I'm not sure about that and don't want to give you wrong information. Our agent will answer you personally.",
+  human:"Of course. Tap the button below and an agent continues the chat with you on WhatsApp.",
+  avail:"I can't confirm availability myself because it changes quickly. The agent will confirm it right away.",
+  aboutL:l=>`About ${l}:`,priceAsk:"The price is on request. The agent will tell you right away.",
+  handoff:"Continue with an agent on WhatsApp",open:"Open",waIntro:"Hello AMB Group, I have a question from your website:",waAbout:"Property:",
+  yes:"Yes",no:"No",lift:"Elevator",furn:"Furnished",floorW:"Floor",docsW:"Documents",areaW:"Size",ready:"Ready"}
+};
+const bt=k=>BOT[lang][k];
+const bot={open:false,log:[],ctx:null,started:false};
+const nrm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/²/g,"2");
+function botParse(raw){
+  let q=" "+nrm(raw)+" "; const c={};
+  if(/prishtin|pristina|prishtina/.test(q)) c.city="pr";
+  else if(/fushe|fk\b|kosovo polje|fush/.test(q)) c.city="fk";
+  else if(/rrethin|fshat|surround|bardh|makresh|novoberd/.test(q)) c.city="other";
+  if(/qira|qera|rent|me qir/.test(q)) c.deal="rent"; else if(/blej|bli|shitje|buy|sale/.test(q)) c.deal="sale";
+  if(/lokal|shop|biznes|zyre|office|commercial/.test(q)) c.type="shop";
+  else if(/toke|tok\b|parcel|truall|land|plot|ari\b/.test(q)) c.type="land";
+  else if(/dupleks|duplex/.test(q)) c.type="duplex";
+  else if(/banes|apartament|flat|apartment|stan/.test(q)) c.type="apt";
+  let m=q.match(/(\d+(?:[.,]\d+)?)\s*(m2|m\b|metra|meter|katror|sqm)/); if(m){ c.m2=parseFloat(m[1].replace(",",".")); q=q.replace(m[0]," "); }
+  m=q.match(/\b(\d)\s*\+\s*1\b/)||q.match(/\b(\d)\s*(dhom|bedroom|bed\b|room)/); if(m){ c.beds=+m[1]; q=q.replace(m[0]," "); }
+  m=q.match(/(\d[\d.,]*)\s*(k|mij|mije)\b/); if(m) c.budget=parseFloat(m[1].replace(",","."))*1000;
+  else { const nums=[...q.matchAll(/\d[\d.,]*/g)].map(x=>+x[0].replace(/[.,](?=\d{3}\b)/g,"").replace(",",".")).filter(n=>n>=200); if(nums.length) c.budget=Math.max(...nums); }
+  if(/mobil|furnish/.test(q)) c.furnished=true;
+  return c;
+}
+function botSearch(c){
+  let r=L.filter(l=>!l.sold);
+  if(c.city) r=r.filter(l=>l.city===c.city);
+  if(c.deal) r=r.filter(l=>l.deal===c.deal);
+  if(c.type) r=r.filter(l=>c.type==="apt"?["apt","duplex","house"].includes(l.type):l.type===c.type);
+  if(c.beds) r=r.filter(l=>l.beds===c.beds||(c.beds>=3&&l.beds>=3));
+  if(c.furnished) r=r.filter(l=>l.furnished);
+  if(c.m2) r=r.filter(l=>!l.m2||Math.abs(l.m2-c.m2)<=c.m2*.22);
+  if(c.budget){ r=r.filter(l=>{ const p=totalPrice(l); return p==null||p<=c.budget*1.08; }); r.sort((a,b)=>(totalPrice(a)==null)-(totalPrice(b)==null)); }
+  return r;
+}
+function botEl(tag,cls,text){ const e=document.createElement(tag); if(cls) e.className=cls; if(text!=null) e.textContent=text; return e; }
+function botSay(text,extra){ const m=botEl("div","bm bot",text); if(extra) m.appendChild(extra); $("#botLog").appendChild(m); $("#botLog").scrollTop=1e9; return m; }
+function botUser(text){ $("#botLog").appendChild(botEl("div","bm me",text)); bot.log.push(text); $("#botLog").scrollTop=1e9; }
+function botHandoffBtn(){
+  const lines=[bt("waIntro")]; if(bot.ctx){ const l=L.find(x=>x.id===bot.ctx); if(l) lines.push(`${bt("waAbout")} ${shortTitle(l)}${l.m2?`, ${fmtM2(l.m2)} m²`:""} (${location.href.split("#")[0]}#prona-${l.id})`); }
+  bot.log.slice(-4).forEach(q=>lines.push("• "+q));
+  const a=botEl("a","btn btn-wa bot-wa"); a.href=waUrl(lines.join("\n")); a.target="_blank"; a.rel="noopener"; a.innerHTML=ico.wa; a.append(bt("handoff")); return a;
+}
+function botResults(r,c){
+  const box=botEl("div","bres");
+  r.slice(0,3).forEach(l=>{ const b=botEl("button","bcard"); b.type="button"; b.dataset.open=l.id;
+    const im=document.createElement("img"); im.src=cover(l); im.alt=""; b.appendChild(im);
+    const tx=botEl("span"); tx.appendChild(botEl("b",null,title(l))); const p=totalPrice(l);
+    tx.appendChild(botEl("small",null,`${CITY[l.city][lang]}${l.m2?` · ${fmtM2(l.m2)} m²`:""} · ${p?fmt(p)+" €"+(l.deal==="rent"?t("perMonth"):""):t("ask")}`)); b.appendChild(tx); box.appendChild(b); });
+  if(r.length>3||Object.keys(c).length){ const m=botEl("button","copy",bt("more")(r.length)); m.type="button";
+    m.onclick=()=>{ state.deal=c.deal||"all"; state.city=c.city||"all"; state.type=c.type&&c.type!=="apt"?c.type:(c.type==="apt"?"apt":"all"); state.beds=c.beds||0; state.chip=c.furnished?"furnished":"all";
+      $("#s-city").value=state.city; $("#s-type").value=state.type; $("#s-beds").value=String(Math.min(state.beds,4));
+      document.querySelectorAll(".seg button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.deal===state.deal));
+      document.querySelectorAll(".chip").forEach(x=>x.setAttribute("aria-pressed",x.dataset.chip===state.chip));
+      render(); botToggle(false); $("#prona").scrollIntoView(); };
+    box.appendChild(m); }
+  return box;
+}
+function botListingFacts(l,q){
+  const out=[];
+  if(/cmim|price|sa kushton|kushton|cost|euro|€/.test(q)){ const p=totalPrice(l); out.push(p?`${t("price")}: ${fmt(p)} €${l.deal==="rent"?t("perMonth"):""}${l.m2&&l.deal==="sale"?` (${fmt(Math.round(p/l.m2))} €/m²)`:""}`:bt("priceAsk")); }
+  if(/kat|floor/.test(q)&&l.floor!=null) out.push(`${bt("floorW")}: ${l.floor===0?t("ground"):l.floor}`);
+  if(/m2|siperfaq|madh|size|sqm/.test(q)&&l.m2) out.push(`${bt("areaW")}: ${fmtM2(l.m2)} m²`);
+  if(/ashensor|lift|elevator/.test(q)) out.push(`${bt("lift")}: ${l.lift?bt("yes"):"?"}`);
+  if(/mobil|furnish/.test(q)) out.push(`${bt("furn")}: ${l.furnished?bt("yes"):bt("no")}`);
+  if(/dokument|flete|noter|deed/.test(q)) out.push(`${bt("docsW")}: ${l.docs?t(l.docs):"?"}`);
+  if(/dhom|room|bed/.test(q)&&l.beds) out.push(`${l.beds} ${t("beds")}, ${l.baths||"?"} ${t("baths")}`);
+  return out.filter(x=>!x.endsWith(": ?"));
+}
+function botAnswer(raw){
+  const q=" "+nrm(raw)+" ";
+  if(/agjent|njeri|operator|fol me|human|agent|thirr|call me/.test(q)){ botSay(bt("human"),botHandoffBtn()); return; }
+  if(/\b(kam|e kam|posedoj|have)\b.*\b(pron|banes|toke|shtepi|lokal|parcel|property|flat|house)|dua (ta|me|te) (shes|shit|jap)|\bshes\b|pronar|sell my|to sell|register/.test(q)&&!/blej|buy|kerkoj|looking/.test(q)){
+    const b=botEl("button","btn btn-brass bot-wa",bt("sellBtn")); b.type="button"; b.onclick=()=>{ botToggle(false); openSell(); }; botSay(bt("sell"),b); return; }
+  if(/kredi|bank|hipotek|mortgage|loan|keste|rate/.test(q)){ botSay(bt("credit"),botHandoffBtn()); return; }
+  if(/vizit|takim|ta shoh|me pa|visit|viewing|appointment/.test(q)){ botSay(bt("visit"),botHandoffBtn()); return; }
+  if(/ne dispozicion|e lire|available|still|ende|a eshte|a osht/.test(q)&&bot.ctx){ botSay(bt("avail"),botHandoffBtn()); return; }
+  if(bot.ctx){ const l=L.find(x=>x.id===bot.ctx); if(l){ const f=botListingFacts(l,q); if(f.length){ botSay(bt("aboutL")(title(l))+"\n"+f.join("\n")); return; } } }
+  if(/dokument|flete|noter|deed|paper/.test(q)){ botSay(bt("docs")); return; }
+  if(/numr|telefon|kontakt|email|phone|contact|viber/.test(q)){ botSay(bt("contact"),botHandoffBtn()); return; }
+  if(/faleminder|flm|rrofsh|thank/.test(q)){ botSay(bt("thanks")); return; }
+  const c=botParse(raw);
+  if(Object.keys(c).length){ const r=botSearch(c);
+    if(r.length) botSay(bt("found")(r.length),botResults(r,c)); else botSay(bt("none"),botHandoffBtn()); return; }
+  if(/^\s*(pershendetje|tung|tungjatjeta|mirdita|miredita|hello|hi|hey|ckemi|si je)\b/.test(q)){ botSay(bt("greet")); return; }
+  botSay(bt("unsure"),botHandoffBtn());
+}
+function botChips(){ const w=$("#botChips"); w.innerHTML=""; bt("chips").forEach(ch=>{ const b=botEl("button","bchip",ch); b.type="button"; b.onclick=()=>{ botUser(ch); botAnswer(ch); }; w.appendChild(b); }); }
+function botToggle(open,ctxId){
+  bot.open=open; $("#botPanel").hidden=!open; $("#botFab").setAttribute("aria-expanded",open);
+  if(ctxId) bot.ctx=+ctxId;
+  if(open){ $("#botTitle").textContent=bt("title"); $("#botSub").textContent=bt("sub"); $("#botIn").placeholder=bt("ph"); botChips();
+    if(!bot.started){ bot.started=true; botSay(bt("hello")); }
+    if(ctxId){ const l=L.find(x=>x.id===+ctxId); if(l) botSay(lang==="sq"?`Po flasim për: ${shortTitle(l)}. Pyetni për çmimin, katin, dokumentet ose vizitën.`:`We're talking about: ${shortTitle(l)}. Ask about price, floor, documents or a viewing.`); }
+    setTimeout(()=>$("#botIn").focus(),50); }
+}
+$("#botFab").onclick=()=>botToggle(!bot.open);
+$("#botClose").onclick=()=>botToggle(false);
+$("#botForm").onsubmit=e=>{ e.preventDefault(); const v=$("#botIn").value.trim(); if(!v) return; $("#botIn").value=""; botUser(v.slice(0,400)); setTimeout(()=>botAnswer(v.slice(0,400)),250); };
+$("#botLog").addEventListener("click",e=>{ const b=e.target.closest("[data-open]"); if(b){ bot.ctx=+b.dataset.open; } });
+document.addEventListener("click",e=>{ const a=e.target.closest("[data-askbot]"); if(a){ closeDetail(); botToggle(true,a.dataset.askbot); } });
+/* Recently viewed (this browser only) */
+let recent=[]; try{ recent=JSON.parse(localStorage.getItem("amb.recent")||"[]").filter(Number.isFinite); }catch(e){}
+function pushRecent(id){ recent=[id,...recent.filter(x=>x!==id)].slice(0,8); try{ localStorage.setItem("amb.recent",JSON.stringify(recent)); }catch(e){} }
+function renderRecent(){
+  const items=recent.map(id=>L.find(l=>l.id===id)).filter(Boolean); const el=$("#recent");
+  el.hidden=!items.length;
+  el.innerHTML=`<span class="recent-lbl">${tx("recent")}</span>`+items.map(l=>`<button class="recent-item" data-open="${l.id}"><img src="${cover(l)}" alt=""><span>${title(l)}</span></button>`).join("");
+}
+
+/* Property finder */
+const QZ=[
+ {k:"deal",q:{sq:"Çfarë po kërkoni?",en:"What are you looking for?"},o:[["sale","🔑",{sq:"Të blej",en:"To buy"},{sq:"Shtëpi e re ose investim",en:"A new home or an investment"}],["rent","📅",{sq:"Me qira",en:"To rent"},{sq:"Banesë ose lokal me qira",en:"An apartment or unit to rent"}]]},
+ {k:"city",q:{sq:"Ku dëshironi të jetë?",en:"Where should it be?"},o:[["pr","🏙️",{sq:"Prishtinë",en:"Prishtina"},{sq:"Në qytet, afër gjithçkaje",en:"In the city, close to everything"}],["fk","🏡",{sq:"Fushë Kosovë",en:"Fushë Kosovë"},{sq:"Më shumë hapësirë për më pak",en:"More space for less"}],["any","🧭",{sq:"S'ka rëndësi",en:"Doesn't matter"},{sq:"Më tregoni më të mirat",en:"Show me the best ones"}]]},
+ {k:"beds",q:{sq:"Sa dhoma gjumi ju duhen?",en:"How many bedrooms?"},o:[[1,"1",{sq:"1 dhomë",en:"1 bedroom"},{sq:"Për një ose dy veta",en:"For one or two"}],[2,"2",{sq:"2 dhoma",en:"2 bedrooms"},{sq:"Familje e re",en:"A young family"}],[3,"3+",{sq:"3 e më shumë",en:"3 or more"},{sq:"Familje e madhe",en:"A big family"}],[0,"🏪",{sq:"Lokal ose tokë",en:"Commercial or land"},{sq:"Për biznes ose ndërtim",en:"For business or building"}]]},
+ {k:"prio",q:{sq:"Çfarë ka më shumë rëndësi?",en:"What matters most?"},o:[["furnished","🛋️",{sq:"Gati për hyrje",en:"Ready to move in"},{sq:"E mobiluar, pa investim",en:"Furnished, no extra spend"}],["space","📐",{sq:"Hapësira",en:"Space"},{sq:"Sa më shumë m²",en:"As many m² as possible"}],["value","💶",{sq:"Çmimi",en:"Price"},{sq:"Raporti më i mirë çmim–cilësi",en:"Best value for money"}],["docs","📜",{sq:"Dokumentet",en:"Paperwork"},{sq:"Fletë poseduese ose noter",en:"Title deed or notary"}]]}
+];
+const quiz={step:0,a:{}};
+function qScore(l,a){
+  if(l.sold || l.deal!==a.deal) return 0;
+  let s=25;
+  s+= a.city==="any" ? 18 : l.city===a.city ? 25 : 0;
+  if(a.beds===0) s+= ["shop","land"].includes(l.type) ? 30 : 0;
+  else if(["shop","land"].includes(l.type)) s+=0;
+  else s+= (l.beds===a.beds || (a.beds===3 && l.beds>=3)) ? 30 : Math.abs(l.beds-a.beds)===1 ? 14 : 0;
+  const p=totalPrice(l), ppm=p&&l.m2?p/l.m2:null;
+  s+= a.prio==="furnished" ? (l.furnished?20:l.ready?2:8)
+    : a.prio==="space" ? (l.m2>=100?20:l.m2>=75?14:l.m2?8:5)
+    : a.prio==="value" ? (ppm? (ppm<=900?20:ppm<=1200?14:8) : 7)
+    : (l.docs?20:5);
+  return Math.min(99,s);
+}
+function renderQuiz(){
+  const b=$("#quizBody"), n=QZ.length;
+  if(quiz.step<n){
+    const q=QZ[quiz.step];
+    b.innerHTML=`<div class="qfoot"><span class="eyebrow">${tx("q.of")(quiz.step+1,n)}</span><button class="close" data-q="x" aria-label="Close">×</button></div>
+     <div class="qbar"><i style="width:${(quiz.step)/n*100}%"></i></div>
+     <h2>${q.q[lang]}</h2>
+     <div class="qopts">${q.o.map((o,i)=>`<button class="qopt" data-qa="${i}"><em>${o[1]}</em>${o[2][lang]}<small>${o[3][lang]}</small></button>`).join("")}</div>
+     ${quiz.step?`<div><button class="copy" data-q="back">← ${tx("q.back")}</button></div>`:""}`;
+    requestAnimationFrame(()=>{ const i=b.querySelector(".qbar i"); if(i) i.style.width=((quiz.step+1)/n*100)+"%"; });
+    return;
+  }
+  const a=quiz.a;
+  const res=L.map(l=>({l,s:qScore(l,a)})).filter(x=>x.s>=45).sort((x,y)=>y.s-x.s).slice(0,4);
+  const summary=QZ.map(q=>{ const o=q.o.find(o=>o[0]===a[q.k]); return o?o[2][lang]:""; }).filter(Boolean).join(", ");
+  b.innerHTML=`<div class="qfoot"><span class="eyebrow">${tx("q.res")}</span><button class="close" data-q="x" aria-label="Close">×</button></div>
+   <div class="qbar"><i style="width:100%"></i></div>
+   <h2>${res.length?tx("q.res"):"🙌"}</h2>
+   ${res.length? `<div style="display:grid;gap:.5rem">${res.map(({l,s})=>`<button class="match" data-open="${l.id}"><img src="${cover(l)}" alt=""><span><b>${title(l)}</b><small>${CITY[l.city][lang]}${l.m2?` · ${fmtM2(l.m2)} m²`:""} · ${totalPrice(l)?fmt(totalPrice(l))+" €"+(l.deal==="rent"?t("perMonth"):""):t("ask")}</small></span><span class="ring" style="--p:${s}"><span>${s}%</span></span></button>`).join("")}</div>` : `<p class="desc">${tx("q.none")}</p>`}
+   <div class="qfoot"><button class="copy" data-q="again">↺ ${tx("q.again")}</button><a class="btn btn-wa btn-sm" target="_blank" rel="noopener" href="${waUrl(tx("q.wa")(summary))}">${ico.wa}${tx("q.notify")}</a></div>`;
+}
+function openQuiz(){ quiz.step=0; quiz.a={}; renderQuiz(); $("#quizDlg").showModal(); }
+$("#mmGo").onclick=openQuiz;
+$("#quizBody").addEventListener("click",e=>{
+  const o=e.target.closest("[data-qa]"); if(o){ const q=QZ[quiz.step]; quiz.a[q.k]=q.o[+o.dataset.qa][0]; quiz.step++; renderQuiz(); return; }
+  const c=e.target.closest("[data-q]"); if(!c) return;
+  if(c.dataset.q==="x") $("#quizDlg").close();
+  if(c.dataset.q==="back"){ quiz.step=Math.max(0,quiz.step-1); renderQuiz(); }
+  if(c.dataset.q==="again"){ quiz.step=0; quiz.a={}; renderQuiz(); }
+  const m=e.target.closest("[data-open]"); if(m) $("#quizDlg").close();
+});
+$("#quizDlg").addEventListener("click",e=>{ if(e.target===$("#quizDlg")) $("#quizDlg").close(); });
+
+/* Story mode */
+const story={list:[],li:0,pi:0,t0:0,raf:0,paused:false,pe:0,dur:5000};
+function openStory(){
+  const pool=l=>!l.sold && realPhotos(l).length;
+  story.list=filtered().filter(pool); if(!story.list.length) story.list=L.filter(pool);
+  if(!story.list.length) return;
+  story.li=0; story.pi=0; $("#story").hidden=false; document.documentElement.style.overflow="hidden"; drawStory();
+}
+function closeStory(){ cancelAnimationFrame(story.raf); $("#story").hidden=true; document.documentElement.style.overflow=""; }
+function drawStory(){
+  const l=story.list[story.li], ph=realPhotos(l), u=shortTitle(l)+(l.m2?`, ${fmtM2(l.m2)} m²`:"");
+  const facts=[l.m2?fmtM2(l.m2)+" m²":"", l.beds?`${l.beds} ${t("beds")}`:"", l.floor!=null?`${t("floor")} ${l.floor===0?t("ground"):l.floor}`:""].filter(Boolean).join(" · ");
+  $("#storyFrame").innerHTML=`<img src="${ph[story.pi]}" alt="${u}">
+   <div class="story-bars">${ph.map((_,i)=>`<i><b style="width:${i<story.pi?100:0}%"></b></i>`).join("")}</div>
+   <div class="story-top"><img class="logo-mark" src="img/logo.png" alt="AMB"><div><b style="font-size:.9rem;display:block">AMB Group Property</b><span style="font-size:.75rem;opacity:.85">${story.li+1} / ${story.list.length} · ${CITY[l.city][lang]}</span></div><button class="story-x" data-st="x" aria-label="Close">×</button></div>
+   <button class="story-tap l" data-st="prev" aria-label="Previous photo"></button><button class="story-tap r" data-st="next" aria-label="Next photo"></button>
+   <div class="story-info"><div class="badges" style="position:static">${badges(l)}</div><h3>${title(l)}</h3>
+    <div style="display:flex;gap:.8rem;align-items:baseline;flex-wrap:wrap">${priceHTML(l)}<span class="mono" style="font-size:.82rem;opacity:.85">${facts}</span></div>
+    <div class="story-acts"><a class="btn btn-wa" target="_blank" rel="noopener" href="${waUrl(t("waListing")(l,u))}">${ico.wa}WhatsApp</a><button class="btn btn-brass" data-st="open">${tx("story.details")}</button></div>
+    <div class="story-hint">${tx("story.hint")}</div></div>`;
+  const nx=story.list[(story.li+1)%story.list.length]; if(nx){ const im=new Image(); im.src=realPhotos(nx)[0]; }
+  if(ph[story.pi+1]){ const im=new Image(); im.src=ph[story.pi+1]; }
+  story.t0=performance.now(); story.paused=false; cancelAnimationFrame(story.raf); tick();
+}
+function tick(){ story.raf=requestAnimationFrame(now=>{ if($("#story").hidden) return;
+  if(!story.paused){ const p=Math.min(1,(now-story.t0)/story.dur); const bar=document.querySelector(`#storyFrame .story-bars i:nth-child(${story.pi+1}) b`); if(bar) bar.style.width=(p*100)+"%"; if(p>=1){ stNext(); return; } }
+  tick(); }); }
+function stNext(){ const n=realPhotos(story.list[story.li]).length; if(story.pi<n-1) story.pi++; else { story.li=(story.li+1)%story.list.length; story.pi=0; } drawStory(); }
+function stPrev(){ if(story.pi>0) story.pi--; else if(story.li>0){ story.li--; story.pi=0; } drawStory(); }
+function stListing(d){ story.li=(story.li+d+story.list.length)%story.list.length; story.pi=0; drawStory(); }
+$("#storyGo").onclick=openStory; $("#storyGo2").onclick=openStory;
+$("#story").addEventListener("click",e=>{ const b=e.target.closest("[data-st]"); if(!b) return; const k=b.dataset.st;
+  if(k==="x") closeStory(); if(k==="next") stNext(); if(k==="prev") stPrev(); if(k==="nl") stListing(1); if(k==="pl") stListing(-1);
+  if(k==="open"){ const id=story.list[story.li].id; closeStory(); openDetail(id); } });
+(()=>{ const f=$("#storyFrame"); let y0=null, x0=null;
+  f.addEventListener("pointerdown",e=>{ if(e.target.closest("a,.btn,.story-x")) return; y0=e.clientY; x0=e.clientX; story.paused=true; story.pe=performance.now()-story.t0; });
+  const up=e=>{ if(y0==null) return; const dy=e.clientY-y0, dx=e.clientX-x0; y0=null; story.paused=false; story.t0=performance.now()-story.pe;
+    if(Math.abs(dy)>60 && Math.abs(dy)>Math.abs(dx)){ stListing(dy<0?1:-1); } };
+  f.addEventListener("pointerup",up); f.addEventListener("pointercancel",up);
+})();
+document.addEventListener("keydown",e=>{ if($("#story").hidden) return;
+  if(e.key==="Escape") closeStory(); if(e.key==="ArrowRight") stNext(); if(e.key==="ArrowLeft") stPrev(); if(e.key==="ArrowDown") stListing(1); if(e.key==="ArrowUp") stListing(-1); });
+
+/* Agency panel (shown only to people who can edit this site) */
+let DB=null, ASSETS=null, SAMPLE=null, draft=null;
+const docRef=id=>DB.doc("listings/"+id);
+const rawOf=id=>({...(BASE.find(b=>b.id===id)||{}),...(DBDOCS[id]||{})});
+async function writeDoc(id,patch){
+  const cur={...(DBDOCS[id]||{})}; delete cur.id;
+  try{ await docRef(id).set({...cur,...patch,updated:Date.now()}); return true; }
+  catch(e){ toast(e.code==="invalid_argument"?"Nuk keni leje për ndryshime":e.code==="quota_exceeded"?"Hapësira e bazës është plot":"Ruajtja dështoi, provoni përsëri"); return false; }
+}
+function renderAdminList(){
+  const rows=[...ALL].sort((a,b)=>(b.updated||0)-(a.updated||0)||b.id-a.id);
+  const act=ALL.filter(l=>!l.hidden&&!l.sold).length;
+  $("#admBody").innerHTML=`<div class="info-top"><div><div class="eyebrow">Paneli i agjencisë</div><h2 style="font-size:1.6rem">Menaxhoni pronat</h2>
+    <span class="fine">${act} aktive · ${ALL.filter(l=>l.sold).length} të shitura · ${ALL.filter(l=>l.hidden).length} të fshehura. Ndryshimet dalin menjëherë në faqe.</span></div><button class="close" data-adm="close" aria-label="Close">×</button></div>
+   <div><button class="btn btn-brass" data-adm="new">+ Shto pronë të re</button></div>
+   <div style="display:grid;gap:.5rem">${rows.map(l=>`<div class="adm-row ${l.hidden?"off":""}"><img src="${cover(l)}" alt=""><div style="min-width:0"><b>${title(l)}</b><span class="fine">${CITY[l.city].sq}${l.featured?" · ★ në krye":""}${l.sold?" · E shitur":""}${l.hidden?" · E fshehur":""} · ${realPhotos(l).length} foto</span></div>
+    <div class="acts"><button class="copy" data-adm="edit" data-id="${l.id}">Ndrysho</button><button class="copy" data-adm="sold" data-id="${l.id}">${l.sold?"Rikthe aktive":"E shitur"}</button><button class="copy" data-adm="hide" data-id="${l.id}">${l.hidden?"Shfaq":"Fshih"}</button>${l.isNew?`<button class="copy" data-adm="del" data-id="${l.id}" style="color:var(--sold)">Fshij</button>`:""}</div></div>`).join("")}</div>`;
+}
+function openForm(id){
+  const isNew=!id; const r=isNew?null:rawOf(+id);
+  draft = isNew ? {id:Date.now(),isNew:true,deal:"sale",type:"apt",city:"fk",area:"",street:"",m2:null,floor:null,beds:2,baths:1,price:null,ppm:null,docs:null,ready:"",furnished:false,lift:false,featured:false,sold:false,hidden:false,rooms:["salon","kitchen","bed2","bath","terrace"],sq:"",en:"",photos:[]}
+               : {...r,id:+id,isNew:!BASE.some(b=>b.id===+id),photos:(Array.isArray(r.photos)&&r.photos.length? r.photos.filter(okPhoto) : (PHOTOS[+id]||[]).slice())};
+  const opt=(arr)=>arr.map(([v,l])=>`<option value="${v}">${l}</option>`).join("");
+  $("#admBody").innerHTML=`<div class="info-top"><div><div class="eyebrow">${isNew?"Pronë e re":"Ndrysho pronën"}</div><h2 style="font-size:1.5rem">${isNew?"Shtoni një pronë":title(ALL.find(x=>x.id===+id)||draft)}</h2></div><button class="close" data-adm="back" aria-label="Back">←</button></div>
+  <form class="adm-form" id="admForm" novalidate>
+   <div><b style="font-family:var(--f-display)">Fotot</b> <span class="fine">E para del si kopertinë. Fotot zvogëlohen automatikisht para ngarkimit.</span></div>
+   <div class="ph-grid" id="phGrid"></div>
+   <div class="g">
+    <label>Shpallja<select class="inp" name="deal">${opt([["sale","Shitje"],["rent","Qira"]])}</select></label>
+    <label>Lloji<select class="inp" name="type">${opt(["apt","duplex","house","shop","land"].map(k=>[k,T.sq["t."+k]]))}</select></label>
+    <label>Qyteti<select class="inp" name="city">${opt(Object.entries(CITY).map(([k,v])=>[k,v.sq]))}</select></label>
+    <label>Lagjja / zona *<input class="inp" name="area" maxlength="80" placeholder="p.sh. Bresje"></label>
+    <label style="grid-column:1/-1">Adresa / përshkrim i vendit<input class="inp" name="street" maxlength="140" placeholder="p.sh. Rr. Tahir Zemaj, afër shkollës"></label>
+    <label>Sipërfaqja (m²)<input class="inp" name="m2" type="number" step="0.01" min="0" inputmode="decimal"></label>
+    <label>Kati (0 = përdhesë)<input class="inp" name="floor" type="number" min="-2" max="60"></label>
+    <label>Dhoma gjumi<input class="inp" name="beds" type="number" min="0" max="12"></label>
+    <label>Banjo<input class="inp" name="baths" type="number" min="0" max="8"></label>
+    <label>Çmimi total (€)<input class="inp" name="price" type="number" min="0" step="100" inputmode="numeric" placeholder="bosh = sipas marrëveshjes"></label>
+    <label>Ose çmimi për m² (€)<input class="inp" name="ppm" type="number" min="0" inputmode="numeric"></label>
+    <label>Dokumentet<select class="inp" name="docs">${opt([["","—"],["flete","Fletë poseduese"],["noter","Kontratë te noteri"],["rregullt","Dokumentacion i rregullt"]])}</select></label>
+    <label>Gati më (p.sh. 08/2027)<input class="inp" name="ready" maxlength="20"></label>
+   </div>
+   <div class="checks"><label><input type="checkbox" name="furnished"> E mobiluar</label><label><input type="checkbox" name="lift"> Ashensor</label><label><input type="checkbox" name="featured"> ★ Shfaqe në krye</label><label><input type="checkbox" name="sold"> E shitur</label><label><input type="checkbox" name="hidden"> E fshehur</label></div>
+   <div><b style="font-family:var(--f-display)">Organizimi</b></div>
+   <div class="checks" id="roomChecks">${Object.keys(ROOMS).map(k=>`<label><input type="checkbox" value="${k}"> ${ROOMS[k][0]}</label>`).join("")}</div>
+   <label>Përshkrimi (shqip)<textarea class="inp" name="sq" rows="4" maxlength="1200"></textarea></label>
+   ${SAMPLE?`<div style="display:flex;gap:.5rem;flex-wrap:wrap"><button type="button" class="ai-btn" data-ai="write">✨ Shkruaje përshkrimin me AI</button><button type="button" class="ai-btn" data-ai="tr">✨ Përktheje në anglisht</button></div>`:""}
+   <label>Description (English)<textarea class="inp" name="en" rows="3" maxlength="1200"></textarea></label>
+   <div class="adm-save"><button class="btn btn-brass" type="submit" id="admSave">Ruaj dhe publiko</button><button class="btn btn-ghost" type="button" data-adm="back">Anulo</button></div>
+  </form>`;
+  const f=$("#admForm"), el=n=>f.querySelector(`[name="${n}"]`);
+  ["deal","type","city","area","street","m2","floor","beds","baths","price","ppm","ready","sq","en"].forEach(k=>{ el(k).value = draft[k]==null ? "" : draft[k]; });
+  el("docs").value=draft.docs||"";
+  ["furnished","lift","featured","sold","hidden"].forEach(k=>{ el(k).checked=!!draft[k]; });
+  $("#roomChecks").querySelectorAll("input").forEach(i=>{ i.checked=(draft.rooms||[]).includes(i.value); });
+  f.onsubmit=saveForm; renderPhGrid();
+}
+function renderPhGrid(){
+  const g=$("#phGrid"); if(!g) return;
+  g.innerHTML=draft.photos.map((p,i)=>`<div class="ph-item"><img src="${photoSrc(p)}" alt="">${i===0?'<span class="cov">KOPERTINA</span>':""}<div class="pa"><button type="button" data-ph="l" data-i="${i}" aria-label="Majtas">‹</button><button type="button" data-ph="rm" data-i="${i}" aria-label="Hiq">×</button><button type="button" data-ph="r" data-i="${i}" aria-label="Djathtas">›</button></div></div>`).join("")
+   + (ASSETS ? `<label class="ph-add"><input type="file" accept="image/*" multiple hidden id="phInput"><span>+ Shto foto<br><small class="fine" id="phStatus"></small></span></label>` : `<div class="ph-add fine">Ngarkimi i fotove kërkon leje redaktimi</div>`);
+  const inp=$("#phInput"); if(inp) inp.onchange=()=>uploadPhotos([...inp.files]);
+}
+async function shrink(file){
+  const bmp=await createImageBitmap(file); const s=Math.min(1,1600/Math.max(bmp.width,bmp.height));
+  const c=document.createElement("canvas"); c.width=Math.round(bmp.width*s); c.height=Math.round(bmp.height*s);
+  c.getContext("2d").drawImage(bmp,0,0,c.width,c.height);
+  return await new Promise((res,rej)=>c.toBlob(b=>b?res(b):rej(new Error("encode")),"image/jpeg",.85));
+}
+async function uploadPhotos(files){
+  let i=0; const save=$("#admSave"); if(save) save.disabled=true;
+  for(const f of files){ i++; const st=$("#phStatus"); if(st) st.textContent=`Duke ngarkuar ${i}/${files.length}…`;
+    try{ const b=await shrink(f); const r=await ASSETS.upload(b,{type:"image/jpeg"}); draft.photos.push("a:"+r.id); renderPhGrid(); }
+    catch(e){ toast(e.code==="too_large"?"Fotoja është shumë e madhe":e.code==="quota_or_state"?"Hapësira për foto është plot":"Një foto nuk u ngarkua"); } }
+  renderPhGrid(); if(save) save.disabled=false;
+}
+async function saveForm(e){
+  e.preventDefault(); const f=e.target, el=n=>f.querySelector(`[name="${n}"]`);
+  const num=k=>{ const v=el(k).value.trim(); return v===""||!isFinite(+v) ? null : +v; };
+  if(!el("area").value.trim()){ toast("Shkruani lagjen ose zonën"); el("area").focus(); return; }
+  const doc={deal:el("deal").value,type:el("type").value,city:el("city").value,area:el("area").value.trim(),street:el("street").value.trim(),
+    m2:num("m2"),floor:num("floor"),beds:num("beds")||0,baths:num("baths")||0,price:num("price"),ppm:num("ppm"),docs:el("docs").value||null,ready:el("ready").value.trim(),
+    furnished:el("furnished").checked,lift:el("lift").checked,featured:el("featured").checked,sold:el("sold").checked,hidden:el("hidden").checked,
+    rooms:[...$("#roomChecks").querySelectorAll("input:checked")].map(i=>i.value),sq:el("sq").value.trim(),en:el("en").value.trim(),photos:draft.photos.slice()};
+  const b=$("#admSave"); b.disabled=true; b.textContent="Duke ruajtur…";
+  if(await writeDoc(draft.id,doc)){ toast("U ruajt dhe u publikua ✓"); DBDOCS[draft.id]={...(DBDOCS[draft.id]||{}),...doc}; rebuild(); renderStatic(); renderAdminList(); }
+  else { b.disabled=false; b.textContent="Ruaj dhe publiko"; }
+}
+async function aiFill(kind){
+  const f=$("#admForm"), el=n=>f.querySelector(`[name="${n}"]`); const btns=f.querySelectorAll("[data-ai]"); btns.forEach(b=>b.disabled=true);
+  try{
+    if(kind==="tr"){
+      const src=el("sq").value.trim(); if(!src){ toast("Shkruani fillimisht përshkrimin në shqip"); return; }
+      const r=await SAMPLE(`Translate this Albanian real-estate listing description into natural, concise English for an agency website. Keep numbers, place names and units exactly. Reply with the translation only.\n\n${src}`,{modelTier:"quick",cache:false});
+      el("en").value=r.text.trim();
+    } else {
+      const rooms=[...$("#roomChecks").querySelectorAll("input:checked")].map(i=>ROOMS[i.value][0]).join(", ");
+      const g=k=>el(k).value.trim();
+      const facts=[`Shpallja: ${g("deal")==="rent"?"qira":"shitje"}`,`Lloji: ${T.sq["t."+g("type")]}`,`Qyteti: ${CITY[g("city")].sq}`,`Zona: ${g("area")}`,g("street")&&`Adresa: ${g("street")}`,g("m2")&&`Sipërfaqja: ${g("m2")} m²`,g("floor")&&`Kati: ${g("floor")}`,g("beds")&&`Dhoma gjumi: ${g("beds")}`,g("baths")&&`Banjo: ${g("baths")}`,g("price")&&`Çmimi: ${g("price")} €`,g("ppm")&&`Çmimi për m²: ${g("ppm")} €`,el("docs").value&&`Dokumentet: ${T.sq[el("docs").value]}`,el("furnished").checked&&"E mobiluar",el("lift").checked&&"Ka ashensor",g("ready")&&`Gati: ${g("ready")}`,rooms&&`Organizimi: ${rooms}`,g("sq")&&`Shënime të agjentit: ${g("sq")}`].filter(Boolean).join("\n");
+      const r=await SAMPLE(`Shkruaj një përshkrim të shkurtër (2–3 fjali, deri në 350 karaktere) në shqip standarde për një shpallje në faqen e agjencisë së patundshmërive AMB Group Property. Ton profesional dhe i ngrohtë, pa emoji, pa hashtag dhe pa shpikur fakte që nuk janë në të dhënat. Mos përsërit çmimin. Kthe vetëm tekstin e përshkrimit.\n\nTë dhënat:\n${facts}`,{modelTier:"quick",cache:false});
+      el("sq").value=r.text.trim();
+    }
+  }catch(e){ toast(e.code==="not_granted"?"AI nuk është lejuar në këtë pamje":e.code==="rate_limited"?"Prisni pak dhe provoni sërish":"AI nuk u përgjigj, provoni sërish"); }
+  finally{ btns.forEach(b=>b.disabled=false); }
+}
+$("#admBody").addEventListener("click",async e=>{
+  const ph=e.target.closest("[data-ph]");
+  if(ph){ const i=+ph.dataset.i, a=draft.photos; if(ph.dataset.ph==="rm") a.splice(i,1); else { const j=ph.dataset.ph==="l"?i-1:i+1; if(j>=0&&j<a.length) [a[i],a[j]]=[a[j],a[i]]; } renderPhGrid(); return; }
+  const ai=e.target.closest("[data-ai]"); if(ai){ aiFill(ai.dataset.ai); return; }
+  const b=e.target.closest("[data-adm]"); if(!b) return; const k=b.dataset.adm, id=+b.dataset.id;
+  if(k==="close") $("#adminDlg").close();
+  if(k==="new") openForm(null);
+  if(k==="edit") openForm(id);
+  if(k==="back") renderAdminList();
+  if(k==="sold"||k==="hide"){ const l=ALL.find(x=>x.id===id); const key=k==="sold"?"sold":"hidden"; b.disabled=true;
+    if(await writeDoc(id,{[key]:!l[key]})){ DBDOCS[id]={...(DBDOCS[id]||{}),[key]:!l[key]}; rebuild(); renderStatic(); renderAdminList(); } else b.disabled=false; }
+  if(k==="del"){
+    if(b.dataset.armed!=="1"){ b.dataset.armed="1"; b.textContent="Konfirmo fshirjen"; setTimeout(()=>{ if(b.isConnected){ b.dataset.armed=""; b.textContent="Fshij"; } },4000); return; }
+    b.disabled=true; const photos=(DBDOCS[id]?.photos||[]).filter(p=>/^a:/.test(p));
+    try{ await docRef(id).delete(); delete DBDOCS[id]; rebuild(); renderStatic(); renderAdminList(); toast("Prona u fshi");
+      if(ASSETS) for(const p of photos){ try{ await ASSETS.delete(p.slice(2)); }catch(_){} } }
+    catch(err){ toast("Fshirja dështoi"); b.disabled=false; }
+  }
+});
+$("#adminBtn").onclick=()=>{ renderAdminList(); $("#adminDlg").showModal(); };
+
+/* Connect to the live database: everyone signed in reads added listings; editors get the panel. */
+(async()=>{
+  if(!window.claude || typeof window.claude.use!=="function") return;
+  try{
+    const db=await window.claude.use("db"); if(!db) return; DB=db;
+    let routed=false;
+    db.collection("listings").onSnapshot(s=>{
+      const next={}; s.docs.forEach(d=>{ if(d.exists) next[d.id]=d.data(); }); DBDOCS=next; rebuild(); renderStatic();
+      if($("#adminDlg").open && !$("#admForm")) renderAdminList();
+      if(!routed && !s.metadata.fromCache){ routed=true; if(!curId) route(); }
+    },err=>console.warn("listings",err.code));
+    const user=await window.claude.use("user");
+    if(user && await user.canEdit()){
+      $("#adminBtn").hidden=false;
+      [ASSETS,SAMPLE]=await Promise.all([window.claude.use("assets"),window.claude.use("sample")]);
+    }
+  }catch(e){ console.warn(e); }
+})();
+
+/* Live site: listings managed at /admin come from Supabase */
+(async()=>{
+  if(!SB) return;
+  try{
+    const r=await fetch(`${SB.url}/rest/v1/listings?select=*&order=id.desc`,{headers:sbHead(),cache:"no-store"});
+    if(!r.ok) throw new Error(r.status);
+    const rows=await r.json(); if(!Array.isArray(rows)) throw new Error("rows");
+    const num=x=>x==null||x===""?null:+x, next={};
+    rows.forEach(x=>{ if(!x||!Number.isSafeInteger(x.id)) return; ["m2","floor","beds","baths","price","ppm"].forEach(k=>x[k]=num(x[k])); x.updated=Date.parse(x.updated_at)||0; next[x.id]=x; });
+    REMOTE=true; DBDOCS=next; rebuild(); renderStatic();
+    if(curId){ if(ALL.some(l=>String(l.id)===String(curId))) openDetail(curId,false); } else route();
+  }catch(e){ console.warn("listings",e); }
+})();
+
+function route(){ const m=location.hash.match(/^#prona-(\d+)$/)||location.pathname.match(/^\/p\/(\d+)\/?$/); if(m) openDetail(m[1],false); }
+window.addEventListener("hashchange",route);
+saveFavs(); renderStatic(); route();
+</script>
+
+</body>
+</html>

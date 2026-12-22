@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="sq">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0E3A3B">
+<title>Paneli · AMB Group</title>
+<link rel="icon" type="image/png" href="/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Manrope:wght@400;500;600;700&display=swap">
+<style>
+:root{
+  --paper:#EEF1EE; --surface:#FFFFFF; --ink:#111816; --muted:#5B6863; --line:#D3DAD6;
+  --petrol:#0E3A3B; --petrol-2:#164E4E; --brass:#C8943A; --on-petrol:#EAF2EF;
+  --ok:#1F8A5B; --bad:#B23A3A; --wa:#1DAA61; --coral:#E2603F; --sun:#E9A21F; --sky:#2E86C1;
+  --ok-soft:#DCF1E6; --bad-soft:#F7E0E0; --sun-soft:#FCF0D4; --sky-soft:#DDECF8;
+  --f-display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --f-body:"Manrope","Segoe UI",system-ui,sans-serif;
+  --r:14px; --shadow:0 1px 2px rgba(14,58,59,.06),0 8px 28px rgba(14,58,59,.08);
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#0B1312; --surface:#121D1C; --ink:#E7EEEB; --muted:#93A39E; --line:#22302E;
+  --petrol:#0E3A3B; --petrol-2:#1B5656; --ok-soft:#173528; --bad-soft:#3A1C1C; --sun-soft:#3A2F14; --sky-soft:#15293A; color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --paper:#0B1312; --surface:#121D1C; --ink:#E7EEEB; --muted:#93A39E; --line:#22302E;
+  --petrol:#0E3A3B; --petrol-2:#1B5656; --ok-soft:#173528; --bad-soft:#3A1C1C; --sun-soft:#3A2F14; --sky-soft:#15293A; color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--f-display);line-height:1.15;margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+a{color:inherit}
+[hidden]{display:none!important}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+.top{background:var(--petrol);color:var(--on-petrol);position:sticky;top:0;z-index:20}
+.top .wrap{display:flex;align-items:center;gap:12px;min-height:62px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--f-display);font-weight:800;font-size:1.05rem;text-decoration:none}
+.brand img{width:34px;height:34px}
+.brand small{display:block;font-family:var(--f-body);font-weight:500;font-size:.75rem;opacity:.75}
+.top .sp{flex:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;border:0;border-radius:11px;padding:.62rem 1rem;font-weight:700;cursor:pointer;background:var(--paper);color:var(--ink);text-decoration:none;min-height:42px;white-space:nowrap}
+.btn:disabled{opacity:.55;cursor:wait}
+.btn.pri{background:var(--brass);color:#1B1305}
+.btn.dark{background:var(--petrol);color:var(--on-petrol)}
+.btn.ghost{background:transparent;border:1.5px solid var(--line)}
+.btn.ok{background:var(--ok);color:#fff}
+.btn.bad{background:var(--bad);color:#fff}
+.btn.wa{background:var(--wa);color:#fff}
+.btn.sm{padding:.4rem .7rem;min-height:36px;font-size:.88rem;border-radius:9px}
+.top .btn{background:rgba(255,255,255,.1);color:var(--on-petrol)}
+.tabs{display:flex;gap:6px;padding:14px 0 4px;overflow-x:auto}
+.tab{border:0;background:transparent;padding:.6rem 1rem;border-radius:999px;font-weight:700;cursor:pointer;color:var(--muted);display:flex;align-items:center;gap:.45rem;white-space:nowrap}
+.tab[aria-selected="true"]{background:var(--surface);color:var(--ink);box-shadow:var(--shadow)}
+.pill{background:var(--coral);color:#fff;border-radius:999px;font-size:.75rem;padding:.05rem .5rem;min-width:1.4rem;text-align:center}
+.pill.n{background:var(--line);color:var(--ink)}
+.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0}
+.bar .grow{flex:1;min-width:180px}
+input[type=text],input[type=email],input[type=password],input[type=number],input[type=search],select,textarea{width:100%;background:var(--surface);border:1.5px solid var(--line);border-radius:11px;padding:.62rem .8rem;min-height:44px}
+textarea{min-height:110px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--brass);outline-offset:1px;border-color:transparent}
+.seg{display:inline-flex;background:var(--surface);border-radius:11px;padding:3px;border:1.5px solid var(--line);overflow-x:auto;max-width:100%}
+.seg button{border:0;background:transparent;padding:.4rem .75rem;border-radius:8px;font-weight:600;cursor:pointer;color:var(--muted);white-space:nowrap}
+.seg button[aria-pressed="true"]{background:var(--petrol);color:var(--on-petrol)}
+.list{display:grid;gap:10px;padding-bottom:40px}
+.row{display:grid;grid-template-columns:96px 1fr;gap:12px;background:var(--surface);border-radius:var(--r);padding:10px;box-shadow:var(--shadow);align-items:start}
+.row.off{opacity:.62}
+.row .th{width:96px;height:78px;border-radius:10px;object-fit:cover;background:var(--line);display:block}
+.row h3{font-size:1.02rem}
+.meta{color:var(--muted);font-size:.86rem;margin-top:2px}
+.tags{display:flex;gap:5px;flex-wrap:wrap;margin-top:6px}
+.tag{font-size:.74rem;font-weight:700;padding:.12rem .5rem;border-radius:999px;background:var(--paper)}
+.tag.sold{background:var(--bad-soft);color:var(--bad)}
+.tag.hid{background:var(--line)}
+.tag.feat{background:var(--sun-soft);color:#7A5517}
+.tag.pend{background:var(--sun-soft);color:#7A5517}
+.tag.okk{background:var(--ok-soft);color:var(--ok)}
+.acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px;grid-column:1/-1}
+.empty{background:var(--surface);border-radius:var(--r);padding:30px 20px;text-align:center;color:var(--muted)}
+/* login */
+.login{min-height:100dvh;display:grid;place-items:center;padding:24px 16px;background:radial-gradient(1200px 500px at 50% -10%,var(--petrol-2),var(--petrol))}
+.card{background:var(--surface);border-radius:20px;padding:28px 22px;width:100%;max-width:400px;box-shadow:0 20px 60px rgba(0,0,0,.25)}
+.card img{width:54px;height:54px}
+.card h1{font-size:1.5rem;margin:10px 0 4px}
+.fine{color:var(--muted);font-size:.86rem}
+.fld{display:grid;gap:5px;margin-top:12px}
+.fld>span{font-size:.84rem;font-weight:700;color:var(--muted)}
+.err{color:var(--bad);font-size:.9rem;min-height:1.3em;margin-top:10px}
+.linkbtn{background:none;border:0;padding:0;color:var(--muted);text-decoration:underline;cursor:pointer;font-size:.88rem}
+/* editor */
+.sheet{background:var(--surface);border-radius:var(--r);box-shadow:var(--shadow);padding:18px 16px;margin:12px 0 60px}
+.sheet h2{font-size:1.35rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.sec{margin-top:20px;padding-top:16px;border-top:1.5px dashed var(--line)}
+.sec>h3{font-size:1rem;margin-bottom:8px}
+.checks{display:flex;flex-wrap:wrap;gap:6px}
+.checks label{display:flex;align-items:center;gap:.4rem;background:var(--paper);border-radius:999px;padding:.35rem .75rem;font-size:.9rem;cursor:pointer;user-select:none}
+.checks input{accent-color:var(--petrol);width:16px;height:16px}
+.photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px}
+.ph{position:relative;border-radius:10px;overflow:hidden;background:var(--line);aspect-ratio:4/3}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.ph .cov{position:absolute;left:6px;top:6px;background:var(--brass);color:#1B1305;font-size:.68rem;font-weight:800;padding:.1rem .45rem;border-radius:6px}
+.ph .pa{position:absolute;inset:auto 0 0 0;display:flex;justify-content:space-between;padding:5px;background:linear-gradient(transparent,rgba(0,0,0,.55))}
+.ph .pa button{width:34px;height:30px;border:0;border-radius:8px;background:rgba(255,255,255,.92);color:#111;font-weight:800;cursor:pointer}
+.ph.up{display:grid;place-items:center;color:var(--muted);font-size:.85rem}
+.add{border:2px dashed var(--line);border-radius:10px;aspect-ratio:4/3;display:grid;place-items:center;text-align:center;cursor:pointer;color:var(--muted);font-weight:700;padding:8px;background:var(--paper)}
+.add:hover{border-color:var(--brass);color:var(--ink)}
+.savebar{position:sticky;bottom:0;background:var(--surface);border-top:1.5px solid var(--line);margin:20px -16px -18px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));display:flex;gap:8px;flex-wrap:wrap;align-items:center;border-radius:0 0 var(--r) var(--r);z-index:5}
+.savebar .sp{flex:1}
+/* submissions */
+.sub{background:var(--surface);border-radius:var(--r);box-shadow:var(--shadow);padding:14px}
+.sub .hd{display:flex;gap:10px;align-items:flex-start;flex-wrap:wrap}
+.sub .hd h3{font-size:1.05rem;flex:1;min-width:200px}
+.who{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px;padding:10px;border-radius:11px;background:var(--sky-soft)}
+.who b{margin-right:auto}
+.facts{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px;font-size:.92rem}
+.facts span{color:var(--muted)} .facts strong{color:var(--ink);font-weight:700}
+.desc{margin:10px 0 0;white-space:pre-wrap;font-size:.94rem}
+.strip{display:flex;gap:6px;overflow-x:auto;margin-top:10px;padding-bottom:4px}
+.strip a{flex:0 0 auto}
+.strip img{height:96px;width:128px;object-fit:cover;border-radius:9px;display:block}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--paper);padding:.7rem 1.1rem;border-radius:12px;font-weight:600;z-index:50;max-width:calc(100% - 32px);text-align:center}
+.setup{max-width:640px;margin:40px auto;padding:0 16px}
+.setup code{background:var(--surface);padding:.1rem .35rem;border-radius:6px}
+@media (max-width:560px){
+  .row{grid-template-columns:78px 1fr}
+  .row .th{width:78px;height:66px}
+  .top .who-me{display:none}
+}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div class="toast" id="toast" hidden></div>
+<script src="/config.js"></script>
+<script>
+"use strict";
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt=n=>n==null||n===""?"":new Intl.NumberFormat("de-DE").format(n);
+function toast(m){ const t=$("#toast"); t.textContent=m; t.hidden=false; clearTimeout(toast.t); toast.t=setTimeout(()=>t.hidden=true,2600); }
+
+const CFG=(()=>{ const c=window.AMB_SUPABASE||{}; const url=String(c.url||"").trim().replace(/\/+$/,""); return /^https:\/\/[a-z0-9-]+\.supabase\.co$/.test(url)&&typeof c.anonKey==="string"&&c.anonKey.length>20?{url,key:c.anonKey.trim()}:null; })();
+const PUB=CFG?CFG.url+"/storage/v1/object/public/photos/":"";
+const CITY={pr:"Prishtinë",fk:"Fushë Kosovë",other:"Rrethinë"};
+const TYPE={apt:"Banesë",duplex:"Dupleks",house:"Shtëpi",shop:"Lokal",land:"Tokë / Parcelë",garage:"Garazh"};
+const LAYOUT={"0":"Garsonierë (0+1)","1":"1+1","2":"2+1","3":"3+1","4":"4+1","5":"5+1","6":"6+1 e më shumë"};
+const UNIT={ar:"ari",ha:"hektarë",m2:"m²"}, UNITM={ar:100,ha:10000,m2:1};
+const LANDT={"":"Zgjidh…",ndertimore:"Ndërtimore",bujqesore:"Bujqësore",pyll:"Pyll",livadh:"Livadh",industriale:"Industriale",perzier:"E përzier"};
+const COND={"":"Pa shënuar",new:"E re",asnew:"Si e re",good:"Gjendje e mirë",reno:"Për renovim"};
+const HEAT={floor:"Nën dysheme",rad:"Radiatorë",central:"Ngrohje qendrore",boiler:"Kaldajë / termokos",stove:"Sobë / pellet"};
+const ORIENT={N:"Veri",S:"Jug",E:"Lindje",W:"Perëndim"};
+const LANDB={permit:"Me leje ndërtimi",road:"Qasje në rrugë",utilities:"Ujë dhe rrymë afër",sewage:"Kanalizim"};
+const HOMES=["apt","duplex","house"];
+const fmtA=(m2,u)=>m2==null?"":u==="ha"?fmt(Math.round(m2/100)/100)+" ha":u==="ar"?fmt(Math.round(m2)/100)+" ari":fmt(m2)+" m²";
+function autoTitle(d){ const x=d.extra||{}, a=d.area||CITY[d.city]||"";
+  if(d.type==="land") return `${x.land?LANDT[x.land]+" ":""}tokë${d.m2?" "+fmtA(d.m2,x.unit||"ar"):""} · ${a}`.replace(/^./,c=>c.toUpperCase());
+  if(d.type==="garage"||d.type==="shop") return `${TYPE[d.type]}${d.m2?" "+fmt(d.m2)+" m²":""} · ${a}`;
+  return `${TYPE[d.type]||"Pronë"}${d.beds!=null&&d.beds!==""?" "+d.beds+"+1":""}${d.m2?" · "+fmt(d.m2)+" m²":""} · ${a}`; }
+const DEAL={sale:"Shitje",rent:"Qira"};
+const DOCS={"":"Pa shënuar",flete:"Fletë poseduese",noter:"Kontratë te noteri",rregullt:"Dokumentacion i rregullt"};
+const ROOMS={"salon":"Sallon","kitchen":"Kuzhinë","bed1":"1 dhomë gjumi","bed2":"2 dhoma gjumi","bed3":"3 dhoma gjumi","bed4":"4 dhoma gjumi","bath":"Banjo","bath2":"2 banjo","wc":"Tualet i veçantë","storage":"Depo / shpajz","terrace":"Terasë","terrace34":"Terasë 34 m²","balc":"Ballkon","balc2":"2 ballkone","balcbig":"Ballkon i madh","glassbalc":"Ballkon me xhama","hall":"Korridor me 2 paradhoma","dressing":"Garderobë","laundry":"Hapësirë lavanderie","road130":"130 m qasje në rrugë","road":"Qasje në rrugë","water":"Ujë afër","power":"Rrymë afër","nature":"Ambient i qetë","light":"Dritë natyrale","parking":"Parking afër","twoEntr":"Dy hyrje","glass":"Fasadë me xhama","heating":"Ngrohje qendrore"};
+const src=p=>typeof p!=="string"?"":p.startsWith("img/")?"/"+p:p.startsWith(PUB)?p:"";
+const title=l=>l.title||`${TYPE[l.type]||"Pronë"}${l.beds&&HOMES.includes(l.type)?" "+l.beds+"+1":""} · ${l.area||CITY[l.city]||""}`;
+const price=l=>{ const p=l.price!=null?+l.price:(l.ppm&&l.m2?Math.round(l.ppm*l.m2):null); return p?fmt(p)+" €"+(l.deal==="rent"?"/muaj":""):"Sipas marrëveshjes"; };
+
+/* ---------- auth (Supabase REST, no library needed) ---------- */
+const SKEY="amb.admin.session";
+let S=null; try{ S=JSON.parse(localStorage.getItem(SKEY)||"null"); }catch(_){}
+const saveS=s=>{ S=s; try{ s?localStorage.setItem(SKEY,JSON.stringify(s)):localStorage.removeItem(SKEY); }catch(_){} };
+const sess=j=>({access:j.access_token,refresh:j.refresh_token,exp:Date.now()+((j.expires_in||3600)-60)*1000,email:j.user&&j.user.email||""});
+async function authPost(path,body){
+  const r=await fetch(CFG.url+"/auth/v1/"+path,{method:"POST",headers:{apikey:CFG.key,"Content-Type":"application/json"},body:JSON.stringify(body)});
+  const j=await r.json().catch(()=>({})); if(!r.ok) throw Object.assign(new Error(j.error_description||j.msg||j.message||("HTTP "+r.status)),{status:r.status,code:j.error_code||j.error}); return j;
+}
+async function token(){
+  if(!S) throw new Error("login");
+  if(Date.now()>S.exp){ try{ saveS({...sess(await authPost("token?grant_type=refresh_token",{refresh_token:S.refresh})),email:S.email}); }catch(e){ saveS(null); showLogin("Seanca skadoi. Hyni përsëri."); throw e; } }
+  return S.access;
+}
+async function api(path,opt={}){
+  const t=await token();
+  const r=await fetch(CFG.url+path,{...opt,headers:{apikey:CFG.key,Authorization:"Bearer "+t,...(opt.json!==undefined?{"Content-Type":"application/json"}:{}),...(opt.headers||{})},body:opt.json!==undefined?JSON.stringify(opt.json):opt.body});
+  if(r.status===401){ saveS(null); showLogin("Seanca skadoi. Hyni përsëri."); throw new Error("401"); }
+  const txt=await r.text(); let j=null; try{ j=txt?JSON.parse(txt):null; }catch(_){ j=txt; }
+  if(!r.ok) throw new Error((j&&(j.message||j.error))||("HTTP "+r.status));
+  return j;
+}
+const rest=(p,o)=>api("/rest/v1/"+p,o);
+
+/* ---------- screens ---------- */
+function showSetup(){
+  $("#app").innerHTML=`<div class="setup"><h1>Paneli ende s'është lidhur</h1><p>Hapni skedarin <code>config.js</code> në dosjen e faqes dhe shkruani aty <b>Project URL</b> dhe <b>anon public key</b> nga Supabase (Project Settings → API). Pastaj ngarkojeni faqen sërish në Netlify.</p></div>`;
+}
+function showLogin(msg=""){
+  $("#app").innerHTML=`<div class="login"><form class="card" id="lf" novalidate>
+   <img src="/img/logo.png" alt=""><h1>Paneli i AMB Group</h1><p class="fine" style="margin:0">Pronat, fotot dhe kërkesat e pronarëve në një vend.</p>
+   <label class="fld"><span>Email</span><input type="email" name="email" autocomplete="username" required value="${esc(S&&S.email||"")}"></label>
+   <label class="fld"><span>Fjalëkalimi</span><input type="password" name="pw" autocomplete="current-password" required></label>
+   <div class="err" id="lerr">${esc(msg)}</div>
+   <button class="btn pri" style="width:100%;margin-top:4px" id="lbtn">Hyr</button>
+   <p style="text-align:center;margin:14px 0 0"><button type="button" class="linkbtn" id="forgot">Keni harruar fjalëkalimin?</button></p>
+   <p style="text-align:center;margin:8px 0 0"><a class="fine" href="/">← Kthehu te faqja</a></p></form></div>`;
+  $("#lf").onsubmit=async e=>{ e.preventDefault(); const f=e.target, b=$("#lbtn");
+    const email=f.email.value.trim(), pw=f.pw.value; if(!email||!pw){ $("#lerr").textContent="Shkruani email-in dhe fjalëkalimin."; return; }
+    b.disabled=true; b.textContent="Duke hyrë…";
+    try{ saveS(sess(await authPost("token?grant_type=password",{email,password:pw}))); await boot(); }
+    catch(err){ $("#lerr").textContent=/invalid/i.test(err.message)?"Email-i ose fjalëkalimi nuk është i saktë.":"Nuk u lidh: "+err.message; b.disabled=false; b.textContent="Hyr"; }
+  };
+  $("#forgot").onclick=async()=>{ const email=$("#lf").email.value.trim(); if(!email){ $("#lerr").textContent="Shkruani email-in lart, pastaj shtypni sërish."; return; }
+    try{ await authPost("recover?redirect_to="+encodeURIComponent(location.origin+"/admin/"),{email}); $("#lerr").style.color="var(--ok)"; $("#lerr").textContent="Ju dërguam një email me link për fjalëkalim të ri."; }
+    catch(err){ $("#lerr").textContent="Nuk u dërgua: "+err.message; } };
+}
+function showNewPassword(){
+  $("#app").innerHTML=`<div class="login"><form class="card" id="pf"><img src="/img/logo.png" alt=""><h1>Fjalëkalim i ri</h1>
+   <label class="fld"><span>Fjalëkalimi i ri (të paktën 8 shenja)</span><input type="password" name="pw" autocomplete="new-password" minlength="8" required></label>
+   <div class="err" id="perr"></div><button class="btn pri" style="width:100%">Ruaj dhe hyr</button></form></div>`;
+  $("#pf").onsubmit=async e=>{ e.preventDefault(); const pw=e.target.pw.value; if(pw.length<8){ $("#perr").textContent="Të paktën 8 shenja."; return; }
+    try{ await api("/auth/v1/user",{method:"PUT",json:{password:pw}}); toast("Fjalëkalimi u ndryshua ✓"); boot(); }catch(err){ $("#perr").textContent=err.message; } };
+}
+
+let LIST=[], SUBS=[], tab="pronat", lf="all", sf="pending", q="";
+async function boot(){
+  if(!CFG) return showSetup();
+  if(!S) return showLogin();
+  try{
+    const ok=await rest("rpc/is_admin",{method:"POST",json:{}});
+    if(ok!==true){ const em=S.email; saveS(null); return showLogin(`Llogaria ${em} nuk ka leje për panelin.`); }
+  }catch(e){ if(S) showLogin("Nuk u lidh me databazën: "+e.message); return; }
+  shell(); await loadAll();
+}
+function shell(){
+  $("#app").innerHTML=`<header class="top"><div class="wrap"><a class="brand" href="/" target="_blank" rel="noopener"><img src="/img/logo.png" alt=""><span>AMB Group<small>Paneli i administrimit</small></span></a><span class="sp"></span>
+   <span class="fine who-me" style="color:var(--on-petrol);opacity:.75">${esc(S.email)}</span><button class="btn sm" id="out">Dil</button></div></header>
+   <main class="wrap"><nav class="tabs" role="tablist"><button class="tab" role="tab" data-tab="pronat">Pronat <span class="pill n" id="nL">·</span></button><button class="tab" role="tab" data-tab="kerkesat">Kërkesat e pronarëve <span class="pill" id="nS" hidden></span></button></nav><div id="view"></div></main>`;
+  $("#out").onclick=async()=>{ try{ await api("/auth/v1/logout",{method:"POST"}); }catch(_){} saveS(null); showLogin(); };
+  document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>{ tab=b.dataset.tab; render(); });
+}
+async function loadAll(){
+  $("#view").innerHTML=`<div class="empty">Duke ngarkuar…</div>`;
+  try{
+    [LIST,SUBS]=await Promise.all([rest("listings?select=*&order=id.desc"),rest("submissions?select=*&order=created_at.desc")]);
+  }catch(e){ $("#view").innerHTML=`<div class="empty">Nuk u ngarkuan të dhënat: ${esc(e.message)}<br><br><button class="btn dark" onclick="loadAll()">Provo sërish</button></div>`; return; }
+  render();
+}
+function counts(){
+  $("#nL").textContent=LIST.filter(l=>!l.hidden&&!l.sold).length;
+  const p=SUBS.filter(s=>s.status==="pending").length; $("#nS").textContent=p; $("#nS").hidden=!p;
+  document.querySelectorAll("[data-tab]").forEach(b=>b.setAttribute("aria-selected",b.dataset.tab===tab));
+}
+function render(){ counts(); tab==="pronat"?renderListings():renderSubs(); }
+
+/* ---------- listings ---------- */
+function renderListings(){
+  const ql=q.toLowerCase();
+  const rows=LIST.filter(l=>lf==="all"||(lf==="active"&&!l.sold&&!l.hidden)||(lf==="sold"&&l.sold)||(lf==="hidden"&&l.hidden))
+    .filter(l=>!ql||[title(l),l.street,CITY[l.city],l.sq,String(l.id)].join(" ").toLowerCase().includes(ql));
+  const seg=[["all","Të gjitha"],["active","Aktive"],["sold","Të shitura"],["hidden","Të fshehura"]];
+  $("#view").innerHTML=`<div class="bar"><button class="btn pri" id="addL">＋ Shto pronë të re</button><input type="search" class="grow" id="q" placeholder="Kërko (zona, rruga, lloji…)" value="${esc(q)}">
+   <div class="seg">${seg.map(([k,v])=>`<button data-lf="${k}" aria-pressed="${lf===k}">${v}</button>`).join("")}</div></div>
+   <div class="list">${rows.length?rows.map(l=>{ const c=src((l.photos||[])[0]);
+    return `<div class="row ${l.hidden?"off":""}">${c?`<img class="th" src="${esc(c)}" alt="" loading="lazy">`:`<div class="th"></div>`}
+     <div style="min-width:0"><h3>${esc(title(l))}</h3><div class="meta">${esc(l.street||"")}${l.street?", ":""}${CITY[l.city]||""} · ${l.m2?fmtA(l.m2,(l.extra&&l.extra.unit)||(l.type==="land"?"ar":"m2"))+" · ":""}${price(l)}</div>
+     <div class="tags"><span class="tag">${DEAL[l.deal]}</span>${l.featured?'<span class="tag feat">★ Në krye</span>':""}${l.sold?'<span class="tag sold">E shitur</span>':""}${l.hidden?'<span class="tag hid">E fshehur</span>':""}<span class="tag">${(l.photos||[]).length} foto</span></div></div>
+     <div class="acts"><button class="btn sm dark" data-a="edit" data-id="${l.id}">Ndrysho</button>
+      <button class="btn sm ghost" data-a="sold" data-id="${l.id}">${l.sold?"Rikthe aktive":"Shëno të shitur"}</button>
+      <button class="btn sm ghost" data-a="hide" data-id="${l.id}">${l.hidden?"Shfaq në faqe":"Fshih nga faqja"}</button>
+      <button class="btn sm ghost" data-a="feat" data-id="${l.id}">${l.featured?"Hiq nga kryet":"★ Vendos në krye"}</button>
+      <a class="btn sm ghost" href="/#prona-${l.id}" target="_blank" rel="noopener">Shiko ↗</a>
+      <button class="btn sm ghost" data-copy="${l.id}">🔗 Kopjo linkun</button>
+      <button class="btn sm ghost" data-a="del" data-id="${l.id}" style="color:var(--bad)">Fshij</button></div></div>`; }).join("")
+    :`<div class="empty">${LIST.length?"Asnjë pronë nuk përputhet me filtrin.":"Ende s'keni asnjë pronë. Shtypni “Shto pronë të re”."}</div>`}</div>`;
+  $("#addL").onclick=()=>editListing(null);
+  $("#q").oninput=e=>{ q=e.target.value; const pos=e.target.selectionStart; renderListings(); const n=$("#q"); n.focus(); n.setSelectionRange(pos,pos); };
+  document.querySelectorAll("[data-lf]").forEach(b=>b.onclick=()=>{ lf=b.dataset.lf; renderListings(); });
+}
+document.addEventListener("click",e=>{ const c=e.target.closest("[data-copy]"); if(!c) return; const u=location.origin+"/p/"+c.dataset.copy;
+  (navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>toast("Linku u kopjua: "+u),()=>prompt("Kopjoni linkun:",u)); });
+document.addEventListener("click",async e=>{
+  const b=e.target.closest("[data-a]"); if(!b) return;
+  const id=+b.dataset.id, l=LIST.find(x=>x.id===id), a=b.dataset.a;
+  if(a==="edit") return editListing(l);
+  if(a==="del"){
+    if(b.dataset.sure!=="1"){ b.dataset.sure="1"; b.textContent="Konfirmo fshirjen"; b.classList.add("bad"); b.style.color=""; setTimeout(()=>{ if(b.isConnected){ b.dataset.sure=""; b.textContent="Fshij"; b.classList.remove("bad"); b.style.color="var(--bad)"; } },4000); return; }
+    b.disabled=true;
+    try{ await rest("listings?id=eq."+id,{method:"DELETE"}); await dropFiles((l.photos||[]).filter(p=>p.startsWith(PUB+"listings/"))); LIST=LIST.filter(x=>x.id!==id); toast("Prona u fshi"); render(); }
+    catch(err){ toast("Fshirja dështoi: "+err.message); b.disabled=false; }
+    return;
+  }
+  const key={sold:"sold",hide:"hidden",feat:"featured"}[a]; if(!key||!l) return;
+  b.disabled=true;
+  try{ const [u]=await rest("listings?id=eq."+id,{method:"PATCH",json:{[key]:!l[key]},headers:{Prefer:"return=representation"}}); Object.assign(l,u); toast("U ruajt ✓"); render(); }
+  catch(err){ toast("Nuk u ruajt: "+err.message); b.disabled=false; }
+});
+
+/* ---------- photos ---------- */
+const uuid=()=>crypto.randomUUID?crypto.randomUUID():([1e7]+-1e3+-4e3+-8e3+-1e11).replace(/[018]/g,c=>(c^crypto.getRandomValues(new Uint8Array(1))[0]&15>>c/4).toString(16));
+async function shrink(file){
+  const bmp=await createImageBitmap(file); const k=Math.min(1,1600/Math.max(bmp.width,bmp.height));
+  const c=document.createElement("canvas"); c.width=Math.round(bmp.width*k); c.height=Math.round(bmp.height*k);
+  c.getContext("2d").drawImage(bmp,0,0,c.width,c.height);
+  return await new Promise((res,rej)=>c.toBlob(b=>b?res(b):rej(new Error("foto")),"image/jpeg",.82));
+}
+async function upload(blob){
+  const path="listings/"+uuid()+".jpg";
+  await api("/storage/v1/object/photos/"+path,{method:"POST",headers:{"Content-Type":"image/jpeg"},body:blob});
+  return PUB+path;
+}
+async function dropFiles(urls){
+  const prefixes=urls.filter(u=>u.startsWith(PUB)).map(u=>u.slice(PUB.length)); if(!prefixes.length) return;
+  try{ await api("/storage/v1/object/photos",{method:"DELETE",json:{prefixes}}); }catch(e){ console.warn("storage",e); }
+}
+
+/* ---------- listing editor ---------- */
+let D=null; // draft
+function editListing(l,fromSub){
+  const isNew=!l;
+  D=isNew?{deal:"sale",type:"apt",city:"pr",area:"",street:"",m2:null,floor:null,beds:2,baths:1,price:null,ppm:null,docs:null,ready:"",furnished:false,lift:false,featured:false,sold:false,hidden:false,rooms:["salon","kitchen","bed2","bath","terrace"],sq:"",en:"",photos:[],title:"",extra:{}}:{...l,rooms:[...(l.rooms||[])],photos:[...(l.photos||[])],extra:{...(l.extra||{})}};
+  if(fromSub) Object.assign(D,fromSub.draft);
+  D._orig=[...D.photos]; D._sub=fromSub?fromSub.id:null; D._up=0; D._auto=!D.title||D.title===autoTitle(D);
+  const X=D.extra, unit=X.unit||(D.type==="land"?"ar":"m2"), aval=D.m2==null?"":String(Math.round(D.m2/UNITM[unit]*10000)/10000);
+  const v=k=>D[k]==null?"":esc(D[k]);
+  const opt=(o,cur)=>Object.entries(o).map(([k,t])=>`<option value="${k}" ${String(cur??"")===k?"selected":""}>${t}</option>`).join("");
+  window.scrollTo(0,0);
+  $("#view").innerHTML=`<form class="sheet" id="ef" novalidate>
+   <div style="display:flex;gap:10px;align-items:center"><button type="button" class="btn sm ghost" id="back">← Kthehu</button><h2 style="flex:1">${isNew?(fromSub?"Publiko pronën e dërguar":"Pronë e re"):"Ndrysho: "+esc(title(l))}</h2></div>
+   ${fromSub?`<p class="fine" style="margin:10px 0 0">Të dhënat u plotësuan nga kërkesa e <b>${esc(fromSub.name)}</b>. Kontrolloni çmimin dhe përshkrimin para publikimit. Në faqe del numri i agjencisë, jo i pronarit.</p>`:""}
+   <div class="sec" style="border:0;padding-top:0"><h3>Fotot</h3><p class="fine" style="margin:-4px 0 10px">E para është kopertina. Përdorni ‹ › për renditje. Fotot zvogëlohen automatikisht.</p>
+    <div class="photos" id="phs"></div><input type="file" id="pick" accept="image/*" multiple hidden></div>
+   <div class="sec"><h3>Bazat</h3><div class="grid">
+    <label class="fld"><span>Shpallja</span><select name="deal">${opt(DEAL,D.deal)}</select></label>
+    <label class="fld"><span>Lloji</span><select name="type">${opt(TYPE,D.type)}</select></label>
+    <label class="fld"><span>Qyteti</span><select name="city">${opt(CITY,D.city)}</select></label>
+    <label class="fld"><span>Lagjja / zona *</span><input type="text" name="area" maxlength="80" value="${v("area")}" placeholder="p.sh. Bresje"></label>
+    <label class="fld" style="grid-column:span 2"><span>Rruga / afër</span><input type="text" name="street" maxlength="140" value="${v("street")}" placeholder="p.sh. Rr. Tahir Zemaj, afër shkollës"></label>
+   </div>
+   <label class="fld" style="margin-top:12px"><span>Titulli në faqe <button type="button" class="linkbtn" id="regen" style="margin-left:6px">↻ Krijo automatikisht</button></span><input type="text" name="title" maxlength="120" value="${v("title")}"><small class="fine" id="tnote"></small></label></div>
+   <div class="sec"><h3>Madhësia dhe çmimi</h3><div class="grid">
+    <label class="fld" data-show="nonland"><span>Sipërfaqja (m²)</span><input type="number" name="m2" step="0.01" min="0" inputmode="decimal" value="${v("m2")}"></label>
+    <label class="fld" data-show="land"><span>Sipërfaqja</span><span style="display:flex;gap:6px"><input type="number" name="aval" step="any" min="0" inputmode="decimal" value="${esc(aval)}"><select name="unit" style="max-width:120px">${opt(UNIT,unit)}</select></span></label>
+    <label class="fld" data-show="land"><span>Lloji i tokës</span><select name="land">${opt(LANDT,X.land||"")}</select></label>
+    <label class="fld" data-show="home"><span>Struktura</span><select name="beds"><option value="">Pa shënuar</option>${opt(LAYOUT,D.beds==null?"":String(Math.min(6,D.beds)))}</select></label>
+    <label class="fld" data-show="build garage"><span>Kati (0 = përdhesë, -1 = bodrum)</span><input type="number" name="floor" min="-3" max="60" value="${v("floor")}"></label>
+    <label class="fld" data-show="build"><span>Banjo</span><input type="number" name="baths" min="0" max="8" value="${v("baths")}"></label>
+    <label class="fld" data-show="build"><span>Gjendja</span><select name="cond">${opt(COND,X.cond||"")}</select></label>
+    <label class="fld"><span>Çmimi total (€)</span><input type="number" name="price" min="0" step="100" inputmode="numeric" value="${v("price")}" placeholder="bosh = sipas marrëveshjes"></label>
+    <label class="fld" data-show="nonland"><span>ose çmimi për m² (€)</span><input type="number" name="ppm" min="0" inputmode="numeric" value="${v("ppm")}"></label>
+    <label class="fld"><span>Dokumentet</span><select name="docs">${opt(DOCS,D.docs||"")}</select></label>
+    <label class="fld" data-show="home"><span>Gati për banim (p.sh. 08/2026)</span><input type="text" name="ready" maxlength="12" value="${v("ready")}"></label>
+   </div>
+   <div class="checks" style="margin-top:12px" data-show="land">${Object.entries(LANDB).map(([k,t])=>`<label><input type="checkbox" name="x_${k}" ${X[k]?"checked":""}> ${t}</label>`).join("")}</div>
+   <div class="checks" style="margin-top:12px"><span data-show="build" style="display:contents"><label><input type="checkbox" name="furnished" ${D.furnished?"checked":""}> E mobiluar</label><label><input type="checkbox" name="lift" ${D.lift?"checked":""}> Ashensor</label><label><input type="checkbox" name="x_ac" ${X.ac?"checked":""}> Kondicioner</label><label><input type="checkbox" name="x_parking" ${X.parking?"checked":""}> Parking</label></span><label><input type="checkbox" name="featured" ${D.featured?"checked":""}> ★ Shfaqe në krye</label><label><input type="checkbox" name="sold" ${D.sold?"checked":""}> E shitur</label><label><input type="checkbox" name="hidden" ${D.hidden?"checked":""}> E fshehur (nuk del në faqe)</label></div></div>
+   <div class="sec" data-show="build"><h3>Ngrohja</h3><div class="checks">${Object.entries(HEAT).map(([k,t])=>`<label><input type="checkbox" name="heat" value="${k}" ${(X.heat||[]).includes(k)?"checked":""}> ${t}</label>`).join("")}</div>
+    <h3 style="margin-top:16px">Orientimi</h3><div class="checks">${Object.entries(ORIENT).map(([k,t])=>`<label><input type="checkbox" name="orient" value="${k}" ${(X.orient||[]).includes(k)?"checked":""}> ${t}</label>`).join("")}</div>
+    <h3 style="margin-top:16px">Garazh</h3><div class="checks" style="align-items:center"><label><input type="checkbox" name="x_garage" ${X.garage?"checked":""}> Ka garazh</label><span style="display:flex;align-items:center;gap:6px"><input type="number" name="garage_m2" min="0" step="0.5" inputmode="decimal" value="${X.garage_m2||""}" placeholder="m²" style="width:110px;min-height:38px"> m²</span></div></div>
+   <div class="sec" data-show="build land"><h3>Çfarë ka prona</h3><div class="checks">${Object.entries(ROOMS).map(([k,t])=>`<label><input type="checkbox" name="room" value="${k}" ${D.rooms.includes(k)?"checked":""}> ${t}</label>`).join("")}</div></div>
+   <div class="sec"><h3>Përshkrimi</h3>
+    <label class="fld"><span>Shqip *</span><textarea name="sq" maxlength="1500">${v("sq")}</textarea></label>
+    <label class="fld"><span>English (opsionale, nëse lihet bosh del teksti shqip)</span><textarea name="en" maxlength="1500">${v("en")}</textarea></label></div>
+   <div class="savebar"><span class="fine" id="est"></span><span class="sp"></span><button type="button" class="btn ghost" id="cancel">Anulo</button><button class="btn pri" id="save">${isNew?"Publiko në faqe":"Ruaj ndryshimet"}</button></div>
+  </form>`;
+  drawPhotos();
+  const ef=$("#ef");
+  const showFor=()=>{ const ty=ef.type.value, tags={land:ty==="land",nonland:ty!=="land",home:HOMES.includes(ty),build:ty!=="land"&&ty!=="garage",garage:ty==="garage"};
+    ef.querySelectorAll("[data-show]").forEach(el=>{ el.hidden=!el.dataset.show.split(" ").some(k=>tags[k]); }); };
+  const refreshTitle=()=>{ const a=autoTitle(collect(ef,true)); if(D._auto) ef.title.value=a; $("#tnote").textContent=D._auto?"Krijohet vetë nga të dhënat. Mund ta ndryshoni.":"E ndryshuar nga ju. Shtypni “Krijo automatikisht” për ta rikthyer."; };
+  ef.addEventListener("input",e=>{ if(e.target.name==="title"){ D._auto=!ef.title.value.trim(); refreshTitle(); } else refreshTitle(); });
+  ef.addEventListener("change",e=>{ if(e.target.name==="type") showFor(); if(e.target.name==="unit"){ /* keep the same land size when switching units */ const old=D._unit||unit; const val=parseFloat(ef.aval.value); if(isFinite(val)) ef.aval.value=String(Math.round(val*UNITM[old]/UNITM[ef.unit.value]*10000)/10000); D._unit=ef.unit.value; } refreshTitle(); });
+  $("#regen").onclick=()=>{ D._auto=true; refreshTitle(); };
+  D._unit=unit; showFor(); refreshTitle();
+  $("#back").onclick=$("#cancel").onclick=()=>{ cleanupUnsaved(); D=null; render(); };
+  $("#pick").onchange=onPick;
+  $("#phs").onclick=e=>{ const b=e.target.closest("[data-p]"); if(b){ const i=+b.dataset.i, a=D.photos;
+      if(b.dataset.p==="rm") a.splice(i,1); else { const j=b.dataset.p==="l"?i-1:i+1; if(j>=0&&j<a.length) [a[i],a[j]]=[a[j],a[i]]; } drawPhotos(); }
+    else if(e.target.closest(".add")) $("#pick").click(); };
+  $("#ef").onsubmit=saveListing;
+}
+const uploadedNow=new Set();
+function cleanupUnsaved(){ if(D){ const left=[...uploadedNow].filter(u=>!(D._orig||[]).includes(u)); if(left.length) dropFiles(left); uploadedNow.clear(); } }
+function drawPhotos(){
+  $("#phs").innerHTML=D.photos.map((p,i)=>`<div class="ph"><img src="${esc(src(p))}" alt="">${i===0?'<span class="cov">KOPERTINA</span>':""}<div class="pa"><button type="button" data-p="l" data-i="${i}" aria-label="Majtas">‹</button><button type="button" data-p="rm" data-i="${i}" aria-label="Hiq">×</button><button type="button" data-p="r" data-i="${i}" aria-label="Djathtas">›</button></div></div>`).join("")
+   +Array.from({length:D._up},()=>`<div class="ph up">Duke ngarkuar…</div>`).join("")
+   +(D.photos.length+D._up<30?`<div class="add" role="button" tabindex="0">＋<br>Shto foto</div>`:"");
+}
+async function onPick(e){
+  const files=[...e.target.files].slice(0,30-D.photos.length); e.target.value="";
+  const draft=D; draft._up+=files.length; drawPhotos();
+  await Promise.all(files.map(async f=>{
+    try{ const u=await upload(await shrink(f)); uploadedNow.add(u); if(D===draft) draft.photos.push(u); }
+    catch(err){ toast("Një foto nuk u ngarkua: "+err.message); }
+    finally{ draft._up--; if(D===draft) drawPhotos(); }
+  }));
+}
+function collect(f,draft){
+  const num=n=>{ const el=f[n]; if(!el) return null; const x=String(el.value).trim().replace(",","."); return x===""||!isFinite(+x)?null:Number(x); }, int=n=>{ const x=num(n); return x==null?null:Math.round(x); };
+  const ty=f.type.value, land=ty==="land", build=!land&&ty!=="garage", home=HOMES.includes(ty), ck=n=>!!(f[n]&&f[n].checked), vals=n=>[...f.querySelectorAll(`[name=${n}]:checked`)].map(x=>x.value);
+  const unit=f.unit.value, aval=num("aval");
+  const extra={};
+  if(land){ extra.unit=unit; if(f.land.value) extra.land=f.land.value; Object.keys(LANDB).forEach(k=>{ if(ck("x_"+k)) extra[k]=true; }); }
+  if(build){ if(f.cond.value) extra.cond=f.cond.value; const h=vals("heat"); if(h.length) extra.heat=h; const o=vals("orient"); if(o.length) extra.orient=o; ["ac","parking","garage"].forEach(k=>{ if(ck("x_"+k)) extra[k]=true; }); const g=num("garage_m2"); if(extra.garage&&g) extra.garage_m2=g; }
+  const m2=land?(aval==null?null:Math.round(aval*UNITM[unit]*100)/100):num("m2");
+  return {deal:f.deal.value,type:ty,city:f.city.value,area:f.area.value.trim(),street:f.street.value.trim(),m2,floor:land?null:int("floor"),beds:home?int("beds"):null,baths:build?int("baths"):null,price:num("price"),ppm:land?null:num("ppm"),docs:f.docs.value||null,ready:home?(f.ready.value.trim()||null):null,
+    furnished:build&&ck("furnished"),lift:build&&ck("lift"),featured:ck("featured"),sold:ck("sold"),hidden:ck("hidden"),rooms:vals("room"),sq:f.sq.value.trim(),en:f.en.value.trim(),photos:draft?[]:D.photos.filter(p=>src(p)),
+    title:draft?"":(f.title.value.trim()||null),extra};
+}
+async function saveListing(e){
+  e.preventDefault(); const f=e.target, b=$("#save");
+  if(D._up>0){ toast("Prisni sa të ngarkohen fotot"); return; }
+  const row=collect(f);
+  if(!row.area){ f.area.focus(); toast("Shkruani lagjen / zonën"); return; }
+  if(!row.sq){ f.sq.focus(); toast("Shkruani përshkrimin shqip"); return; }
+  if(!row.photos.length && !confirm("Prona s'ka asnjë foto. Ta publikoj prapë?")) return;
+  b.disabled=true; b.textContent="Duke ruajtur…";
+  try{
+    let saved;
+    if(D.id){ [saved]=await rest("listings?id=eq."+D.id,{method:"PATCH",json:row,headers:{Prefer:"return=representation"}}); LIST=LIST.map(x=>x.id===saved.id?saved:x); }
+    else { [saved]=await rest("listings",{method:"POST",json:row,headers:{Prefer:"return=representation"}}); LIST.unshift(saved); }
+    const removed=(D._orig||[]).filter(p=>!row.photos.includes(p)&&p.startsWith(PUB+"listings/")); if(removed.length) dropFiles(removed);
+    if(D._sub){ try{ const [s]=await rest("submissions?id=eq."+D._sub,{method:"PATCH",json:{status:"approved",listing_id:saved.id},headers:{Prefer:"return=representation"}}); SUBS=SUBS.map(x=>x.id===s.id?s:x); }catch(_){ } }
+    uploadedNow.clear(); const wasSub=D._sub; D=null; tab="pronat"; render();
+    toast(wasSub?"U aprovua dhe u publikua ✓":"U ruajt dhe u publikua ✓");
+  }catch(err){ toast("Nuk u ruajt: "+err.message); b.disabled=false; b.textContent="Provo sërish"; }
+}
+
+/* ---------- submissions ---------- */
+const pick=(s,map)=>{ s=String(s||"").toLowerCase(); for(const [k,re] of map) if(re.test(s)) return k; return null; };
+function subDraft(s){
+  const n=x=>{ const v=parseFloat(String(x||"").replace(",",".")); return isFinite(v)?v:null; };
+  const beds=n(s.beds);
+  return {deal:pick(s.deal,[["rent",/qira|rent/],["sale",/./]])||"sale",
+    type:pick(s.type,[["garage",/garazh|garage/],["duplex",/dupl/],["house",/shtëpi|shtepi|house/],["shop",/lokal|shop/],["land",/tok|parcel|land/],["apt",/./]])||"apt",
+    city:pick(s.city,[["pr",/prisht/],["fk",/fush/],["other",/./]])||"pr",
+    area:String(s.address||"").split(",")[0].slice(0,80), street:String(s.address||"").slice(0,140),
+    m2:n(s.m2), floor:n(s.floor)==null?null:Math.round(n(s.floor)), beds:beds==null?null:Math.round(beds), baths:n(s.baths)==null?null:Math.round(n(s.baths)), price:n(s.price), ppm:null,
+    docs:pick(s.docs,[["flete",/flet/],["noter",/noter/]]), furnished:!!s.furnished, lift:!!s.lift,
+    rooms:["salon","kitchen",...(beds>=1&&beds<=4?["bed"+Math.round(beds)]:[]),"bath",...(s.parking?["parking"]:[])],
+    sq:String(s.description||"").slice(0,1500), en:"", photos:(s.photos||[]).filter(p=>String(p).startsWith(PUB)), featured:false, sold:false, hidden:false};
+}
+function renderSubs(){
+  const seg=[["pending","Në pritje"],["approved","Të aprovuara"],["rejected","Të refuzuara"],["all","Të gjitha"]];
+  const rows=SUBS.filter(s=>sf==="all"||s.status===sf);
+  const st={pending:'<span class="tag pend">Në pritje</span>',approved:'<span class="tag okk">Aprovuar</span>',rejected:'<span class="tag sold">Refuzuar</span>'};
+  const tel=p=>String(p||"").replace(/[^\d+]/g,""), wa=p=>{ let d=String(p||"").replace(/\D/g,""); if(d.startsWith("00")) d=d.slice(2); else if(d.startsWith("0")) d="383"+d.slice(1); return d; };
+  $("#view").innerHTML=`<div class="bar"><div class="seg">${seg.map(([k,v])=>`<button data-sf="${k}" aria-pressed="${sf===k}">${v} <span class="fine">${k==="all"?SUBS.length:SUBS.filter(s=>s.status===k).length}</span></button>`).join("")}</div><span class="grow"></span><button class="btn sm ghost" id="reload">↻ Rifresko</button></div>
+  <p class="fine" style="margin:0 0 10px">Këtu vijnë pronat që pronarët i dërgojnë me butonin “Ke pronë për shitje?”. Kontakti i pronarit shihet vetëm këtu, kurrë në faqe.</p>
+  <div class="list">${rows.length?rows.map(s=>`<article class="sub">
+    <div class="hd"><h3>${esc(s.type||"Pronë")} · ${esc(s.deal||"")} · ${esc(s.city||"")}</h3>${st[s.status]||""}<span class="fine">${new Date(s.created_at).toLocaleString("sq-AL",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})}</span></div>
+    <div class="who"><b>${esc(s.name)}</b><a class="btn sm dark" href="tel:${esc(tel(s.phone))}">📞 ${esc(s.phone)}</a><a class="btn sm wa" href="https://wa.me/${esc(wa(s.phone))}" target="_blank" rel="noopener">WhatsApp</a>${s.email?`<a class="btn sm ghost" href="mailto:${esc(s.email)}">${esc(s.email)}</a>`:""}</div>
+    <div class="facts">${[["Adresa",s.address],["Sipërfaqja",s.m2&&s.m2+" m²"],["Kati",s.floor],["Dhoma",s.beds],["Banjo",s.baths],["Çmimi",s.price&&fmt(s.price)+" €"],["Dokumentet",s.docs],["",[s.furnished&&"E mobiluar",s.lift&&"Ashensor",s.parking&&"Parking"].filter(Boolean).join(" · ")]].filter(x=>x[1]).map(([k,v])=>`<span>${k?k+": ":""}<strong>${esc(v)}</strong></span>`).join("")}</div>
+    ${s.description?`<p class="desc">${esc(s.description)}</p>`:""}
+    ${(s.photos||[]).length?`<div class="strip">${s.photos.filter(p=>String(p).startsWith(PUB)).map(p=>`<a href="${esc(p)}" target="_blank" rel="noopener"><img src="${esc(p)}" alt="" loading="lazy"></a>`).join("")}</div>`:""}
+    <div class="acts">${s.status==="approved"&&s.listing_id?`<a class="btn sm ghost" href="/#prona-${+s.listing_id}" target="_blank" rel="noopener">Shiko në faqe ↗</a>`:""}
+     ${s.status!=="approved"?`<button class="btn sm ok" data-s="approve" data-id="${s.id}">✓ Aprovo dhe publiko</button>`:""}
+     ${s.status==="pending"?`<button class="btn sm ghost" data-s="reject" data-id="${s.id}">Refuzo</button>`:""}
+     ${s.status!=="pending"?`<button class="btn sm ghost" data-s="pending" data-id="${s.id}">Kthe në pritje</button>`:""}
+     <button class="btn sm ghost" data-s="del" data-id="${s.id}" style="color:var(--bad)">Fshij</button></div></article>`).join("")
+   :`<div class="empty">${sf==="pending"?"Asnjë kërkesë e re. Kur dikush dërgon pronë, del këtu.":"Asgjë këtu."}</div>`}</div>`;
+  document.querySelectorAll("[data-sf]").forEach(b=>b.onclick=()=>{ sf=b.dataset.sf; renderSubs(); });
+  $("#reload").onclick=loadAll;
+}
+document.addEventListener("click",async e=>{
+  const b=e.target.closest("[data-s]"); if(!b) return;
+  const s=SUBS.find(x=>x.id===b.dataset.id); if(!s) return; const a=b.dataset.s;
+  if(a==="approve") return editListing(null,{id:s.id,name:s.name,draft:subDraft(s)});
+  if(a==="del"){
+    if(b.dataset.sure!=="1"){ b.dataset.sure="1"; b.textContent="Konfirmo fshirjen"; b.classList.add("bad"); b.style.color=""; return; }
+    b.disabled=true;
+    try{ await rest("submissions?id=eq."+s.id,{method:"DELETE"}); const used=new Set(LIST.flatMap(l=>l.photos||[])); await dropFiles((s.photos||[]).filter(p=>!used.has(p))); SUBS=SUBS.filter(x=>x!==s); toast("Kërkesa u fshi"); render(); }
+    catch(err){ toast("Fshirja dështoi: "+err.message); b.disabled=false; }
+    return;
+  }
+  const status={reject:"rejected",pending:"pending"}[a]; if(!status) return;
+  b.disabled=true;
+  try{ const [u]=await rest("submissions?id=eq."+s.id,{method:"PATCH",json:{status},headers:{Prefer:"return=representation"}}); Object.assign(s,u); render(); toast(status==="rejected"?"U refuzua":"U kthye në pritje"); }
+  catch(err){ toast("Nuk u ruajt: "+err.message); b.disabled=false; }
+});
+
+/* ---------- start: handle password-reset / invite links ---------- */
+(async()=>{
+  if(!CFG) return showSetup();
+  const h=new URLSearchParams(location.hash.slice(1));
+  if(h.get("access_token")&&/recovery|invite|signup|magiclink/.test(h.get("type")||"")){
+    saveS({access:h.get("access_token"),refresh:h.get("refresh_token"),exp:Date.now()+((+h.get("expires_in")||3600)-60)*1000,email:""});
+    history.replaceState(null,"",location.pathname);
+    try{ const u=await api("/auth/v1/user"); S.email=u.email||""; saveS(S); }catch(_){ return; }
+    return showNewPassword();
+  }
+  if(h.get("error_description")){ history.replaceState(null,"",location.pathname); return showLogin(h.get("error_description").replace(/\+/g," ")); }
+  boot();
+})();
+</script>
+</body>
+</html>
