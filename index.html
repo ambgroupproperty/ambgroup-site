@@ -1086,7 +1086,7 @@ function openDetail(id, push=true){
    </div>`;
   const dlg=$("#detail"); if(!dlg.open) dlg.showModal();
   pushRecent(l.id);
-  if(push){ try{ history.replaceState(null,"","#prona-"+l.id); }catch(e){} }
+  if(location.pathname!=="/p/"+l.id){ try{ history.replaceState(null,"","/p/"+l.id); }catch(e){} } // shareable address with this listing's own preview
   wireDetail(l,u,p);
 }
 function wireDetail(l,u,p){
@@ -1125,7 +1125,7 @@ $("#lb").addEventListener("close",()=>{ const d=$("#galTrack"), tr=$("#lbTrack")
 /* Lock the page behind any open window so scrolling moves the window, not the background */
 new MutationObserver(()=>document.documentElement.classList.toggle("lock",!!document.querySelector("dialog[open]"))).observe(document.body,{subtree:true,attributes:true,attributeFilter:["open"]});
 function closeDetail(){ const d=$("#detail"); if(d.open) d.close(); }
-$("#detail").addEventListener("close",()=>{ curId=null; renderRecent(); try{ history.replaceState(null,"","#prona"); }catch(e){} });
+$("#detail").addEventListener("close",()=>{ curId=null; renderRecent(); try{ history.replaceState(null,"","/#prona"); }catch(e){} });
 $("#detail").addEventListener("click",e=>{ if(e.target===$("#detail")) closeDetail(); });
 document.addEventListener("keydown",e=>{ if(!$("#detail").open) return; if(e.key==="ArrowRight") document.querySelector('[data-g="1"]')?.click(); if(e.key==="ArrowLeft") document.querySelector('[data-g="-1"]')?.click(); });
 
