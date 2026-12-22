@@ -22,7 +22,7 @@ export default async (request, context) => {
   if (!/<base /.test(html)) html = html.replace("<head>", '<head>\n<base href="/">');
   if (l) {
     const price = l.price != null ? +l.price : l.ppm && l.m2 ? Math.round(l.ppm * l.m2) : null;
-    const title = l.title || `${TYPE[l.type] || "Pronë"}${l.beds && ["apt", "duplex", "house"].includes(l.type) ? " " + l.beds + "+1" : ""} · ${l.area || CITY[l.city] || ""}`;
+    const title = l.title || `${l.type === "house" && l.extra && l.extra.villa ? "Vilë" : TYPE[l.type] || "Pronë"}${l.beds && ["apt", "duplex", "house"].includes(l.type) ? " " + l.beds + "+1" : ""} · ${l.area || CITY[l.city] || ""}`;
     const u = (l.extra && l.extra.unit) || (l.type === "land" ? "ar" : "m2");
     const size = !l.m2 ? "" : u === "ha" ? nf(Math.round(l.m2 / 100) / 100) + " ha" : u === "ar" ? nf(Math.round(l.m2) / 100) + " ari" : nf(l.m2) + " m²";
     const bits = [size, CITY[l.city] || "", price ? nf(price) + " €" + (l.deal === "rent" ? "/muaj" : "") : "Çmimi sipas marrëveshjes"].filter(Boolean).join(" · ");

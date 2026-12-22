@@ -159,7 +159,7 @@ const fmtA=(m2,u)=>m2==null?"":u==="ha"?fmt(Math.round(m2/100)/100)+" ha":u==="a
 function autoTitle(d){ const x=d.extra||{}, a=d.area||CITY[d.city]||"";
   if(d.type==="land") return `${x.land?LANDT[x.land]+" ":""}tokë${d.m2?" "+fmtA(d.m2,x.unit||"ar"):""} · ${a}`.replace(/^./,c=>c.toUpperCase());
   if(d.type==="garage"||d.type==="shop") return `${TYPE[d.type]}${d.m2?" "+fmt(d.m2)+" m²":""} · ${a}`;
-  return `${TYPE[d.type]||"Pronë"}${d.beds!=null&&d.beds!==""?" "+d.beds+"+1":""}${d.m2?" · "+fmt(d.m2)+" m²":""} · ${a}`; }
+  return `${d.type==="house"&&x.villa?"Vilë":TYPE[d.type]||"Pronë"}${d.beds!=null&&d.beds!==""?" "+d.beds+"+1":""}${d.m2?" · "+fmt(d.m2)+" m²":""} · ${a}`; }
 const DEAL={sale:"Shitje",rent:"Qira"};
 const DOCS={"":"Pa shënuar",flete:"Fletë poseduese",noter:"Kontratë te noteri",rregullt:"Dokumentacion i rregullt"};
 const ROOMS={"salon":"Sallon","kitchen":"Kuzhinë","bed1":"1 dhomë gjumi","bed2":"2 dhoma gjumi","bed3":"3 dhoma gjumi","bed4":"4 dhoma gjumi","bath":"Banjo","bath2":"2 banjo","wc":"Tualet i veçantë","storage":"Depo / shpajz","terrace":"Terasë","terrace34":"Terasë 34 m²","balc":"Ballkon","balc2":"2 ballkone","balcbig":"Ballkon i madh","glassbalc":"Ballkon me xhama","hall":"Korridor me 2 paradhoma","dressing":"Garderobë","laundry":"Hapësirë lavanderie","road130":"130 m qasje në rrugë","road":"Qasje në rrugë","water":"Ujë afër","power":"Rrymë afër","nature":"Ambient i qetë","light":"Dritë natyrale","parking":"Parking afër","twoEntr":"Dy hyrje","glass":"Fasadë me xhama","heating":"Ngrohje qendrore"};
@@ -356,6 +356,7 @@ function editListing(l,fromSub){
    <div class="sec" data-show="build"><h3>Ngrohja</h3><div class="checks">${Object.entries(HEAT).map(([k,t])=>`<label><input type="checkbox" name="heat" value="${k}" ${(X.heat||[]).includes(k)?"checked":""}> ${t}</label>`).join("")}</div>
     <h3 style="margin-top:16px">Orientimi</h3><div class="checks">${Object.entries(ORIENT).map(([k,t])=>`<label><input type="checkbox" name="orient" value="${k}" ${(X.orient||[]).includes(k)?"checked":""}> ${t}</label>`).join("")}</div>
     <h3 style="margin-top:16px">Garazh</h3><div class="checks" style="align-items:center"><label><input type="checkbox" name="x_garage" ${X.garage?"checked":""}> Ka garazh</label><span style="display:flex;align-items:center;gap:6px"><input type="number" name="garage_m2" min="0" step="0.5" inputmode="decimal" value="${X.garage_m2||""}" placeholder="m²" style="width:110px;min-height:38px"> m²</span></div></div>
+   <div class="sec" data-show="house"><h3>Vilë / shtëpi</h3><div class="checks" style="align-items:center"><label><input type="checkbox" name="x_villa" ${X.villa?"checked":""}> ★ Është vilë (titulli del “Vilë”)</label><label><input type="checkbox" name="x_pool" ${X.pool?"checked":""}> Pishinë</label><span style="display:flex;align-items:center;gap:6px">Oborri <input type="number" name="yard_m2" min="0" step="1" inputmode="decimal" value="${X.yard_m2||""}" placeholder="m²" style="width:110px;min-height:38px"> m²</span><span style="display:flex;align-items:center;gap:6px">Kate <input type="number" name="levels" min="1" max="10" value="${X.levels||""}" style="width:80px;min-height:38px"></span></div></div>
    <div class="sec" data-show="build land"><h3>Çfarë ka prona</h3><div class="checks">${Object.entries(ROOMS).map(([k,t])=>`<label><input type="checkbox" name="room" value="${k}" ${D.rooms.includes(k)?"checked":""}> ${t}</label>`).join("")}</div></div>
    <div class="sec"><h3>Përshkrimi</h3>
     <label class="fld"><span>Shqip *</span><textarea name="sq" maxlength="1500">${v("sq")}</textarea></label>
@@ -364,7 +365,7 @@ function editListing(l,fromSub){
   </form>`;
   drawPhotos();
   const ef=$("#ef");
-  const showFor=()=>{ const ty=ef.type.value, tags={land:ty==="land",nonland:ty!=="land",home:HOMES.includes(ty),build:ty!=="land"&&ty!=="garage",garage:ty==="garage"};
+  const showFor=()=>{ const ty=ef.type.value, tags={land:ty==="land",nonland:ty!=="land",home:HOMES.includes(ty),house:ty==="house",build:ty!=="land"&&ty!=="garage",garage:ty==="garage"};
     ef.querySelectorAll("[data-show]").forEach(el=>{ el.hidden=!el.dataset.show.split(" ").some(k=>tags[k]); }); };
   const refreshTitle=()=>{ const a=autoTitle(collect(ef,true)); if(D._auto) ef.title.value=a; $("#tnote").textContent=D._auto?"Krijohet vetë nga të dhënat. Mund ta ndryshoni.":"E ndryshuar nga ju. Shtypni “Krijo automatikisht” për ta rikthyer."; };
   ef.addEventListener("input",e=>{ if(e.target.name==="title"){ D._auto=!ef.title.value.trim(); refreshTitle(); } else refreshTitle(); });
@@ -401,6 +402,7 @@ function collect(f,draft){
   const extra={};
   if(land){ extra.unit=unit; if(f.land.value) extra.land=f.land.value; Object.keys(LANDB).forEach(k=>{ if(ck("x_"+k)) extra[k]=true; }); }
   if(build){ if(f.cond.value) extra.cond=f.cond.value; const h=vals("heat"); if(h.length) extra.heat=h; const o=vals("orient"); if(o.length) extra.orient=o; ["ac","parking","garage"].forEach(k=>{ if(ck("x_"+k)) extra[k]=true; }); const g=num("garage_m2"); if(extra.garage&&g) extra.garage_m2=g; }
+  if(ty==="house"){ ["villa","pool"].forEach(k=>{ if(ck("x_"+k)) extra[k]=true; }); const y=num("yard_m2"); if(y) extra.yard_m2=y; const lv=int("levels"); if(lv) extra.levels=lv; }
   const m2=land?(aval==null?null:Math.round(aval*UNITM[unit]*100)/100):num("m2");
   return {deal:f.deal.value,type:ty,city:f.city.value,area:f.area.value.trim(),street:f.street.value.trim(),m2,floor:land?null:int("floor"),beds:home?int("beds"):null,baths:build?int("baths"):null,price:num("price"),ppm:land?null:num("ppm"),docs:f.docs.value||null,ready:home?(f.ready.value.trim()||null):null,
     furnished:build&&ck("furnished"),lift:build&&ck("lift"),featured:ck("featured"),sold:ck("sold"),hidden:ck("hidden"),rooms:vals("room"),sq:f.sq.value.trim(),en:f.en.value.trim(),photos:draft?[]:D.photos.filter(p=>src(p)),
@@ -427,17 +429,40 @@ async function saveListing(e){
 
 /* ---------- submissions ---------- */
 const pick=(s,map)=>{ s=String(s||"").toLowerCase(); for(const [k,re] of map) if(re.test(s)) return k; return null; };
+/* Reads back the "Detaje: a · b · c" line that the public sell form puts at the top of the description */
+function subExtra(s,type){
+  const X={}, inv=o=>Object.fromEntries(Object.entries(o).map(([k,v])=>[v.toLowerCase(),k]));
+  const desc=String(s.description||""), m=desc.match(/^Detaje: (.*)$/m);
+  const u=String(s.m2||"").toLowerCase(); if(type==="land") X.unit=/ha|hekt/.test(u)?"ha":/m²|m2/.test(u)?"m2":"ar";
+  if(s.parking) X.parking=true;
+  if(!m) return {X,rest:desc};
+  const LT=inv(LANDT), CO=inv(COND), HE=inv(HEAT), OR=inv(ORIENT), LB=inv(LANDB);
+  m[1].split(" · ").forEach(t=>{ t=t.trim(); const [k,v]=t.includes(": ")?t.split(": "):[t,""], kl=k.toLowerCase();
+    if(kl==="lloji i tokës"&&LT[v.toLowerCase()]) X.land=LT[v.toLowerCase()];
+    else if(kl==="gjendja"&&CO[v.toLowerCase()]) X.cond=CO[v.toLowerCase()];
+    else if(kl==="ngrohja") X.heat=v.split(" + ").map(x=>HE[x.toLowerCase()]).filter(Boolean);
+    else if(kl==="orientimi") X.orient=v.split(" + ").map(x=>OR[x.toLowerCase()]).filter(Boolean);
+    else if(kl==="kondicioner") X.ac=true;
+    else if(kl==="vilë") X.villa=true;
+    else if(kl==="pishinë") X.pool=true;
+    else if(/^oborr/.test(kl)){ const y=parseFloat(kl.replace(/[^\d.,]/g,"").replace(",",".")); if(isFinite(y)&&y>0) X.yard_m2=y; }
+    else if(/^\d+ kate?$/.test(kl)) X.levels=parseInt(kl,10);
+    else if(/^garazh/.test(kl)){ X.garage=true; const g=parseFloat(kl.replace(/[^\d.,]/g,"").replace(",",".")); if(isFinite(g)&&g>0) X.garage_m2=g; }
+    else if(LB[kl]) X[LB[kl]]=true; });
+  return {X,rest:desc.replace(m[0],"").trim()};
+}
 function subDraft(s){
   const n=x=>{ const v=parseFloat(String(x||"").replace(",",".")); return isFinite(v)?v:null; };
   const beds=n(s.beds);
-  return {deal:pick(s.deal,[["rent",/qira|rent/],["sale",/./]])||"sale",
-    type:pick(s.type,[["garage",/garazh|garage/],["duplex",/dupl/],["house",/shtëpi|shtepi|house/],["shop",/lokal|shop/],["land",/tok|parcel|land/],["apt",/./]])||"apt",
+  const type=pick(s.type,[["garage",/garazh|garage/],["duplex",/dupl/],["house",/shtëpi|shtepi|house/],["shop",/lokal|shop/],["land",/tok|parcel|land/],["apt",/./]])||"apt";
+  const E=subExtra(s,type);
+  return {deal:pick(s.deal,[["rent",/qira|rent/],["sale",/./]])||"sale", type,
     city:pick(s.city,[["pr",/prisht/],["fk",/fush/],["other",/./]])||"pr",
     area:String(s.address||"").split(",")[0].slice(0,80), street:String(s.address||"").slice(0,140),
-    m2:n(s.m2), floor:n(s.floor)==null?null:Math.round(n(s.floor)), beds:beds==null?null:Math.round(beds), baths:n(s.baths)==null?null:Math.round(n(s.baths)), price:n(s.price), ppm:null,
+    m2:n(s.m2)==null?null:Math.round(n(s.m2)*(type==="land"?UNITM[E.X.unit]:1)*100)/100, floor:n(s.floor)==null?null:Math.round(n(s.floor)), beds:beds==null?null:Math.round(beds), baths:n(s.baths)==null?null:Math.round(n(s.baths)), price:n(s.price), ppm:null,
     docs:pick(s.docs,[["flete",/flet/],["noter",/noter/]]), furnished:!!s.furnished, lift:!!s.lift,
     rooms:["salon","kitchen",...(beds>=1&&beds<=4?["bed"+Math.round(beds)]:[]),"bath",...(s.parking?["parking"]:[])],
-    sq:String(s.description||"").slice(0,1500), en:"", photos:(s.photos||[]).filter(p=>String(p).startsWith(PUB)), featured:false, sold:false, hidden:false};
+    sq:E.rest.slice(0,1500), en:"", extra:E.X, title:"", photos:(s.photos||[]).filter(p=>String(p).startsWith(PUB)), featured:false, sold:false, hidden:false};
 }
 function renderSubs(){
   const seg=[["pending","Në pritje"],["approved","Të aprovuara"],["rejected","Të refuzuara"],["all","Të gjitha"]];
@@ -449,7 +474,7 @@ function renderSubs(){
   <div class="list">${rows.length?rows.map(s=>`<article class="sub">
     <div class="hd"><h3>${esc(s.type||"Pronë")} · ${esc(s.deal||"")} · ${esc(s.city||"")}</h3>${st[s.status]||""}<span class="fine">${new Date(s.created_at).toLocaleString("sq-AL",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})}</span></div>
     <div class="who"><b>${esc(s.name)}</b><a class="btn sm dark" href="tel:${esc(tel(s.phone))}">📞 ${esc(s.phone)}</a><a class="btn sm wa" href="https://wa.me/${esc(wa(s.phone))}" target="_blank" rel="noopener">WhatsApp</a>${s.email?`<a class="btn sm ghost" href="mailto:${esc(s.email)}">${esc(s.email)}</a>`:""}</div>
-    <div class="facts">${[["Adresa",s.address],["Sipërfaqja",s.m2&&s.m2+" m²"],["Kati",s.floor],["Dhoma",s.beds],["Banjo",s.baths],["Çmimi",s.price&&fmt(s.price)+" €"],["Dokumentet",s.docs],["",[s.furnished&&"E mobiluar",s.lift&&"Ashensor",s.parking&&"Parking"].filter(Boolean).join(" · ")]].filter(x=>x[1]).map(([k,v])=>`<span>${k?k+": ":""}<strong>${esc(v)}</strong></span>`).join("")}</div>
+    <div class="facts">${[["Adresa",s.address],["Sipërfaqja",s.m2&&(/[a-zë²]/i.test(s.m2)?s.m2:s.m2+" m²")],["Kati",s.floor],["Struktura",s.beds],["Banjo",s.baths],["Çmimi",s.price&&fmt(s.price)+" €"],["Dokumentet",s.docs],["",[s.furnished&&"E mobiluar",s.lift&&"Ashensor",s.parking&&"Parking"].filter(Boolean).join(" · ")]].filter(x=>x[1]).map(([k,v])=>`<span>${k?k+": ":""}<strong>${esc(v)}</strong></span>`).join("")}</div>
     ${s.description?`<p class="desc">${esc(s.description)}</p>`:""}
     ${(s.photos||[]).length?`<div class="strip">${s.photos.filter(p=>String(p).startsWith(PUB)).map(p=>`<a href="${esc(p)}" target="_blank" rel="noopener"><img src="${esc(p)}" alt="" loading="lazy"></a>`).join("")}</div>`:""}
     <div class="acts">${s.status==="approved"&&s.listing_id?`<a class="btn sm ghost" href="/#prona-${+s.listing_id}" target="_blank" rel="noopener">Shiko në faqe ↗</a>`:""}

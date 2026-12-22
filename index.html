@@ -538,8 +538,9 @@ dialog#sellDlg{max-width:min(760px,100vw - 24px)}
 #sellForm .checks label,#sellForm .consent{display:flex;align-items:center;gap:.45rem;color:var(--ink)}
 #sellForm .checks label{background:var(--paper);border-radius:8px;padding:.4rem .7rem}
 #sellForm .consent{font-size:.88rem;font-weight:500}
-#sellForm .ph-add{display:grid}
+#sellForm .ph-add{display:grid;aspect-ratio:auto;min-height:110px}
 .sell-actions{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+#sellForm .sfu{display:flex;gap:.4rem}#sellForm .sfu select{max-width:7.5rem}#sellForm .sfg{display:grid;gap:.35rem;font-size:.82rem;font-weight:600;color:var(--muted)}#sellForm [data-sf][hidden],#sellForm .gm2[hidden]{display:none!important}#sellForm .gm2{padding:0!important;background:none!important}#sellForm .gm2 .inp{width:6.5rem;padding:.35rem .5rem}
 #sellForm .inp.bad{border-color:var(--sold)}
 .sell-done{text-align:center;display:grid;gap:.6rem;justify-items:center;padding:1.5rem 0}
 .okmark{width:64px;height:64px;border-radius:50%;background:var(--ok);color:#fff;display:grid;place-items:center;font-size:2rem;font-weight:800}
@@ -780,17 +781,26 @@ body{margin:0}
    <fieldset><legend data-x="sell.l2">Prona</legend>
     <div class="sg">
      <label><span data-x="sf.deal">Shpallja</span><select class="inp" id="sf-deal" name="shpallja"><option>Shitje</option><option>Qira</option></select></label>
-     <label><span data-x="sf.type">Lloji</span><select class="inp" id="sf-type" name="lloji"><option>Banesë</option><option>Shtëpi</option><option>Dupleks</option><option>Lokal</option><option>Tokë / Parcelë</option></select></label>
+     <label><span data-x="sf.type">Lloji</span><select class="inp" id="sf-type" name="lloji"><option>Banesë</option><option>Shtëpi</option><option>Dupleks</option><option>Lokal</option><option>Tokë / Parcelë</option><option>Garazh</option></select></label>
      <label><span data-x="sf.city">Qyteti</span><select class="inp" id="sf-city" name="qyteti"><option>Prishtinë</option><option>Fushë Kosovë</option><option>Rrethinë</option></select></label>
      <label class="wide"><span data-x="sf.addr">Lagjja / adresa *</span><input class="inp" id="sf-addr" name="adresa" required placeholder="p.sh. Bresje, Rr. Tahir Zemaj"></label>
-     <label><span data-x="sf.m2">Sipërfaqja (m²)</span><input class="inp" id="sf-m2" name="siperfaqja" type="number" min="0" step="0.01" inputmode="decimal"></label>
-     <label><span data-x="sf.floor">Kati</span><input class="inp" id="sf-floor" name="kati" type="number" min="-2" max="60"></label>
-     <label><span data-x="sf.beds">Dhoma gjumi</span><input class="inp" id="sf-beds" name="dhoma" type="number" min="0" max="12"></label>
-     <label><span data-x="sf.baths">Banjo</span><input class="inp" id="sf-baths" name="banjo" type="number" min="0" max="8"></label>
+     <label data-sf="nonland"><span data-x="sf.m2">Sipërfaqja (m²)</span><input class="inp" id="sf-m2" name="siperfaqja" type="number" min="0" step="0.01" inputmode="decimal"></label>
+     <label data-sf="land"><span data-x="sf.size">Sipërfaqja</span><span class="sfu"><input class="inp" id="sf-aval" type="number" min="0" step="any" inputmode="decimal"><select class="inp" id="sf-unit"><option value="ar">ari</option><option value="ha">hektarë</option><option value="m2">m²</option></select></span></label>
+     <label data-sf="land"><span data-x="sf.land">Lloji i tokës</span><select class="inp" id="sf-land"><option value="">–</option><option value="ndertimore">Ndërtimore</option><option value="bujqesore">Bujqësore</option><option value="pyll">Pyll</option><option value="livadh">Livadh</option><option value="industriale">Industriale</option><option value="perzier">E përzier</option></select></label>
+     <label data-sf="home"><span data-x="sf.beds">Struktura</span><select class="inp" id="sf-beds" name="dhoma"><option value="">–</option><option value="0+1">Garsonierë (0+1)</option><option>1+1</option><option selected>2+1</option><option>3+1</option><option>4+1</option><option>5+1</option><option value="6+1">6+1 e më shumë</option></select></label>
+     <label data-sf="build garage"><span data-x="sf.floor">Kati</span><input class="inp" id="sf-floor" name="kati" type="number" min="-3" max="60"></label>
+     <label data-sf="build"><span data-x="sf.baths">Banjo</span><input class="inp" id="sf-baths" name="banjo" type="number" min="0" max="8"></label>
+     <label data-sf="house"><span data-x="sf.yard">Oborri (m²)</span><input class="inp" id="sf-yard" type="number" min="0" step="1" inputmode="decimal"></label>
+     <label data-sf="house"><span data-x="sf.levels">Numri i kateve</span><input class="inp" id="sf-levels" type="number" min="1" max="10"></label>
+     <label data-sf="build"><span data-x="sf.cond">Gjendja</span><select class="inp" id="sf-cond"><option value="">–</option><option value="new">E re</option><option value="asnew">Si e re</option><option value="good">Gjendje e mirë</option><option value="reno">Për renovim</option></select></label>
      <label><span data-x="sf.price">Çmimi i kërkuar (€)</span><input class="inp" id="sf-price" name="cmimi" type="number" min="0" step="100" inputmode="numeric"></label>
      <label><span data-x="sf.docs">Dokumentet</span><select class="inp" id="sf-docs" name="dokumentet"><option>Fletë poseduese</option><option>Kontratë te noteri</option><option>Në procedurë</option><option>Tjetër</option></select></label>
     </div>
-    <div class="checks"><label><input type="checkbox" id="sf-furn" name="e_mobiluar" value="Po"> <span data-x="sf.furn">E mobiluar</span></label><label><input type="checkbox" id="sf-lift" name="ashensor" value="Po"> <span data-x="sf.lift">Ashensor</span></label><label><input type="checkbox" id="sf-park" name="parking" value="Po"> Parking</label></div>
+    <div class="checks" data-sf="build"><label><input type="checkbox" id="sf-furn" name="e_mobiluar" value="Po"> <span data-x="sf.furn">E mobiluar</span></label><label><input type="checkbox" id="sf-lift" name="ashensor" value="Po"> <span data-x="sf.lift">Ashensor</span></label><label><input type="checkbox" id="sf-park" name="parking" value="Po"> Parking</label><label><input type="checkbox" id="sf-ac"> <span data-x="sf.ac">Kondicioner</span></label><label data-sf="home"><input type="checkbox" id="sf-gar"> <span data-x="sf.gar">Garazh</span></label><label data-sf="house"><input type="checkbox" id="sf-villa"> <span data-x="sf.villa">Është vilë</span></label><label data-sf="house"><input type="checkbox" id="sf-pool"> <span data-x="sf.pool">Pishinë</span></label><label data-sf="home" class="gm2" hidden><input class="inp" id="sf-gm2" type="number" min="0" step="0.5" inputmode="decimal" placeholder="m²" aria-label="Garazhi m²"></label></div>
+    <div class="sfg" data-sf="build"><span data-x="sf.heat">Ngrohja</span><div class="checks" id="sf-heat"><label><input type="checkbox" value="floor"> <span data-x="sf.h.floor">Nën dysheme</span></label><label><input type="checkbox" value="rad"> <span data-x="sf.h.rad">Radiatorë</span></label><label><input type="checkbox" value="central"> <span data-x="sf.h.central">Ngrohje qendrore</span></label><label><input type="checkbox" value="boiler"> <span data-x="sf.h.boiler">Kaldajë / termokos</span></label><label><input type="checkbox" value="stove"> <span data-x="sf.h.stove">Sobë / pellet</span></label></div></div>
+    <div class="sfg" data-sf="build"><span data-x="sf.orient">Orientimi</span><div class="checks" id="sf-orient"><label><input type="checkbox" value="N"> <span data-x="sf.o.N">Veri</span></label><label><input type="checkbox" value="S"> <span data-x="sf.o.S">Jug</span></label><label><input type="checkbox" value="E"> <span data-x="sf.o.E">Lindje</span></label><label><input type="checkbox" value="W"> <span data-x="sf.o.W">Perëndim</span></label></div></div>
+    <div class="checks" data-sf="land" id="sf-landb"><label><input type="checkbox" value="permit"> <span data-x="sf.b.permit">Me leje ndërtimi</span></label><label><input type="checkbox" value="road"> <span data-x="sf.b.road">Qasje në rrugë</span></label><label><input type="checkbox" value="utilities"> <span data-x="sf.b.utilities">Ujë dhe rrymë afër</span></label><label><input type="checkbox" value="sewage"> <span data-x="sf.b.sewage">Kanalizim</span></label></div>
+    <input type="hidden" name="detaje" id="sf-det">
     <label class="wide"><span data-x="sf.desc">Përshkrimi</span><textarea class="inp" id="sf-desc" name="pershkrimi" rows="4" maxlength="1500" placeholder="Organizimi, orientimi, ngrohja, ballkoni, afërsia me shkolla e dyqane..."></textarea></label>
    </fieldset>
    <fieldset><legend data-x="sell.l3">Fotot (deri në 8)</legend>
@@ -850,22 +860,23 @@ const okPhoto = s => typeof s==="string" && (/^a:[0-9a-f]{32}$/.test(s) || /^img
 const photoSrc = s => s.startsWith("a:") ? "/_blob/"+s.slice(2) : s;
 /* Extra details per property type (land size unit, heating, orientation…) */
 const EXO={unit:["m2","ar","ha"],land:["ndertimore","bujqesore","pyll","livadh","industriale","perzier"],cond:["new","asnew","good","reno"],heat:["floor","rad","central","boiler","stove"],orient:["N","S","E","W"]};
-const EXB=["permit","road","utilities","sewage","garage","ac","parking"];
+const EXB=["permit","road","utilities","sewage","garage","ac","parking","pool"];
 function cleanExtra(x){ const o={};
   if(EXO.unit.includes(x.unit)) o.unit=x.unit; if(EXO.land.includes(x.land)) o.land=x.land; if(EXO.cond.includes(x.cond)) o.cond=x.cond;
   if(Array.isArray(x.heat)) o.heat=x.heat.filter(v=>EXO.heat.includes(v)); if(Array.isArray(x.orient)) o.orient=x.orient.filter(v=>EXO.orient.includes(v));
-  EXB.forEach(k=>{ if(x[k]===true) o[k]=true; }); if(typeof x.garage_m2==="number"&&isFinite(x.garage_m2)&&x.garage_m2>0) o.garage_m2=x.garage_m2;
+  EXB.forEach(k=>{ if(x[k]===true) o[k]=true; }); ["garage_m2","yard_m2","levels"].forEach(k=>{ if(typeof x[k]==="number"&&isFinite(x[k])&&x[k]>0) o[k]=x[k]; }); if(x.villa===true) o.villa=true;
   return o; }
 const EXL={
  land:{ndertimore:["Ndërtimore","Building land"],bujqesore:["Bujqësore","Agricultural"],pyll:["Pyll","Forest"],livadh:["Livadh","Meadow"],industriale:["Industriale","Industrial"],perzier:["E përzier","Mixed use"]},
  cond:{new:["E re","New"],asnew:["Si e re","As new"],good:["Gjendje e mirë","Good condition"],reno:["Për renovim","Needs renovation"]},
  heat:{floor:["Ngrohje nën dysheme","Underfloor heating"],rad:["Radiatorë","Radiators"],central:["Ngrohje qendrore","Central heating"],boiler:["Kaldajë / termokos","Boiler"],stove:["Sobë / pellet","Stove / pellets"]},
  orient:{N:["Veri","North"],S:["Jug","South"],E:["Lindje","East"],W:["Perëndim","West"]},
- b:{permit:["Me leje ndërtimi","Building permit"],road:["Qasje në rrugë","Road access"],utilities:["Ujë dhe rrymë afër","Water & power nearby"],sewage:["Kanalizim","Sewage"],garage:["Garazh","Garage"],ac:["Kondicioner","Air conditioning"],parking:["Parking","Parking"]}};
+ b:{permit:["Me leje ndërtimi","Building permit"],road:["Qasje në rrugë","Road access"],utilities:["Ujë dhe rrymë afër","Water & power nearby"],sewage:["Kanalizim","Sewage"],garage:["Garazh","Garage"],ac:["Kondicioner","Air conditioning"],parking:["Parking","Parking"],pool:["Pishinë","Swimming pool"]}};
 const exL=(g,k)=>{ const v=EXL[g]&&EXL[g][k]; return v? v[lang==="sq"?0:1] : ""; };
 function areaTxt(l){ if(!l.m2) return ""; const u=(l.extra&&l.extra.unit)||(l.type==="land"?"ar":"m2");
   if(u==="ha") return `${fmt(Math.round(l.m2/100)/100)} ha`; if(u==="ar") return `${fmt(Math.round(l.m2)/100)} ${lang==="sq"?"ari":"ares"}`; return `${fmtM2(l.m2)} m²`; }
 function featList(l){ const x=l.extra||{}, f=[];
+  if(x.villa) f.push(lang==="sq"?"Vilë":"Villa"); if(x.levels) f.push(lang==="sq"?`${x.levels} kate`:`${x.levels} floors`); if(x.yard_m2) f.push((lang==="sq"?"Oborr ":"Yard ")+fmtM2(x.yard_m2)+" m²");
   if(x.land) f.push(exL("land",x.land)); if(x.cond) f.push(exL("cond",x.cond));
   (x.heat||[]).forEach(h=>f.push(exL("heat",h))); EXB.forEach(k=>{ if(x[k]) f.push(exL("b",k)+(k==="garage"&&x.garage_m2?` ${fmtM2(x.garage_m2)} m²`:"")); });
   if(x.orient&&x.orient.length) f.push((lang==="sq"?"Orientimi: ":"Facing: ")+x.orient.map(o=>exL("orient",o)).join(", "));
@@ -918,17 +929,17 @@ const realPhotos = l => (l.photos && l.photos.length ? l.photos.map(photoSrc) : 
 const imgs = l => { const r=realPhotos(l); return r.length ? r : [placeholder(l)]; };
 const monthly = p => { const P=p*.8, r=.059/12, n=240; return Math.round(P*r/(1-Math.pow(1+r,-n))); };
 const X = {
- sq:{"sell.btn":"Ke pronë për shitje?","sell.e":"Për pronarët","sell.t":"Regjistroni pronën tuaj","sell.d":"Plotësoni të dhënat dhe ngarkoni fotot. Ekipi ynë e shqyrton pronën dhe e publikon pasi ta aprovojë. Në shpallje del numri i AMB Group, ndërsa kontakti juaj mbetet vetëm te ne.","sell.l1":"Të dhënat tuaja (nuk publikohen)","sell.l2":"Prona","sell.l3":"Fotot (deri në 8)","sf.name":"Emri dhe mbiemri *","sf.phone":"Telefoni / WhatsApp *","sf.deal":"Shpallja","sf.type":"Lloji","sf.city":"Qyteti","sf.addr":"Lagjja / adresa *","sf.m2":"Sipërfaqja (m²)","sf.floor":"Kati","sf.beds":"Dhoma gjumi","sf.baths":"Banjo","sf.price":"Çmimi i kërkuar (€)","sf.docs":"Dokumentet","sf.furn":"E mobiluar","sf.lift":"Ashensor","sf.desc":"Përshkrimi","sf.add":"Shtoni foto","sf.addh":"Zvogëlohen automatikisht","sf.ok":"Pajtohem që AMB Group të më kontaktojë dhe ta publikojë pronën pas aprovimit.","sf.send":"Dërgo për aprovim","sd.t":"Faleminderit! Prona u dërgua.","sd.d":"E shqyrtojmë dhe ju kontaktojmë në telefon. Prona publikohet pasi ta aprovojmë.","sd.c":"Mbyll","mm.eyebrow":"Asistenti i pronave","mm.t":"Nuk e dini nga t'ia nisni?","mm.d":"Përgjigjuni 4 pyetjeve të shpejta dhe ju tregojmë pronat që ju përshtaten më shumë, me përqindje përputhjeje.","mm.btn":"Gjeni pronën tuaj","story.btn":"Shiko si Story","story.details":"Detajet","story.hint":"Prekni anash për foto · rrëshqitni lart për pronën tjetër","recent":"Shikuar së fundmi","est":"me kredi","est.t":"Kësti orientues: 20% paradhënie, 20 vjet, 5.9%","st.photos":"foto reale nga pronat","pl.eyebrow":"Planimetri","pl.t":"Shihni planin para se ta vizitoni","pl.d":"Çdo m² i shënuar: sallon, dhoma, banjo, ballkon. Kështu e dini saktë çfarë po blini.","pl.open":"Shiko pronën","film.t1":"Pronën tuaj, në","film.t2":"duar të sigurta","film.s":"Aty ku gjeni zgjidhje · AMB Group Property","cb.e":"Prishtinë · Fushë Kosovë · Rrethinë","cb.t":"Qyteti po rritet. Zgjidhni vendin tuaj në të.","cb.b":"Shiko pronat",
+ sq:{"sell.btn":"Ke pronë për shitje?","sell.e":"Për pronarët","sell.t":"Regjistroni pronën tuaj","sell.d":"Plotësoni të dhënat dhe ngarkoni fotot. Ekipi ynë e shqyrton pronën dhe e publikon pasi ta aprovojë. Në shpallje del numri i AMB Group, ndërsa kontakti juaj mbetet vetëm te ne.","sell.l1":"Të dhënat tuaja (nuk publikohen)","sell.l2":"Prona","sell.l3":"Fotot (deri në 8)","sf.name":"Emri dhe mbiemri *","sf.phone":"Telefoni / WhatsApp *","sf.deal":"Shpallja","sf.type":"Lloji","sf.city":"Qyteti","sf.addr":"Lagjja / adresa *","sf.m2":"Sipërfaqja (m²)","sf.floor":"Kati","sf.beds":"Struktura","sf.baths":"Banjo","sf.price":"Çmimi i kërkuar (€)","sf.docs":"Dokumentet","sf.size":"Sipërfaqja","sf.villa":"Është vilë","sf.pool":"Pishinë","sf.yard":"Oborri (m²)","sf.levels":"Numri i kateve","sf.land":"Lloji i tokës","sf.cond":"Gjendja","sf.ac":"Kondicioner","sf.gar":"Garazh","sf.heat":"Ngrohja","sf.orient":"Orientimi","sf.h.floor":"Nën dysheme","sf.h.rad":"Radiatorë","sf.h.central":"Ngrohje qendrore","sf.h.boiler":"Kaldajë / termokos","sf.h.stove":"Sobë / pellet","sf.o.N":"Veri","sf.o.S":"Jug","sf.o.E":"Lindje","sf.o.W":"Perëndim","sf.b.permit":"Me leje ndërtimi","sf.b.road":"Qasje në rrugë","sf.b.utilities":"Ujë dhe rrymë afër","sf.b.sewage":"Kanalizim","sf.furn":"E mobiluar","sf.lift":"Ashensor","sf.desc":"Përshkrimi","sf.add":"Shtoni foto","sf.addh":"Zvogëlohen automatikisht","sf.ok":"Pajtohem që AMB Group të më kontaktojë dhe ta publikojë pronën pas aprovimit.","sf.send":"Dërgo për aprovim","sd.t":"Faleminderit! Prona u dërgua.","sd.d":"E shqyrtojmë dhe ju kontaktojmë në telefon. Prona publikohet pasi ta aprovojmë.","sd.c":"Mbyll","mm.eyebrow":"Asistenti i pronave","mm.t":"Nuk e dini nga t'ia nisni?","mm.d":"Përgjigjuni 4 pyetjeve të shpejta dhe ju tregojmë pronat që ju përshtaten më shumë, me përqindje përputhjeje.","mm.btn":"Gjeni pronën tuaj","story.btn":"Shiko si Story","story.details":"Detajet","story.hint":"Prekni anash për foto · rrëshqitni lart për pronën tjetër","recent":"Shikuar së fundmi","est":"me kredi","est.t":"Kësti orientues: 20% paradhënie, 20 vjet, 5.9%","st.photos":"foto reale nga pronat","pl.eyebrow":"Planimetri","pl.t":"Shihni planin para se ta vizitoni","pl.d":"Çdo m² i shënuar: sallon, dhoma, banjo, ballkon. Kështu e dini saktë çfarë po blini.","pl.open":"Shiko pronën","film.t1":"Pronën tuaj, në","film.t2":"duar të sigurta","film.s":"Aty ku gjeni zgjidhje · AMB Group Property","cb.e":"Prishtinë · Fushë Kosovë · Rrethinë","cb.t":"Qyteti po rritet. Zgjidhni vendin tuaj në të.","cb.b":"Shiko pronat",
   "q.of":(a,b)=>`Pyetja ${a} nga ${b}`,"q.res":"Pronat që ju përshtaten","q.none":"Për momentin nuk kemi pronë që përputhet plotësisht. Na shkruani dhe ju njoftojmë sapo të dalë.","q.again":"Fillo nga e para","q.notify":"Më njoftoni për prona të tilla","q.match":"përputhje","q.back":"Kthehu",
   "q.wa":a=>`Përshëndetje AMB Group, po kërkoj një pronë: ${a}. Ju lutem më njoftoni kur të keni diçka të tillë.`},
- en:{"sell.btn":"Have a property to sell?","sell.e":"For owners","sell.t":"Register your property","sell.d":"Fill in the details and upload photos. Our team reviews the property and publishes it once approved. The listing shows the AMB Group number; your contact details stay with us.","sell.l1":"Your details (not published)","sell.l2":"Property","sell.l3":"Photos (up to 8)","sf.name":"Full name *","sf.phone":"Phone / WhatsApp *","sf.deal":"Listing","sf.type":"Type","sf.city":"City","sf.addr":"Area / address *","sf.m2":"Size (m²)","sf.floor":"Floor","sf.beds":"Bedrooms","sf.baths":"Bathrooms","sf.price":"Asking price (€)","sf.docs":"Documents","sf.furn":"Furnished","sf.lift":"Elevator","sf.desc":"Description","sf.add":"Add photos","sf.addh":"Resized automatically","sf.ok":"I agree that AMB Group may contact me and publish the property after approval.","sf.send":"Send for approval","sd.t":"Thank you! Your property was sent.","sd.d":"We will review it and call you. The property is published once we approve it.","sd.c":"Close","mm.eyebrow":"Property finder","mm.t":"Not sure where to start?","mm.d":"Answer 4 quick questions and we'll show the properties that fit you best, with a match score.","mm.btn":"Find your property","story.btn":"Watch as Story","story.details":"Details","story.hint":"Tap the sides for photos · swipe up for the next property","recent":"Recently viewed","est":"with a mortgage","est.t":"Estimate: 20% down, 20 years, 5.9%","st.photos":"real photos of our properties","pl.eyebrow":"Floor plans","pl.t":"See the plan before you visit","pl.d":"Every m² marked: living room, bedrooms, bathroom, balcony. You know exactly what you are buying.","pl.open":"View property","film.t1":"Your property, in","film.t2":"safe hands","film.s":"Where you find solutions · AMB Group Property","cb.e":"Prishtina · Fushë Kosovë · Surroundings","cb.t":"The city is growing. Choose your place in it.","cb.b":"Browse listings",
+ en:{"sell.btn":"Have a property to sell?","sell.e":"For owners","sell.t":"Register your property","sell.d":"Fill in the details and upload photos. Our team reviews the property and publishes it once approved. The listing shows the AMB Group number; your contact details stay with us.","sell.l1":"Your details (not published)","sell.l2":"Property","sell.l3":"Photos (up to 8)","sf.name":"Full name *","sf.phone":"Phone / WhatsApp *","sf.deal":"Listing","sf.type":"Type","sf.city":"City","sf.addr":"Area / address *","sf.m2":"Size (m²)","sf.floor":"Floor","sf.beds":"Layout","sf.baths":"Bathrooms","sf.price":"Asking price (€)","sf.docs":"Documents","sf.size":"Size","sf.villa":"It's a villa","sf.pool":"Swimming pool","sf.yard":"Yard (m²)","sf.levels":"Number of floors","sf.land":"Land type","sf.cond":"Condition","sf.ac":"Air conditioning","sf.gar":"Garage","sf.heat":"Heating","sf.orient":"Orientation","sf.h.floor":"Underfloor","sf.h.rad":"Radiators","sf.h.central":"Central heating","sf.h.boiler":"Boiler","sf.h.stove":"Stove / pellet","sf.o.N":"North","sf.o.S":"South","sf.o.E":"East","sf.o.W":"West","sf.b.permit":"Building permit","sf.b.road":"Road access","sf.b.utilities":"Water & power nearby","sf.b.sewage":"Sewage","sf.furn":"Furnished","sf.lift":"Elevator","sf.desc":"Description","sf.add":"Add photos","sf.addh":"Resized automatically","sf.ok":"I agree that AMB Group may contact me and publish the property after approval.","sf.send":"Send for approval","sd.t":"Thank you! Your property was sent.","sd.d":"We will review it and call you. The property is published once we approve it.","sd.c":"Close","mm.eyebrow":"Property finder","mm.t":"Not sure where to start?","mm.d":"Answer 4 quick questions and we'll show the properties that fit you best, with a match score.","mm.btn":"Find your property","story.btn":"Watch as Story","story.details":"Details","story.hint":"Tap the sides for photos · swipe up for the next property","recent":"Recently viewed","est":"with a mortgage","est.t":"Estimate: 20% down, 20 years, 5.9%","st.photos":"real photos of our properties","pl.eyebrow":"Floor plans","pl.t":"See the plan before you visit","pl.d":"Every m² marked: living room, bedrooms, bathroom, balcony. You know exactly what you are buying.","pl.open":"View property","film.t1":"Your property, in","film.t2":"safe hands","film.s":"Where you find solutions · AMB Group Property","cb.e":"Prishtina · Fushë Kosovë · Surroundings","cb.t":"The city is growing. Choose your place in it.","cb.b":"Browse listings",
   "q.of":(a,b)=>`Question ${a} of ${b}`,"q.res":"Properties that fit you","q.none":"Nothing matches fully right now. Message us and we'll let you know as soon as one comes up.","q.again":"Start over","q.notify":"Notify me about similar properties","q.match":"match","q.back":"Back",
   "q.wa":a=>`Hello AMB Group, I'm looking for a property: ${a}. Please let me know when you have something like this.`}
 };
 const tx = k => X[lang][k] ?? X.sq[k] ?? k;
 const cover = l => imgs(l)[0] || "";
 const totalPrice = l => l.price!=null? l.price : (l.ppm && l.m2 ? Math.round(l.ppm*l.m2) : null);
-const typeName = l => t("t."+l.type);
+const typeName = l => l.type==="house"&&l.extra&&l.extra.villa ? (lang==="sq"?"Vilë":"Villa") : t("t."+l.type);
 const title = l => {
   if(l.title && lang==="sq") return l.title;
   if(l.type==="land") return `${t("land")}${l.extra&&l.extra.land?" "+exL("land",l.extra.land).toLowerCase():""} ${areaTxt(l)} · ${l.area}`.replace(/\s+/g," ");
@@ -1236,7 +1247,36 @@ $("#sf-pick").onchange=async e=>{
 };
 $("#sfGrid").addEventListener("click",e=>{ const b=e.target.closest("[data-sp]"); if(!b) return; const i=+b.dataset.i, a=sell.photos;
   if(b.dataset.sp==="rm"){ URL.revokeObjectURL(a[i].url); a.splice(i,1); } else { const j=b.dataset.sp==="l"?i-1:i+1; if(j>=0&&j<a.length) [a[i],a[j]]=[a[j],a[i]]; } sfGrid(); });
-function openSell(){ $("#sellForm").hidden=false; $("#sellDone").hidden=true; sfGrid(); if(!$("#sellDlg").open) $("#sellDlg").showModal(); }
+const SFK=t=>/garazh/i.test(t)?"garage":/tok|parcel/i.test(t)?"land":/lokal/i.test(t)?"shop":"home";
+function sfShow(){
+  const k=SFK($("#sf-type").value), tags={land:k==="land",nonland:k!=="land",home:k==="home",house:/shtëpi/i.test($("#sf-type").value),build:k==="home"||k==="shop",garage:k==="garage"};
+  document.querySelectorAll("#sellForm [data-sf]").forEach(el=>{ const on=el.dataset.sf.split(" ").some(t=>tags[t]); el.hidden=!on; });
+  document.querySelectorAll("#sellForm [data-sf] input,#sellForm [data-sf] select").forEach(el=>{ el.disabled=!!el.closest("[data-sf][hidden]"); });
+  $("#sellForm .gm2").hidden=!(k==="home"&&$("#sf-gar").checked);
+}
+$("#sf-type").addEventListener("change",sfShow); $("#sf-gar").addEventListener("change",sfShow);
+/* Type-specific extras go to the agency as one "Detaje:" line; the admin panel reads it back into the listing form */
+const SFL={permit:"Me leje ndërtimi",road:"Qasje në rrugë",utilities:"Ujë dhe rrymë afër",sewage:"Kanalizim",floor:"Nën dysheme",rad:"Radiatorë",central:"Ngrohje qendrore",boiler:"Kaldajë / termokos",stove:"Sobë / pellet",N:"Veri",S:"Jug",E:"Lindje",W:"Perëndim"};
+function sfInfo(){
+  const k=SFK($("#sf-type").value), on=el=>el&&!el.disabled, txt=el=>el.options[el.selectedIndex].text, L=[];
+  const ck=sel=>[...document.querySelectorAll(sel+" input:checked")].filter(on);
+  let size="";
+  if(k==="land"){ const a=$("#sf-aval").value.trim(); if(a) size=a+" "+txt($("#sf-unit"));
+    if($("#sf-land").value) L.push("Lloji i tokës: "+txt($("#sf-land")));
+    ck("#sf-landb").forEach(c=>L.push(SFL[c.value])); }
+  else { const m=$("#sf-m2").value.trim(); if(m) size=m+" m²"; }
+  if(k==="home"||k==="shop"){
+    if($("#sf-cond").value) L.push("Gjendja: "+txt($("#sf-cond")));
+    const h=ck("#sf-heat").map(c=>SFL[c.value]); if(h.length) L.push("Ngrohja: "+h.join(" + "));
+    const o=ck("#sf-orient").map(c=>SFL[c.value]); if(o.length) L.push("Orientimi: "+o.join(" + "));
+    if(on($("#sf-villa"))){ if($("#sf-villa").checked) L.push("Vilë"); if($("#sf-pool").checked) L.push("Pishinë");
+      const y=$("#sf-yard").value.trim(); if(y) L.push("Oborr "+y+" m²"); const lv=parseInt($("#sf-levels").value,10); if(lv>0) L.push(lv+(lv===1?" kat":" kate")); }
+    if($("#sf-ac").checked) L.push("Kondicioner");
+    if(k==="home"&&$("#sf-gar").checked){ const g=$("#sf-gm2").value.trim(); L.push("Garazh"+(g?" "+g+" m²":"")); }
+  }
+  return {size,det:L.length?"Detaje: "+L.join(" · "):""};
+}
+function openSell(){ sfShow(); $("#sellForm").hidden=false; $("#sellDone").hidden=true; sfGrid(); if(!$("#sellDlg").open) $("#sellDlg").showModal(); }
 document.querySelectorAll("[data-sell]").forEach(b=>b.addEventListener("click",e=>{ e.preventDefault(); openSell(); }));
 $("#sellDlg").addEventListener("click",e=>{ if(e.target===$("#sellDlg")||e.target.closest("[data-sellx]")) $("#sellDlg").close(); });
 if(location.hash==="#shit") setTimeout(openSell,300);
@@ -1250,8 +1290,9 @@ async function sbSubmit(f){
     if(!r.ok) throw new Error("photo "+r.status);
     urls.push(`${SB.url}/storage/v1/object/public/photos/${path}`);
   }
-  const v=n=>{ const el=f.elements[n]; return el? String(el.value||"").trim() : ""; }, ck=n=>!!(f.elements[n]&&f.elements[n].checked), cut=(x,n)=>x.slice(0,n)||null;
-  const row={name:cut(v("emri"),120),phone:cut(v("telefoni"),40),email:cut(v("email"),160),deal:cut(v("shpallja"),40),type:cut(v("lloji"),60),city:cut(v("qyteti"),60),address:cut(v("adresa"),200),m2:cut(v("siperfaqja"),20),floor:cut(v("kati"),20),beds:cut(v("dhoma"),20),baths:cut(v("banjo"),20),price:cut(v("cmimi"),30),docs:cut(v("dokumentet"),80),furnished:ck("e_mobiluar"),lift:ck("ashensor"),parking:ck("parking"),description:cut(v("pershkrimi"),3000),photos:urls};
+  const v=n=>{ const el=f.elements[n]; return el&&!el.disabled? String(el.value||"").trim() : ""; }, ck=n=>!!(f.elements[n]&&!f.elements[n].disabled&&f.elements[n].checked), cut=(x,n)=>x.slice(0,n)||null;
+  const I=sfInfo(), desc=[I.det,v("pershkrimi")].filter(Boolean).join("\n\n");
+  const row={name:cut(v("emri"),120),phone:cut(v("telefoni"),40),email:cut(v("email"),160),deal:cut(v("shpallja"),40),type:cut(v("lloji"),60),city:cut(v("qyteti"),60),address:cut(v("adresa"),200),m2:cut(I.size.replace(/ m²$/,""),20),floor:cut(v("kati"),20),beds:cut(v("dhoma"),20),baths:cut(v("banjo"),20),price:cut(v("cmimi"),30),docs:cut(v("dokumentet"),80),furnished:ck("e_mobiluar"),lift:ck("ashensor"),parking:ck("parking"),description:cut(desc,3000),photos:urls};
   const r=await fetch(`${SB.url}/rest/v1/submissions`,{method:"POST",headers:sbHead({"Content-Type":"application/json",Prefer:"return=minimal"}),body:JSON.stringify(row)});
   if(!r.ok) throw new Error("submit "+r.status);
 }
@@ -1262,7 +1303,8 @@ $("#sellForm").onsubmit=async e=>{
   if(bad){ bad.focus(); toast(lang==="sq"?"Plotësoni fushat me *":"Fill in the fields marked *"); return; }
   if(!sell.photos.length){ toast(lang==="sq"?"Shtoni të paktën një foto":"Add at least one photo"); return; }
   if(!$("#sf-ok").checked){ toast(lang==="sq"?"Konfirmoni pëlqimin në fund":"Please tick the consent box"); return; }
-  const fd=new FormData(f); for(let i=1;i<=8;i++) fd.delete("foto"+i);
+  const INFO=sfInfo(); $("#sf-det").value=INFO.det;
+  const fd=new FormData(f); for(let i=1;i<=8;i++) fd.delete("foto"+i); fd.set("siperfaqja",INFO.size);
   sell.photos.forEach((p,i)=>fd.append("foto"+(i+1),p.blob,`foto${i+1}.jpg`));
   const btn=$("#sfSend"), st=$("#sfStatus"); btn.disabled=true; st.textContent=lang==="sq"?"Duke dërguar…":"Sending…";
   try{
@@ -1275,11 +1317,11 @@ $("#sellForm").onsubmit=async e=>{
       const r=await fetch("/",{method:"POST",body:fd});
       if(!r.ok) throw new Error(r.status);
     }
-    f.reset(); sell.photos.forEach(p=>URL.revokeObjectURL(p.url)); sell.photos=[]; st.textContent="";
+    f.reset(); sfShow(); sell.photos.forEach(p=>URL.revokeObjectURL(p.url)); sell.photos=[]; st.textContent="";
     f.hidden=true; $("#sellDone").hidden=false;
   }catch(err){
     const v=s=>$(s).value.trim();
-    const msg=`Përshëndetje AMB Group, kam një pronë për ${v("#sf-deal").toLowerCase()}: ${v("#sf-type")}, ${v("#sf-addr")}, ${v("#sf-city")}${v("#sf-m2")?", "+v("#sf-m2")+" m²":""}${v("#sf-price")?", "+v("#sf-price")+" €":""}.\nEmri: ${v("#sf-name")}, tel: ${v("#sf-phone")}`;
+    const msg=`Përshëndetje AMB Group, kam një pronë për ${v("#sf-deal").toLowerCase()}: ${v("#sf-type")}, ${v("#sf-addr")}, ${v("#sf-city")}${$("#sf-beds").disabled||!v("#sf-beds")?"":", "+v("#sf-beds")}${INFO.size?", "+INFO.size:""}${v("#sf-price")?", "+v("#sf-price")+" €":""}.${INFO.det?"\n"+INFO.det:""}\nEmri: ${v("#sf-name")}, tel: ${v("#sf-phone")}`;
     st.textContent=(lang==="sq"?"Dërgimi nuk u krye ("+String(err&&err.message||err).slice(0,40)+"). ":"Sending failed ("+String(err&&err.message||err).slice(0,40)+"). ");
     const a=document.createElement("a"); a.href=waUrl(msg); a.target="_blank"; a.rel="noopener"; a.textContent=lang==="sq"?"Dërgoni të dhënat në WhatsApp":"Send the details on WhatsApp"; st.appendChild(a);
   }finally{ btn.disabled=false; }
