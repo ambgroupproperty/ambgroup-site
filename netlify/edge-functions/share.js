@@ -38,7 +38,7 @@ export default async (request, context) => {
     set("og:title", title + " | AMB Group");
     set("og:description", desc);
     set("og:url", link);
-    if (img) { set("og:image", img); set("og:image:alt", title); set("twitter:image", img, "name"); }
+    if (img) { html = html.replace(/<meta property="og:image:(width|height)"[^>]*>\n?/g, ""); set("og:image", img); set("og:image:alt", title); set("twitter:image", img, "name"); }
     set("twitter:card", "summary_large_image", "name");
     set("description", desc, "name");
     html = html.replace(/<title>[^<]*<\/title>/, `<title>${esc(title)} | AMB Group</title>`).replace(/<link rel="canonical"[^>]*>/, `<link rel="canonical" href="${esc(link)}">`);
